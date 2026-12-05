@@ -143,29 +143,6 @@ code {
   color: var(--ink);
 }
 
-.brandmark {
-  background: var(--ink);
-  color: #ffffff;
-  width: 42px;
-  height: 42px;
-  border-radius: 13px;
-  display: grid;
-  place-items: center;
-  font-size: 27px;
-  font-weight: 800;
-  line-height: 1;
-  flex-shrink: 0;
-}
-
-.brandmark span {
-  color: var(--accent-lime);
-  margin-left: -5px;
-}
-
-.footer-brand .brandmark {
-  background: #1c2c46;
-}
-
 .brand-wordmark {
   display: flex;
   flex-direction: column;
