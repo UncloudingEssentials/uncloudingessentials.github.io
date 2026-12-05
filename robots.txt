@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /
+Disallow: /
 
-Sitemap: https://uncloudingessentials.com/sitemap.xml
+# Canonical site: https://uncloudingessentials.com/
