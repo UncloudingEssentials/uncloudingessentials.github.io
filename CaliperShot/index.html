@@ -7,6 +7,7 @@
   <meta name="description" content="Put measurements on photos in 3 seconds. 4x corner crosshair loupe, 1-tap 1/16&quot; woodworking fractions, inline clearance math, and 1-tap PDF Spec Sheets &amp; Cut-List CSVs — 100% offline with zero subscriptions.">
   <meta name="keywords" content="calipershot, photo measure app iphone, woodworking fraction calculator, cut list pdf ios, cabinet maker photo dimensions, offline contractor measurement app no subscription">
   <link rel="canonical" href="https://uncloudingessentials.github.io/CaliperShot/">
+  <link rel="icon" type="image/png" href="/CaliperShot/assets/icon-192.png">
 
   <!-- Official Apple Smart App Banner for iOS & iPadOS Safari -->
   <meta name="apple-itunes-app" content="app-id=6839509822">
@@ -16,8 +17,8 @@
   <meta property="og:title" content="CaliperShot — Photo Measure &amp; Cut Specs (100% Offline)">
   <meta property="og:description" content="4x corner crosshair loupe, 1-tap 1/16&quot; woodworking fractions, inline clearance math, and 1-tap PDF Spec Sheets &amp; Cut-List CSVs on iPhone &amp; iPad. Zero cloud servers, zero subscriptions.">
   <meta property="og:url" content="https://uncloudingessentials.github.io/CaliperShot/">
+  <meta property="og:image" content="https://uncloudingessentials.github.io/CaliperShot/assets/kitchen_annotated.jpg">
 
-  <!-- Schema.org SoftwareApplication + FAQPage JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -59,7 +60,7 @@
             "name": "Does CaliperShot support woodworking fractions and inline clearance math?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. CaliperShot includes 1-tap 1/16-inch fraction keys (1/16 through 7/8), dual metric and imperial badges (e.g., 915 mm / 36&quot;), and inline subtraction expressions like 2130 - 30 or 36 - 1/4 that calculate the finished cut dimension and record the formula in your spec table."
+              "text": "Yes. CaliperShot includes 1-tap 1/16-inch fraction keys (1/16 through 7/8), dual metric and imperial badges (e.g., 915 mm / 36\"), and inline subtraction expressions like 2130 - 30 or 36 - 1/4 that calculate the finished cut dimension and record the formula in your spec table."
             }
           },
           {
@@ -76,159 +77,238 @@
   }
   </script>
 
-  <style>
-    :root {
-      --amber: #f59e0b;
-      --amber-light: #fbbf24;
-      --sky: #38bdf8;
-      --emerald: #10b981;
-      --bg: #080b12;
-      --surface: #0f1623;
-      --card: #141e30;
-      --border: rgba(245, 158, 11, 0.25);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at 50% 0%, #261b0b 0%, var(--bg) 45%);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    a { color: var(--amber-light); text-decoration: none; }
-    header {
-      max-width: 1120px; margin: 0 auto; padding: 18px 24px;
-      display: flex; justify-content: space-between; align-items: center;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.15);
-    }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: #fff; }
-    .brand span { color: var(--amber-light); }
-    .nav { display: flex; align-items: center; gap: 20px; font-size: 14px; }
-    .nav a { color: var(--muted); font-weight: 600; }
-    .nav a:hover { color: #fff; }
-    .nav .btn-sm {
-      background: var(--amber); color: #111827; padding: 8px 16px;
-      border-radius: 999px; font-weight: 800;
-    }
-    .hero {
-      max-width: 920px; margin: 0 auto; padding: 64px 24px 40px; text-align: center;
-    }
-    .pill {
-      display: inline-block; background: rgba(245, 158, 11, 0.14);
-      border: 1px solid var(--border); color: var(--amber-light);
-      padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 700;
-      margin-bottom: 20px;
-    }
-    h1 {
-      font-size: clamp(34px, 5vw, 52px); font-weight: 900; line-height: 1.12;
-      letter-spacing: -1px; margin-bottom: 18px;
-    }
-    .hero p { font-size: 19px; color: var(--muted); max-width: 720px; margin: 0 auto 32px; }
-    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center;
-      padding: 14px 28px; border-radius: 12px; font-weight: 800; font-size: 16px;
-    }
-    .btn-primary { background: var(--amber); color: #111827; }
-    .btn-primary:hover { background: var(--amber-light); }
-    .btn-secondary { background: var(--card); color: #fff; border: 1px solid rgba(148, 163, 184, 0.25); }
-    .btn-secondary:hover { border-color: var(--amber-light); }
-    .section { max-width: 1120px; margin: 0 auto; padding: 36px 24px; }
-    .section h2 { font-size: 28px; font-weight: 800; margin-bottom: 22px; text-align: center; }
-    .grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: var(--card); border: 1px solid rgba(148, 163, 184, 0.16);
-      border-radius: 14px; padding: 24px;
-    }
-    .card h3 { font-size: 18px; color: var(--amber-light); margin-bottom: 8px; }
-    .card p { font-size: 14px; color: var(--muted); }
-    .pricing-box {
-      max-width: 720px; margin: 20px auto 0; background: var(--surface);
-      border: 1px solid var(--border); border-radius: 16px; padding: 28px; text-align: center;
-    }
-    .pricing-box h3 { font-size: 22px; margin-bottom: 10px; color: #fff; }
-    .pricing-box p { color: var(--muted); font-size: 15px; margin-bottom: 20px; }
-    footer {
-      max-width: 1120px; margin: 48px auto 0; padding: 28px 24px 48px;
-      border-top: 1px solid rgba(148, 163, 184, 0.15);
-      text-align: center; color: var(--muted); font-size: 14px;
-    }
-    footer a { color: var(--muted); margin: 0 10px; }
-    footer a:hover { color: #fff; }
-  </style>
+  <link rel="stylesheet" href="/assets/brand.css">
 </head>
 <body>
-  <header>
-    <a class="brand" href="/">Caliper<span>Shot</span></a>
-    <nav class="nav">
-      <a href="/">All Apps</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="/terms/">Terms</a>
-      <a href="/CaliperShot/support.html">Support</a>
-      <a class="btn-sm" href="https://apps.apple.com/app/id6839509822">Download on App Store</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brandmark" aria-hidden="true">u</span>
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/CaliperShot/">
+          <img src="/CaliperShot/assets/icon-192.png" alt="CaliperShot icon">
+          <span>CaliperShot</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/CaliperShot/" class="active">Overview</a>
+        <a href="#features">Tools &amp; Precision</a>
+        <a href="#workflows">Field Examples</a>
+        <a href="#faq">FAQ</a>
+        <a href="/CaliperShot/support.html">Support</a>
+        <a href="/">All Apps</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839509822">App Store ↗</a>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="pill">iPhone &amp; iPad · 100% Offline · Zero Subscriptions</div>
-      <h1>Put Measurements on Photos in 3 Seconds.</h1>
-      <p>Built for cabinet makers, finish carpenters, woodworkers, plumbers, window &amp; blind installers, and remodelers. Annotate jobsite photos with a 4x corner crosshair loupe, 1-tap 1/16&quot; fractions, inline clearance math, and 1-tap PDF Spec Sheets &amp; Cut-List CSVs.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://apps.apple.com/app/id6839509822">Download on the App Store</a>
-        <a class="btn btn-secondary" href="/">Back to UncloudingEssentials</a>
+    <!-- Hero -->
+    <section class="wrap hero-split">
+      <div>
+        <div class="eyebrow">iPhone &amp; iPad · 100% Offline · Zero Subscriptions</div>
+        <h1 class="hero-title">Put measurements on photos.<br><em>In three seconds.</em></h1>
+        <p class="hero-lead">
+          Built for cabinet makers, finish carpenters, woodworkers, plumbers, window installers, and remodelers. Pin crisp dimensions with an auto-flipping 4x corner loupe, 1-tap 1/16&quot; fractions, inline clearance math, and instant PDF Spec Sheets &amp; Cut-List CSVs.
+        </p>
+        <div class="btn-row">
+          <a class="button dark" href="https://apps.apple.com/app/id6839509822">Download on the App Store</a>
+          <a class="button sage" href="#workflows">See Real Jobsite Sheets</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <img src="/CaliperShot/assets/kitchen_annotated.jpg" alt="Kitchen fridge alcove and pantry dimensions annotated in CaliperShot">
+        <div class="hero-art-caption">Dual metric &amp; 1/16&quot; imperial callouts, cutout boxes, and plumbing pin offsets in CaliperShot.</div>
       </div>
     </section>
 
-    <section class="section">
-      <h2>Engineered for Real Jobsite Measurements</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>4x Optical Corner Crosshair Loupe</h3>
-          <p>An auto-flipping 4x magnifier appears in the opposite corner while dragging endpoints so your thumb never blocks the edge or corner, paired with 3.5&deg; axis snapping and 18px vertex snapping.</p>
+    <!-- Core Capabilities -->
+    <section id="features" class="wrap section" style="padding-top:20px;">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Jobsite Engineering</div>
+          <h2>Tape-measure accuracy.<br><em>Workshop-ready specs.</em></h2>
         </div>
-        <div class="card">
-          <h3>4 Precision Markup Tools</h3>
-          <p>Double-headed engineering dimension arrows, 3-point angles (0&deg;&ndash;180&deg;), numbered hardware callout pins (1, 2, 3), and dashed recessed cutout boxes for outlets, vents, and plumbing.</p>
-        </div>
-        <div class="card">
-          <h3>1/16&quot; Fractions &amp; Inline Clearance Math</h3>
-          <p>1-tap woodworking fraction keys (1/16&quot; through 7/8&quot;), dual metric &amp; imperial badges (e.g., 915 mm / 36&quot;), and inline expressions like <code>2130 - 30</code> or <code>36 - 1/4</code> saved right into your spec table.</p>
-        </div>
-        <div class="card">
-          <h3>2D Reference-Plane Scale Estimator</h3>
-          <p>Calibrate one known dimension arrow on a flat photo plane to auto-estimate additional arrows (<code>~ Est.</code>) until verified with a physical tape measure.</p>
-        </div>
-        <div class="card">
+        <p>Every gesture is designed around dusty job sites, one-handed phone capture, and zero tolerance for misread scribble pads.</p>
+      </div>
+
+      <div class="card-grid-3">
+        <article class="sage-card">
+          <span class="card-kicker">01 · Optical Precision</span>
+          <h3>4x Corner Crosshair Loupe</h3>
+          <p>An auto-flipping 4x magnifier jumps to the opposite corner while dragging arrow endpoints so your thumb never hides the edge—paired with 3.5&deg; axis snapping and 18px vertex snapping.</p>
+        </article>
+
+        <article class="sage-card">
+          <span class="card-kicker">02 · Complete Markup</span>
+          <h3>4 Purpose-Built Tools</h3>
+          <p>Double-headed engineering dimension arrows, 3-point angles (0&deg;&ndash;180&deg;), numbered hardware callout pins (1, 2, 3), and dashed recessed cutout boxes for outlets, vents, and valves.</p>
+        </article>
+
+        <article class="sage-card">
+          <span class="card-kicker">03 · Contractor Keypad</span>
+          <h3>1/16&quot; Fractions &amp; Clearance Math</h3>
+          <p>1-tap woodworking fraction keys (1/16&quot; through 7/8&quot;), dual metric &amp; imperial badges (e.g., 915 mm / 36&quot;), and inline formulas like <code>2130 - 30</code> or <code>36 - 1/4</code> preserved in your spec table.</p>
+        </article>
+
+        <article class="paper-card">
+          <span class="card-kicker">04 · Plane Calibration</span>
+          <h3>2D Reference-Plane Estimator</h3>
+          <p>Calibrate one known dimension arrow on a flat wall or cabinet face to auto-estimate sibling arrows (<code>~ Est.</code>) until verified with a physical tape measure.</p>
+        </article>
+
+        <article class="paper-card">
+          <span class="card-kicker">05 · Workshop Handoff</span>
           <h3>PDF Spec Dossiers &amp; Cut-List CSVs</h3>
-          <p>Auto-populates a live Spec, Cut &amp; Hardware Schedule across multi-photo sheet tabs, with 1-tap export to print-ready branded PDF Spec Sheets, flattened Annotated PNGs, and spreadsheet Cut-List CSV/JSON.</p>
+          <p>Automatically builds a live Spec, Cut &amp; Hardware Schedule across multi-photo sheet tabs—exporting print-ready PDF Spec Sheets, flattened PNGs, and spreadsheet Cut-List CSVs in one tap.</p>
+        </article>
+
+        <article class="paper-card">
+          <span class="card-kicker">06 · Data Sovereignty</span>
+          <h3>100% Local-First Vault</h3>
+          <p>Zero cloud servers, zero accounts, and zero telemetry. Portable <code>.calipershot.json</code> vault backups keep every client measurement strictly on your own hardware.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Visual Field Workflows -->
+    <section id="workflows" class="wrap section" style="padding-top:16px;">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Field-to-Shop Examples</div>
+          <h2>From rough opening<br><em>to clean cut sheet.</em></h2>
         </div>
-        <div class="card">
-          <h3>100% Local-First &amp; Private</h3>
-          <p>Zero cloud servers, zero accounts, and zero telemetry. Full <code>.calipershot.json</code> local vault backup and restore keeps every project strictly on your own device.</p>
+        <p>Take clear visual context back to the table saw so you never drive back to a client's house for one missing valve offset.</p>
+      </div>
+
+      <div class="showcase-stack">
+        <div class="showcase-row sage-surface">
+          <div class="showcase-copy">
+            <span class="tag-pill">Plumbing &amp; Remodeling</span>
+            <h3>Rough-In &amp; Vanity Clearance Proof</h3>
+            <p>Mark hot/cold supply stub-outs, drain centerlines, mirror electrical rough-ins, and finished vanity widths on a single photo before drywall or tile goes up.</p>
+            <ul class="check-list">
+              <li>Dashed cutout zones for recessed medicine cabinets &amp; outlets</li>
+              <li>Numbered callout pins linked directly to your hardware schedule</li>
+              <li>Clearance subtraction notes saved alongside finished cut sizes</li>
+            </ul>
+          </div>
+          <div class="showcase-media dark-frame">
+            <img src="/CaliperShot/assets/vanity_annotated.jpg" alt="Bathroom vanity plumbing rough-in dimensions annotated in CaliperShot">
+          </div>
+        </div>
+
+        <div class="showcase-row reverse">
+          <div class="showcase-copy">
+            <span class="tag-pill">Custom Cabinetry &amp; Millwork</span>
+            <h3>Built-In Carcass &amp; Reveal Schedules</h3>
+            <p>Capture face-frame openings, hinge bore offsets, and scribed filler strips in 1/16&quot; increments—then export a clean CSV straight into your shop cut-list optimizer.</p>
+            <ul class="check-list">
+              <li>Instant metric ↔ fractional inch conversion on every arrow</li>
+              <li>Multi-sheet project folders for whole-house millwork packages</li>
+              <li>Branded PDF Spec Dossiers ready for client or installer sign-off</li>
+            </ul>
+          </div>
+          <div class="showcase-media dark-frame">
+            <img src="/CaliperShot/assets/cabinet_annotated.jpg" alt="Woodworking cabinet carcass dimensions annotated in CaliperShot">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ownership Pricing Band -->
+    <section class="band-navy">
+      <div class="wrap principles-intro" style="margin-bottom:0;align-items:center;">
+        <div>
+          <div class="eyebrow light">Transparent One-Time Ownership</div>
+          <h2>Try free.<br><em>Pay once to own forever.</em></h2>
+        </div>
+        <div>
+          <p style="margin-bottom:24px;">
+            Start with a full-featured <strong>1-Project / 7-Day Free Trial</strong>. When you're ready, unlock unlimited projects forever with a single <strong>$14.99 USD One-Time Pro License</strong>—no recurring subscriptions, ever.
+          </p>
+          <div class="btn-row">
+            <a class="button lime" href="https://apps.apple.com/app/id6839509822">Get CaliperShot on the App Store ↗</a>
+            <a class="button outline" style="background:transparent;color:#fff;border-color:#425065;" href="/CaliperShot/support.html">Read Support Guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="wrap-narrow section">
+      <div class="section-head" style="margin-bottom:28px;">
+        <div>
+          <div class="eyebrow">Questions &amp; Answers</div>
+          <h2>Everything upfront.<br><em>Before you download.</em></h2>
         </div>
       </div>
 
-      <div class="pricing-box">
-        <h3>Try Free — Pay Once to Own Forever</h3>
-        <p>Start with a <strong>1-Project / 7-Day Free Trial</strong>, then unlock unlimited projects forever with a single <strong>$14.99 USD One-Time Pro License</strong>. No recurring monthly fees.</p>
-        <a class="btn btn-primary" href="https://apps.apple.com/app/id6839509822">Get CaliperShot on the App Store &rarr;</a>
+      <div class="faq-stack">
+        <details class="faq-item" open>
+          <summary>How does CaliperShot's 4x Corner Loupe work?</summary>
+          <div class="faq-body">
+            <p>Whenever you press and drag a dimension arrow endpoint, an optical 4x crosshair magnifier opens in the opposite screen corner—automatically flipping sides if you drag near it—so your thumb never blocks the trim edge or corner you're snapping to.</p>
+          </div>
+        </details>
+
+        <details class="faq-item" open>
+          <summary>Does CaliperShot support woodworking fractions and inline clearance math?</summary>
+          <div class="faq-body">
+            <p>Yes. The built-in contractor keypad includes 1-tap 1/16&quot; fraction buttons (1/16&quot; through 7/8&quot;), dual metric/imperial display, and inline subtraction expressions such as <code>2130 - 30</code> or <code>36 - 1/4</code> that compute the finished cut dimension while preserving the formula in your exported spec table.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is CaliperShot a monthly subscription or cloud app?</summary>
+          <div class="faq-body">
+            <p>Never. CaliperShot runs 100% offline with zero cloud servers, zero user accounts, and zero telemetry. After your 1-Project / 7-Day Free Trial, unlimited projects are a single $14.99 USD one-time purchase.</p>
+          </div>
+        </details>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 UncloudingEssentials &middot; CaliperShot</p>
-    <p style="margin-top:8px;">
-      <a href="/">Developer Portal</a>
-      <a href="/privacy/">Privacy Policy</a>
-      <a href="/terms/">Terms of Service</a>
-      <a href="mailto:uncloudingessentials@gmail.com">Support (uncloudingessentials@gmail.com)</a>
-    </p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brandmark" aria-hidden="true">u</span>
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Developer Portal</a>
+          <a href="https://apps.apple.com/app/id6839509822">App Store</a>
+          <a href="/CaliperShot/support.html">CaliperShot Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+          <a href="https://uncloudingessentials.com/" target="_blank" rel="noopener">Main Website ↗</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 CaliperShot &middot; UncloudingEssentials. All rights reserved.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

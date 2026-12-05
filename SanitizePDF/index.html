@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SanitizePDF — 100% Offline PDF Redactor, 300+ DPI Flattener, ID Watermarker & Scanner for iPhone & iPad</title>
+  <title>SanitizePDF — 100% Offline PDF Redactor, 300+ DPI Flattener, ID Watermarker &amp; Scanner for iPhone &amp; iPad</title>
   <meta name="description" content="Stop sending black-boxed PDFs that anyone can copy-paste underneath. SanitizePDF permanently flattens PDFs into 300+ DPI pixels, scrubs EXIF/XMP metadata, and stamps anti-fraud watermarks 100% offline with zero subscriptions.">
   <meta name="keywords" content="sanitize pdf, redact pdf iphone, flatten pdf offline, blackout pdf ssn, remove pdf metadata ios, anti-fraud id watermark rental application, offline pdf scanner no subscription">
   <link rel="canonical" href="https://uncloudingessentials.github.io/SanitizePDF/">
-  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/svg+xml" href="/SanitizePDF/assets/icon.svg">
 
   <!-- Official Apple Smart App Banner for iOS & iPadOS Safari -->
   <meta name="apple-itunes-app" content="app-id=6839132973">
@@ -15,15 +15,14 @@
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="SanitizePDF — Black Boxes Don't Hide Sensitive PDFs (100% Offline)">
-  <meta property="og:description" content="Permanently destroy hidden PDF text layers into 300+ DPI pixels, scrub EXIF metadata & fuse diagonal anti-fraud watermarks on iPhone & iPad. Zero cloud uploads, zero subscriptions.">
+  <meta property="og:description" content="Permanently destroy hidden PDF text layers into 300+ DPI pixels, scrub EXIF metadata &amp; fuse diagonal anti-fraud watermarks on iPhone &amp; iPad. Zero cloud uploads, zero subscriptions.">
   <meta property="og:url" content="https://uncloudingessentials.github.io/SanitizePDF/">
   <meta property="og:image" content="https://uncloudingessentials.github.io/SanitizePDF/assets/fb_cover_sanitizepdf_v2.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SanitizePDF — 100% Offline PDF Redactor & 300+ DPI Flattener">
-  <meta name="twitter:description" content="Destroy hidden copyable text under PDF black boxes, scrub EXIF metadata & stamp anti-fraud watermarks 100% offline. 2-Doc Free Trial.">
+  <meta name="twitter:title" content="SanitizePDF — 100% Offline PDF Redactor &amp; 300+ DPI Flattener">
+  <meta name="twitter:description" content="Destroy hidden copyable text under PDF black boxes, scrub EXIF metadata &amp; stamp anti-fraud watermarks 100% offline. 2-Doc Free Trial.">
   <meta name="twitter:image" content="https://uncloudingessentials.github.io/SanitizePDF/assets/fb_cover_sanitizepdf_v2.png">
 
-  <!-- Schema.org SoftwareApplication + FAQPage JSON-LD for Google & AI Search -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -83,246 +82,212 @@
   }
   </script>
 
-  <style>
-    :root {
-      --emerald: #10b981;
-      --emerald-light: #34d399;
-      --sky: #38bdf8;
-      --amber: #fbbf24;
-      --bg: #050b11;
-      --surface: #0d1722;
-      --card: #111f2e;
-      --border: rgba(52, 211, 153, 0.25);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at 50% 0%, #0b2922 0%, var(--bg) 45%);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    a { color: var(--emerald-light); text-decoration: none; }
-    header {
-      max-width: 1180px; margin: 0 auto; padding: 18px 24px;
-      display: flex; justify-content: space-between; align-items: center;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.15);
-    }
-    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; color: #fff; }
-    .brand img { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border); }
-    .brand span { color: var(--emerald-light); }
-    .nav { display: flex; align-items: center; gap: 20px; font-size: 14px; }
-    .nav a { color: var(--muted); font-weight: 600; }
-    .nav a:hover { color: #fff; }
-    .nav .btn-sm {
-      background: var(--emerald); color: #04130e; padding: 8px 16px;
-      border-radius: 999px; font-weight: 800;
-    }
-    .hero {
-      max-width: 1060px; margin: 0 auto; padding: 64px 24px 44px; text-align: center;
-    }
-    .pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(52, 211, 153, 0.4);
-      color: var(--emerald-light); padding: 7px 18px; border-radius: 999px;
-      font-size: 13px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase;
-      margin-bottom: 22px;
-    }
-    h1 {
-      font-size: clamp(34px, 5.5vw, 58px); font-weight: 900; line-height: 1.08;
-      letter-spacing: -1.2px; margin-bottom: 20px;
-    }
-    h1 span { color: var(--emerald-light); }
-    .lead {
-      font-size: clamp(17px, 2.2vw, 21px); color: #cbd5e1;
-      max-width: 780px; margin: 0 auto 32px;
-    }
-    .cta-row {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 18px;
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, #10b981, #059669);
-      color: #ffffff; font-weight: 800; font-size: 17px;
-      padding: 15px 30px; border-radius: 14px;
-      box-shadow: 0 14px 35px rgba(16, 185, 129, 0.35);
-      display: inline-flex; align-items: center; gap: 10px;
-      transition: transform 0.15s ease;
-    }
-    .btn-primary:hover { transform: translateY(-2px); color: #fff; }
-    .btn-secondary {
-      background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(148, 163, 184, 0.3);
-      color: #e2e8f0; font-weight: 700; font-size: 16px;
-      padding: 15px 24px; border-radius: 14px;
-    }
-    .trust-note { font-size: 13px; color: var(--muted); }
-    .hero-banner {
-      max-width: 1100px; margin: 28px auto 0; padding: 0 20px;
-    }
-    .hero-banner img {
-      width: 100%; border-radius: 22px; border: 1px solid var(--border);
-      box-shadow: 0 28px 70px rgba(0,0,0,0.65);
-    }
-    .section { max-width: 1120px; margin: 0 auto; padding: 64px 24px; }
-    .section-title { font-size: 32px; font-weight: 900; text-align: center; margin-bottom: 12px; }
-    .section-sub { text-align: center; color: var(--muted); max-width: 720px; margin: 0 auto 40px; font-size: 17px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
-    .card {
-      background: var(--card); border: 1px solid rgba(148, 163, 184, 0.18);
-      border-radius: 18px; padding: 26px;
-    }
-    .card h3 { font-size: 20px; margin-bottom: 10px; color: var(--emerald-light); }
-    .card p { color: #cbd5e1; font-size: 15px; }
-    .showcase-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 28px; }
-    @media (max-width: 560px) { .showcase-grid { grid-template-columns: 1fr; } }
-    .showcase-item {
-      background: var(--surface); border: 1px solid rgba(148, 163, 184, 0.2);
-      border-radius: 20px; overflow: hidden;
-    }
-    .showcase-item img { width: 100%; display: block; }
-    .showcase-caption { padding: 20px 24px; }
-    .showcase-caption h4 { font-size: 19px; margin-bottom: 6px; color: #fff; }
-    .showcase-caption p { font-size: 14.5px; color: var(--muted); }
-    .jan1-box {
-      background: linear-gradient(135deg, rgba(49, 46, 129, 0.55), rgba(6, 78, 59, 0.55));
-      border: 1px solid rgba(52, 211, 153, 0.45);
-      border-radius: 24px; padding: 36px; margin-top: 24px;
-    }
-    .faq-list { max-width: 860px; margin: 0 auto; display: grid; gap: 16px; }
-    .faq-item {
-      background: var(--surface); border: 1px solid rgba(148, 163, 184, 0.18);
-      border-radius: 16px; padding: 22px 26px;
-    }
-    .faq-item h4 { font-size: 17px; color: #fff; margin-bottom: 8px; }
-    .faq-item p { font-size: 15px; color: #cbd5e1; }
-    footer {
-      border-top: 1px solid rgba(148, 163, 184, 0.15);
-      padding: 40px 24px; text-align: center; color: var(--muted); font-size: 14px;
-    }
-  </style>
+  <link rel="stylesheet" href="/assets/brand.css">
 </head>
 <body>
-  <header>
-    <a href="/SanitizePDF/" class="brand">
-      <img src="assets/icon.svg" alt="SanitizePDF Icon">
-      <div>Sanitize<span>PDF</span></div>
-    </a>
-    <nav class="nav">
-      <a href="#features">v1.0 Features</a>
-      <a href="#jan1-suite">Jan 1 v2.0 Suite</a>
-      <a href="#faq">FAQ</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="https://apps.apple.com/app/id6839132973" class="btn-sm">Download on App Store</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brandmark" aria-hidden="true">u</span>
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/SanitizePDF/">
+          <img src="/SanitizePDF/assets/icon.svg" alt="SanitizePDF icon">
+          <span>SanitizePDF</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/SanitizePDF/" class="active">Overview</a>
+        <a href="#features">v1.0 Security</a>
+        <a href="#jan1-suite">Jan 1 v2.0 Suite</a>
+        <a href="#faq">FAQ</a>
+        <a href="/SanitizePDF/support.html">Support</a>
+        <a href="/">All Apps</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839132973">App Store ↗</a>
+      </div>
+    </div>
   </header>
 
-  <section class="hero">
-    <div class="pill">● 100% Offline on iPhone &amp; iPad • Apple Privacy Label: Data Not Collected</div>
-    <h1>Black Boxes Don’t Hide <span>Sensitive PDFs.</span></h1>
-    <p class="lead">
-      Drawing a black rectangle in standard PDF markup tools leaves your <strong>Social Security Number, bank account, and salary copy-pasteable underneath</strong>. SanitizePDF permanently destroys hidden text layers into <strong>300+ DPI pixels</strong>, scrubs EXIF/XMP metadata, and fuses diagonal anti-fraud watermarks—<strong>100% offline with zero subscriptions.</strong>
-    </p>
-    <div class="cta-row">
-      <a href="https://apps.apple.com/app/id6839132973" class="btn-primary">
-        <span> Download Free on the App Store</span>
-      </a>
-      <a href="#jan1-suite" class="btn-secondary">
-        See Jan 1 v2.0 Free Upgrade Roadmap →
-      </a>
-    </div>
-    <p class="trust-note">
-      ✓ Includes 2-Document Full-Quality Free Trial &nbsp;•&nbsp; ✓ Early-Adopter Lifetime Unlock: <strong>$9.99 USD Till Jan 1, 2027</strong> ($29.99 After) &nbsp;•&nbsp; ✓ Zero Cloud Uploads
-    </p>
-
-    <div class="hero-banner">
-      <img src="assets/fb_post_v1_redact_watermark.png" alt="SanitizePDF 1.0 Offline 300+ DPI Redaction, Anti-Fraud Watermarking, and Automated Post-Export Security Audit">
-    </div>
-  </section>
-
-  <section id="features" class="section">
-    <h2 class="section-title">Available Now in SanitizePDF 1.0 (iPhone &amp; iPad)</h2>
-    <p class="section-sub">Engineered for high-stakes documents: bank statements, tax returns, driver licenses, passports, leases, and client contracts.</p>
-    <div class="grid-3">
-      <div class="card">
-        <h3>1. True 300+ DPI Pixel Flattening</h3>
-        <p>Destroys underlying vector text streams, hidden form fields, annotation history, and embedded scripts by rendering every page into a crisp 300+ DPI pixel raster.</p>
-      </div>
-      <div class="card">
-        <h3>2. Automated Post-Export Audit</h3>
-        <p>Every exported PDF is automatically re-parsed on-device to verify <strong>0 selectable characters</strong> remain under redacted zones and <strong>100% of EXIF/XMP metadata</strong> is stripped.</p>
-      </div>
-      <div class="card">
-        <h3>3. Anti-Fraud Diagonal Watermarks</h3>
-        <p>Stamp customizable diagonal watermarks (e.g., <em>"FOR RENTAL APPLICATION ONLY — DO NOT DUPLICATE"</em>) directly into page pixels so your ID or paystub cannot be reused.</p>
-      </div>
-      <div class="card">
-        <h3>4. Auto-Detect PII + Mosaic/Blackout</h3>
-        <p>Drag Blackout, Mosaic, or Whiteout zones—or tap Auto-Detect PII to locate SSNs, account numbers, routing numbers, dates of birth, emails, and phones in one tap.</p>
-      </div>
-      <div class="card">
-        <h3>5. Auto-Trim Camera Scanner</h3>
-        <p>Capture physical paper documents with neural edge detection, keystone perspective correction, and natural studio illumination leveling—100% offline.</p>
-      </div>
-      <div class="card">
-        <h3>6. Native Cloud &amp; Local Files Save</h3>
-        <p>Open from and save directly to On My iPhone, On My iPad, and personal cloud drives through native iOS/iPadOS system pickers with zero intermediary servers.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="jan1-suite" class="section">
-    <div class="jan1-box">
-      <div class="pill" style="background:rgba(251,191,36,0.18);border-color:#fbbf24;color:#fbbf24;">★ Coming January 1, 2027 • Included Free for $9.99 Early-Adopter Lifetime Owners</div>
-      <h2 class="section-title" style="text-align:left;">SanitizePDF v2.0 All-in-One Offline Suite Expansion (Available Jan 1, 2027)</h2>
-      <p style="color:#e2e8f0;margin-bottom:28px;font-size:16.5px;">
-        Lock in your One-Time Lifetime License at <strong>$9.99 USD before January 1, 2027</strong> (moving to $29.99 USD on Jan 1) and automatically receive our 3-Mode All-in-One Offline Suite update on New Year’s Day at zero extra cost:
-      </p>
-      <div class="showcase-grid">
-        <div class="showcase-item">
-          <img src="assets/fb_post_jan1_mode2_sign_compress.png" alt="Mode 2 Launching Jan 1, 2027: Wet-Ink Signature, Page Organizer and Under 1MB 2MB 5MB Portal PDF Compressor">
-          <div class="showcase-caption">
-            <h4>Mode 2 (Available Jan 1, 2027): Sign, Pages &amp; Exact-Target Portal Compressor</h4>
-            <p>Wet-ink Signature Pad, Date &amp; Form Text Stamps, Page Reorder/Rotate/Delete/Merge, High-Contrast B&amp;W Filters, and 1-tap Portal PDF Compressor guaranteed under 1 MB, 2 MB, or 5 MB.</p>
-          </div>
+  <main>
+    <!-- Editorial Hero -->
+    <section class="wrap hero-split">
+      <div>
+        <div class="eyebrow">100% Offline on iPhone &amp; iPad · Apple Label: Data Not Collected</div>
+        <h1 class="hero-title">Black boxes don’t hide<br><em>sensitive PDFs.</em></h1>
+        <p class="hero-lead">
+          Drawing a black rectangle in standard markup tools leaves your <strong>SSN, bank account, and salary copy-pasteable underneath</strong>. SanitizePDF destroys hidden vector text into <strong>300+ DPI pixels</strong>, scrubs EXIF/XMP metadata, and fuses anti-fraud ID watermarks—100% offline.
+        </p>
+        <div class="btn-row" style="margin-bottom:18px;">
+          <a class="button dark" href="https://apps.apple.com/app/id6839132973">Download Free on App Store</a>
+          <a class="button sage" href="#jan1-suite">See Jan 1 v2.0 Free Upgrade →</a>
         </div>
-        <div class="showcase-item">
-          <img src="assets/fb_post_jan1_mode3_scan_to_odt.png" alt="Mode 3 Launching Jan 1, 2027: Smart Offline OCR to Editable OpenDocument ODT">
-          <div class="showcase-caption">
-            <h4>Mode 3 (Available Jan 1, 2027): Smart Offline Scan-to-Editable Document (.ODT)</h4>
-            <p>On-device optical character recognition with 3-pass clarity auto-tuning and inline image capture that generates open-standard ISO/IEC 26300 (.odt) files (with automatic PDF fallback for illegible scans).</p>
+        <p style="font-size:13.5px;color:var(--muted);margin:0;">
+          ✓ 2-Document Full-Quality Free Trial &nbsp;·&nbsp; ✓ Early-Adopter Lifetime Unlock: <strong>$9.99 USD until Jan 1, 2027</strong> ($29.99 after)
+        </p>
+      </div>
+
+      <div class="hero-art">
+        <img src="/SanitizePDF/assets/fb_post_v1_redact_watermark.png" alt="SanitizePDF 300+ DPI pixel flattening, anti-fraud watermarking, and post-export security audit">
+        <div class="hero-art-caption">Automated post-export verification confirms 0 selectable text characters remain under redacted regions.</div>
+      </div>
+    </section>
+
+    <!-- v1.0 Features -->
+    <section id="features" class="wrap section" style="padding-top:20px;">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Available Today in v1.0</div>
+          <h2>True pixel destruction.<br><em>Zero cloud exposure.</em></h2>
+        </div>
+        <p>Engineered for high-stakes paperwork: bank statements, tax returns, driver licenses, passports, rental applications, and client contracts.</p>
+      </div>
+
+      <div class="card-grid-3">
+        <article class="sage-card">
+          <span class="card-kicker">01 · Irreversible Raster</span>
+          <h3>True 300+ DPI Pixel Flattening</h3>
+          <p>Destroys underlying vector text streams, hidden form fields, annotation history, and embedded scripts by rendering every page into a crisp 300+ DPI pixel image.</p>
+        </article>
+
+        <article class="sage-card">
+          <span class="card-kicker">02 · Self-Verifying</span>
+          <h3>Automated Post-Export Audit</h3>
+          <p>Every exported PDF is re-parsed locally on your device to verify <strong>0 selectable characters</strong> remain and <strong>100% of EXIF/XMP metadata</strong> is stripped clean.</p>
+        </article>
+
+        <article class="sage-card">
+          <span class="card-kicker">03 · Identity Theft Defense</span>
+          <h3>Anti-Fraud Diagonal Watermarks</h3>
+          <p>Fuse custom diagonal watermarks (e.g., <em>"FOR RENTAL APPLICATION ONLY — DO NOT DUPLICATE"</em>) directly into page pixels so your ID or paystub cannot be reused.</p>
+        </article>
+
+        <article class="paper-card">
+          <span class="card-kicker">04 · Smart Redaction</span>
+          <h3>Auto-Detect PII + Mosaic/Blackout</h3>
+          <p>Drag Blackout, Mosaic, or Whiteout zones manually—or tap Auto-Detect PII to highlight SSNs, account numbers, routing numbers, dates of birth, emails, and phones.</p>
+        </article>
+
+        <article class="paper-card">
+          <span class="card-kicker">05 · Paper Capture</span>
+          <h3>Auto-Trim Camera Scanner</h3>
+          <p>Scan physical documents with on-device edge detection, keystone perspective correction, and studio illumination leveling—without sending a single frame online.</p>
+        </article>
+
+        <article class="paper-card">
+          <span class="card-kicker">06 · Direct System Picker</span>
+          <h3>Local &amp; Personal Drive Save</h3>
+          <p>Open from and save directly to On My iPhone, On My iPad, and personal cloud drives via native iOS/iPadOS system pickers with zero intermediary servers.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Jan 1, 2027 v2.0 Suite Band -->
+    <section id="jan1-suite" class="band-navy">
+      <div class="wrap">
+        <div class="principles-intro">
+          <div>
+            <div class="eyebrow light">Coming January 1, 2027 · Free for Early-Adopter Owners</div>
+            <h2>SanitizePDF v2.0.<br><em>Included at no extra cost.</em></h2>
           </div>
+          <p>
+            Lock in your One-Time Lifetime License at <strong style="color:#fff;">$9.99 USD before January 1, 2027</strong> (moving to $29.99 USD on Jan 1) and automatically receive our 3-Mode All-in-One Offline Document Suite expansion on New Year’s Day.
+          </p>
+        </div>
+
+        <div class="card-grid-2">
+          <article class="hero-art" style="padding:22px;background:#1d2d47;">
+            <img src="/SanitizePDF/assets/fb_post_jan1_mode2_sign_compress.png" alt="Mode 2 Launching Jan 1, 2027: Wet-Ink Signature, Page Organizer and Under 1MB 2MB 5MB Portal PDF Compressor">
+            <div style="padding:18px 4px 4px;">
+              <span class="eyebrow light" style="margin-bottom:8px;">Mode 02 · Launching Jan 1, 2027</span>
+              <h3 style="font-size:21px;margin-bottom:8px;">Sign, Organize &amp; Exact-Target Portal Compressor</h3>
+              <p style="margin:0;font-size:15px;">Wet-ink Signature Pad, Date &amp; Form Text Stamps, Page Reorder/Rotate/Delete/Merge, High-Contrast B&amp;W Filters, and 1-tap Portal Compressor guaranteed under 1 MB, 2 MB, or 5 MB.</p>
+            </div>
+          </article>
+
+          <article class="hero-art" style="padding:22px;background:#1d2d47;">
+            <img src="/SanitizePDF/assets/fb_post_jan1_mode3_scan_to_odt.png" alt="Mode 3 Launching Jan 1, 2027: Smart Offline OCR to Editable OpenDocument ODT">
+            <div style="padding:18px 4px 4px;">
+              <span class="eyebrow light" style="margin-bottom:8px;">Mode 03 · Launching Jan 1, 2027</span>
+              <h3 style="font-size:21px;margin-bottom:8px;">Smart Offline Scan-to-Editable Document (.ODT)</h3>
+              <p style="margin:0;font-size:15px;">On-device optical character recognition with 3-pass clarity auto-tuning and inline image capture that exports open-standard ISO/IEC 26300 (<code>.odt</code>) files—100% offline.</p>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="faq" class="section">
-    <h2 class="section-title">Frequently Asked Questions</h2>
-    <p class="section-sub">Honest answers on PDF redaction security, offline privacy, and one-time licensing.</p>
-    <div class="faq-list">
-      <div class="faq-item">
-        <h4>Why does drawing a black box in standard PDF editors fail to protect my SSN or account number?</h4>
-        <p>Most PDF markup apps simply place a black shape layer above the text while leaving the underlying PDF text stream untouched. Anyone who receives that PDF can drag their cursor over the black box, copy-paste the hidden text, or delete the rectangle. SanitizePDF destroys the vector text layer completely by flattening each page into 300+ DPI pixels and verifying 0 selectable characters remain.</p>
+    <!-- FAQ -->
+    <section id="faq" class="wrap-narrow section">
+      <div class="section-head" style="margin-bottom:28px;">
+        <div>
+          <div class="eyebrow">Security &amp; Licensing FAQ</div>
+          <h2>Honest answers on<br><em>true PDF sanitization.</em></h2>
+        </div>
       </div>
-      <div class="faq-item">
-        <h4>Are my documents ever uploaded to any cloud server or AI training service?</h4>
-        <p>No. SanitizePDF operates 100% locally on your iPhone or iPad—even in Airplane Mode. We have zero backend servers, zero user accounts, and zero telemetry.</p>
+
+      <div class="faq-stack">
+        <details class="faq-item" open>
+          <summary>Why does drawing a black box in standard PDF editors fail to protect my SSN or account number?</summary>
+          <div class="faq-body">
+            <p>Most PDF markup tools simply place a black vector rectangle above the page while leaving the underlying PDF text stream untouched. Anyone who receives that file can drag their cursor across the black box, copy-paste the hidden numbers, or delete the rectangle. SanitizePDF destroys the vector text layer completely by flattening each page into 300+ DPI pixels and verifying 0 selectable characters remain.</p>
+          </div>
+        </details>
+
+        <details class="faq-item" open>
+          <summary>Are my documents ever uploaded to any cloud server or AI training service?</summary>
+          <div class="faq-body">
+            <p>Never. SanitizePDF operates 100% locally on your iPhone or iPad—even in Airplane Mode. We operate zero backend servers, require zero user accounts, and collect zero telemetry.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How does the 2-Document Free Trial &amp; One-Time Lifetime License work?</summary>
+          <div class="faq-body">
+            <p>Every feature is unlocked during your 2-document free trial so you can verify full 300+ DPI flattening, PII detection, anti-fraud watermarking, and post-export security checks firsthand. Unlocking unlimited documents forever is a single one-time purchase ($9.99 USD until Jan 1, 2027; $29.99 USD thereafter)—never a weekly or monthly subscription.</p>
+          </div>
+        </details>
       </div>
-      <div class="faq-item">
-        <h4>How does the 2-Document Free Trial &amp; One-Time Lifetime License work?</h4>
-        <p>Every feature is unlocked during your 2-document free trial so you can test full 300+ DPI flattening, PII detection, watermarking, and verification with zero watermarks added. Unlocking unlimited documents forever is a single one-time purchase ($9.99 USD until Jan 1, 2027; $29.99 USD thereafter)—never a weekly or monthly subscription.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brandmark" aria-hidden="true">u</span>
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Developer Portal</a>
+          <a href="https://apps.apple.com/app/id6839132973">App Store</a>
+          <a href="/SanitizePDF/support.html">SanitizePDF Support</a>
+          <a href="https://www.facebook.com/profile.php?id=61596917792808" target="_blank" rel="noopener">Facebook Community</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SanitizePDF &middot; UncloudingEssentials. All rights reserved.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
       </div>
     </div>
-  </section>
-
-  <footer>
-    <p style="margin-bottom:10px;">
-      <strong>SanitizePDF by UncloudingEssentials</strong> &nbsp;|&nbsp;
-      <a href="https://apps.apple.com/app/id6839132973">App Store</a> &nbsp;|&nbsp;
-      <a href="https://www.facebook.com/profile.php?id=61596917792808">Official Facebook Support Page</a> &nbsp;|&nbsp;
-      <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
-    </p>
-    <p>&copy; 2026 UncloudingEssentials. All rights reserved. &nbsp;|&nbsp; <a href="/privacy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="/terms/">Terms of Service &amp; EULA</a></p>
   </footer>
 </body>
 </html>

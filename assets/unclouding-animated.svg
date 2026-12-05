@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Unclouding Essentials</title>
+  <style>
+    .opening { transform-origin: 128px 50px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .opening { animation: open-cloud 1.15s cubic-bezier(.23,1,.32,1) both; }
+      @keyframes open-cloud {
+        from { transform: scaleY(.18); }
+        to { transform: scaleY(1); }
+      }
+    }
+  </style>
+  <rect width="256" height="256" rx="60" fill="#0b1030"/>
+  <defs>
+    <mask id="cloud-cut">
+      <rect width="256" height="256" fill="white"/>
+      <path class="opening" fill="black" d="M105 0h58v116c0 18-12 31-28 31s-30-13-30-31z"/>
+    </mask>
+  </defs>
+  <path mask="url(#cloud-cut)" fill="#ff6900" d="M105 58c-27-18-62 6-56 39-26-3-37 30-16 44-8 28 15 57 44 57h99c31 0 57-26 51-56 22-15 6-47-16-44 6-25-18-49-46-41-21 7-38 10-60 1z"/>
+</svg>

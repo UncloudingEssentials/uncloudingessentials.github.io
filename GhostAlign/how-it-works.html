@@ -5,214 +5,161 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How It Works — GhostAlign Precision Trade Camera</title>
   <meta name="description" content="Step-by-step walkthrough of GhostAlign's live ghost-overlay alignment viewfinder and instant PDF proof sheet generator.">
-  <link rel="icon" type="image/svg+xml" href="assets/icon-192.svg">
-  <style>
-    :root {
-      --primary: #38bdf8;
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --text-muted: #94a3b8;
-    }
-    * { box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
-      color: var(--text);
-      background-color: var(--bg);
-      margin: 0;
-      padding: 0;
-    }
-    header {
-      border-bottom: 1px solid var(--border);
-      padding: 16px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .logo-container {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: var(--text);
-      font-weight: 700;
-      font-size: 20px;
-    }
-    .nav-links a {
-      color: var(--text-muted);
-      text-decoration: none;
-      font-size: 15px;
-      margin-left: 20px;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--primary); }
-    .hero {
-      text-align: center;
-      padding: 60px 20px 40px 20px;
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    h1 { font-size: 44px; font-weight: 800; margin: 0 0 16px 0; color: #ffffff; }
-    .hero p { font-size: 20px; color: var(--text-muted); }
-    .steps-container {
-      max-width: 1000px;
-      margin: 0 auto 80px auto;
-      padding: 0 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 60px;
-    }
-    .step-card {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: center;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 36px;
-    }
-    .step-card.reverse {
-      grid-template-columns: 1fr 1fr;
-      direction: rtl;
-    }
-    .step-card.reverse > * {
-      direction: ltr;
-    }
-    .step-num {
-      display: inline-block;
-      background: rgba(56, 189, 248, 0.15);
-      color: var(--primary);
-      font-weight: 800;
-      font-size: 15px;
-      padding: 6px 14px;
-      border-radius: 6px;
-      margin-bottom: 12px;
-    }
-    .step-title {
-      font-size: 28px;
-      font-weight: 800;
-      margin: 0 0 14px 0;
-      color: #ffffff;
-    }
-    .step-desc {
-      color: var(--text-muted);
-      font-size: 16px;
-      margin-bottom: 20px;
-    }
-    .step-img {
-      width: 100%;
-      height: auto;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 14px 28px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 16px;
-      text-decoration: none;
-      background: var(--primary);
-      color: #0f172a;
-      transition: all 0.2s;
-    }
-    .btn:hover { background: #7dd3fc; }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 40px 20px;
-      text-align: center;
-      color: #64748b;
-      font-size: 14px;
-    }
-    footer a { color: var(--text-muted); text-decoration: none; margin: 0 12px; }
-    @media (max-width: 768px) {
-      .step-card, .step-card.reverse {
-        grid-template-columns: 1fr;
-        direction: ltr;
-      }
-    }
-  </style>
+  <link rel="canonical" href="https://uncloudingessentials.github.io/GhostAlign/how-it-works.html">
+  <link rel="icon" type="image/svg+xml" href="/GhostAlign/assets/icon-192.svg">
+  <meta name="apple-itunes-app" content="app-id=6839135942">
+  <link rel="stylesheet" href="/assets/brand.css">
 </head>
 <body>
-  <header>
-    <a href="index.html" class="logo-container">
-      <img src="assets/icon-192.svg" alt="GhostAlign Logo" style="width: 36px; height: 36px; border-radius: 8px;">
-      <span>GhostAlign</span>
-    </a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="how-it-works.html" style="color: var(--primary);">How It Works</a>
-      <a href="trades.html">Trade Solutions</a>
-      <a href="sample-pdf.html">Sample Report</a>
-      <a href="privacy.html">Privacy</a>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brandmark" aria-hidden="true">u</span>
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/GhostAlign/">
+          <img src="/GhostAlign/assets/icon-192.svg" alt="GhostAlign icon">
+          <span>GhostAlign</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/GhostAlign/">Overview</a>
+        <a href="/GhostAlign/how-it-works.html" class="active">How It Works</a>
+        <a href="/GhostAlign/trades.html">Trade Solutions</a>
+        <a href="/GhostAlign/sample-pdf.html">Sample PDF</a>
+        <a href="/GhostAlign/support.html">Support</a>
+        <a href="/privacy/ghostalign.html">Privacy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839135942">App Store ↗</a>
+      </div>
     </div>
   </header>
 
-  <section class="hero">
-    <h1>How GhostAlign Eliminates Angle Drift</h1>
-    <p>A simple 3-step workflow engineered for the job site. Works 100% offline with zero cloud lag.</p>
-  </section>
-
-  <div class="steps-container">
-    <!-- Step 1 -->
-    <div class="step-card">
-      <div>
-        <div class="step-num">STEP 1: INITIAL WALKTHROUGH</div>
-        <h2 class="step-title">Snap the "Before" Photo</h2>
-        <p class="step-desc">When arriving at the customer's property or vehicle, open GhostAlign and snap your initial walkthrough photos. Enter client contact details (name, phone, vehicle/property notes) to keep every job organized.</p>
-        <p style="color: #38bdf8; font-size: 14px; font-weight: 600;">⚡ 100% On-Device · Works in basements & rural areas with no signal</p>
+  <main>
+    <section class="wrap hero-center">
+      <div class="eyebrow">3-Step Jobsite Workflow</div>
+      <h1 class="page-title">Eliminate angle drift.<br><em>Prove the work in seconds.</em></h1>
+      <p class="hero-lead" style="max-width:680px;">
+        Engineered for one-handed capture on ladders, driveways, and shop floors—100% offline with zero cloud upload lag.
+      </p>
+      <div class="btn-row">
+        <a class="button dark" href="https://apps.apple.com/app/id6839135942">Download GhostAlign on App Store</a>
+        <a class="button sage" href="/GhostAlign/app/">Try Interactive Web Demo (30 Samples) →</a>
       </div>
-      <div>
-        <img src="screenshots/1_job_list.png" alt="GhostAlign Job List Interface" class="step-img">
+    </section>
+
+    <section class="wrap" style="padding-bottom:84px;">
+      <div class="showcase-stack">
+        <!-- Step 1 -->
+        <article class="showcase-row sage-surface">
+          <div class="showcase-copy">
+            <span class="tag-pill">Step 01 · Initial Walkthrough</span>
+            <h3>Snap the "Before" Photo</h3>
+            <p>When arriving at the customer's property or vehicle, open GhostAlign and snap your initial walkthrough angles. Log client contact details, property or vehicle notes, and pre-existing damage observations inside an organized local job folder.</p>
+            <ul class="check-list">
+              <li>100% on-device storage—works in basements &amp; rural areas with zero signal</li>
+              <li>Unlimited inspection angles organized cleanly per job</li>
+            </ul>
+          </div>
+          <div class="showcase-media dark-frame">
+            <img src="/GhostAlign/screenshots/1_job_list.png" alt="GhostAlign Job List Interface">
+          </div>
+        </article>
+
+        <!-- Step 2 -->
+        <article class="showcase-row reverse">
+          <div class="showcase-copy">
+            <span class="tag-pill">Step 02 · Optical Alignment</span>
+            <h3>Line Up the Live Ghost Overlay</h3>
+            <p>Once the job is complete, tap the original angle in GhostAlign. Your "Before" photo is projected semi-transparently directly over the live camera viewfinder—slide the opacity bar, match body lines or trim corners, and tap the shutter.</p>
+            <ul class="check-list">
+              <li>Smooth 0–100% live ghost opacity slider</li>
+              <li>Rule-of-thirds grid &amp; horizon crosshairs prevent perspective jump</li>
+            </ul>
+          </div>
+          <div class="showcase-media dark-frame">
+            <img src="/GhostAlign/screenshots/viewfinder_ghost_overlay.png" alt="GhostAlign Viewfinder Ghost Overlay">
+          </div>
+        </article>
+
+        <!-- Step 3 -->
+        <article class="showcase-row sage-surface">
+          <div class="showcase-copy">
+            <span class="tag-pill">Step 03 · Dispute Protection</span>
+            <h3>Export the Branded Client PDF</h3>
+            <p>Inspect your matched pair in the 50/50 Comparison Studio, then tap <strong>Client PDF Proof</strong>. GhostAlign formats a crisp, timestamped inspection report bearing your company logo and contractor license number—ready to text, email, or AirDrop before leaving the driveway.</p>
+            <ul class="check-list">
+              <li>Includes pre-existing condition notes &amp; homeowner sign-off block</li>
+              <li>Also exports 4K side-by-side &amp; split social media collages</li>
+            </ul>
+            <div class="btn-row" style="margin-top:18px;">
+              <a class="underline-link" href="/GhostAlign/sample-pdf.html">Inspect a live Sample Client PDF →</a>
+            </div>
+          </div>
+          <div class="showcase-media dark-frame">
+            <img src="/GhostAlign/screenshots/sample_client_proof_sheet.png" alt="GhostAlign Client Proof Sheet">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band-navy">
+      <div class="wrap principles-intro" style="margin-bottom:0;align-items:center;">
+        <div>
+          <div class="eyebrow light">Test It Right in Your Browser</div>
+          <h2>Explore 30 real<br><em>trade transformations.</em></h2>
+        </div>
+        <div>
+          <p style="margin-bottom:24px;">
+            Open our read-only interactive Web Demo pre-loaded with 30 matched Before &amp; After pairs to try the 50/50 Comparison Slider and PDF Proof Sheet generator right now—or download the full camera app on iPhone &amp; iPad.
+          </p>
+          <div class="btn-row">
+            <a class="button lime" href="/GhostAlign/app/">Launch Interactive Web Demo →</a>
+            <a class="button outline" style="background:transparent;color:#fff;border-color:#425065;" href="https://apps.apple.com/app/id6839135942">Download on App Store ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brandmark" aria-hidden="true">u</span>
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Developer Portal</a>
+          <a href="/GhostAlign/">GhostAlign</a>
+          <a href="/GhostAlign/trades.html">Trade Solutions</a>
+          <a href="/GhostAlign/sample-pdf.html">Sample PDF</a>
+          <a href="/GhostAlign/support.html">Support</a>
+          <a href="/privacy/ghostalign.html">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 GhostAlign &middot; UncloudingEssentials. All rights reserved.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
       </div>
     </div>
-
-    <!-- Step 2 -->
-    <div class="step-card reverse">
-      <div>
-        <div class="step-num">STEP 2: PRECISION ALIGNMENT</div>
-        <h2 class="step-title">Line Up the Live Ghost Overlay</h2>
-        <p class="step-desc">When the job is done, open the angle in GhostAlign. The app projects your original before photo as a semi-transparent "ghost" directly over your live camera viewfinder. Slide the opacity bar, line up the body lines, and tap shutter for a millimeter-perfect match.</p>
-        <p style="color: #38bdf8; font-size: 14px; font-weight: 600;">🎯 Rule-of-thirds grid & crosshairs ensure zero perspective jump</p>
-      </div>
-      <div>
-        <img src="screenshots/viewfinder_ghost_overlay.png" alt="GhostAlign Viewfinder Ghost Overlay" class="step-img">
-      </div>
-    </div>
-
-    <!-- Step 3 -->
-    <div class="step-card">
-      <div>
-        <div class="step-num">STEP 3: DISPUTE PROTECTION</div>
-        <h2 class="step-title">Export the Branded Client PDF</h2>
-        <p class="step-desc">Review your matched pair in the 50/50 comparison studio, then tap "Export Client PDF". GhostAlign instantly formats a clean, timestamped inspection report with your company logo and license number to text or email directly to the homeowner.</p>
-        <p style="color: #38bdf8; font-size: 14px; font-weight: 600;">📄 Text, email, or AirDrop to settle disputes in 30 seconds</p>
-      </div>
-      <div>
-        <img src="screenshots/sample_client_proof_sheet.png" alt="GhostAlign Client Proof Sheet" class="step-img">
-      </div>
-    </div>
-  </div>
-
-  <div style="text-align: center; margin-bottom: 80px;">
-    <a href="app/" class="btn">Launch Interactive Web Demo (30 Samples) ➔</a>
-  </div>
-
-  <footer>
-    <p>&copy; 2026 GhostAlign · Developed by Rahul Damodaran</p>
-    <p>
-      <a href="index.html">Home</a>
-      <a href="sample-pdf.html">Sample Report</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </p>
   </footer>
 </body>
 </html>
