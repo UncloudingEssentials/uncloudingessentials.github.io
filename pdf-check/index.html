@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free PDF Redaction &amp; Metadata Leak Checker (100% Offline in Browser) — SanitizePDF</title>
+  <meta name="description" content="Check if your redacted PDF still leaks copyable text underneath black boxes or exposes hidden Author, Creator, and EXIF metadata. 100% client-side in your browser — zero server uploads.">
+  <link rel="canonical" href="https://uncloudingessentials.github.io/pdf-check/">
+  <meta property="og:title" content="Is Your PDF Redaction Actually Safe? Free Browser Leak Checker">
+  <meta property="og:description" content="Test any PDF locally in your browser (zero uploads) to see if hidden text under black rectangles can still be copied or if metadata leaks private info.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uncloudingessentials.github.io/pdf-check/">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "PDF Redaction & Metadata Leak Checker",
+        "url": "https://uncloudingessentials.github.io/pdf-check/",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free 100% client-side browser tool that inspects PDF files for copyable text hidden beneath black-box annotations and exposed document metadata without uploading files to any server.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Unclouding Essentials",
+          "url": "https://uncloudingessentials.com/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does drawing a black box over a PDF hide the text?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually no. Standard PDF markup tools place a black vector rectangle on top of the existing text layer. Anyone who receives the file can often press Select All, Copy, and Paste to read the underlying SSN, bank number, or address."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I check if my PDF redaction is permanent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Run the PDF through this local browser checker (or press Ctrl+A / Cmd+A and paste into a plain text editor). A properly flattened pixel redaction has zero selectable text characters in the redacted areas and stripped Author/Creator metadata."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this tool upload my PDF to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. All inspection runs strictly inside your browser's local memory using JavaScript. No file bytes, extracted text, or metadata ever leave your device."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111a2e;
+      --card-2: #16223b;
+      --border: #233252;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.15);
+      --cyan: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--emerald); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 64px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px; margin-bottom: 28px;
+      padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 0.95rem; letter-spacing: 0.03em; color: var(--text); }
+    .brand span { color: var(--emerald); }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; color: var(--emerald);
+      background: var(--emerald-soft); border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 5px 12px; border-radius: 999px;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.8vw, 2.5rem);
+      line-height: 1.18; margin: 0 0 12px; letter-spacing: -0.02em;
+    }
+    .lead { color: var(--muted); font-size: 1.05rem; margin: 0 0 26px; max-width: 720px; }
+
+    .dropzone {
+      background: var(--card);
+      border: 2px dashed #334a78;
+      border-radius: 18px;
+      padding: 36px 22px;
+      text-align: center;
+      transition: border-color 0.15s, background 0.15s;
+      cursor: pointer;
+    }
+    .dropzone.dragover { border-color: var(--emerald); background: #13233a; }
+    .dropzone h2 { margin: 0 0 8px; font-size: 1.2rem; }
+    .dropzone p { margin: 0 0 18px; color: var(--muted); font-size: 0.95rem; }
+    .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      border: 0; border-radius: 10px; padding: 11px 18px;
+      font-size: 0.95rem; font-weight: 600; cursor: pointer;
+      transition: transform 0.08s, opacity 0.15s;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--emerald); color: #052e16; }
+    .btn-secondary { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
+    .btn:hover { opacity: 0.92; text-decoration: none; }
+
+    .privacy-note {
+      margin-top: 14px; font-size: 0.82rem; color: var(--muted);
+    }
+
+    #results { margin-top: 28px; display: none; }
+    .verdict {
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 20px;
+      border: 1px solid;
+    }
+    .verdict.danger { background: var(--red-soft); border-color: rgba(239, 68, 68, 0.45); }
+    .verdict.warn { background: var(--amber-soft); border-color: rgba(245, 158, 11, 0.45); }
+    .verdict.safe { background: var(--emerald-soft); border-color: rgba(16, 185, 129, 0.45); }
+    .verdict h3 { margin: 0 0 6px; font-size: 1.15rem; }
+    .verdict p { margin: 0; font-size: 0.94rem; color: #e2e8f0; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 20px; }
+    .panel {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px;
+    }
+    .panel h3 { margin: 0 0 12px; font-size: 1rem; color: var(--text); }
+    .stat-row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid rgba(35, 50, 82, 0.6); font-size: 0.9rem; }
+    .stat-row:last-child { border-bottom: 0; }
+    .stat-label { color: var(--muted); }
+    .stat-val { font-weight: 600; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .pii-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .pii-chip {
+      background: var(--red-soft); color: #fecaca; border: 1px solid rgba(239, 68, 68, 0.4);
+      padding: 4px 10px; border-radius: 8px; font-size: 0.82rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    details { margin-top: 12px; }
+    summary { cursor: pointer; color: var(--cyan); font-size: 0.9rem; font-weight: 600; }
+    pre {
+      background: #070c18; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; font-size: 0.82rem; overflow-x: auto; max-height: 240px;
+      white-space: pre-wrap; word-break: break-word; color: #cbd5e1; margin-top: 10px;
+    }
+
+    .cta-box {
+      background: linear-gradient(135deg, #10243a, #0e1d2f);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      border-radius: 16px; padding: 24px; margin-top: 26px;
+    }
+    .cta-box h2 { margin: 0 0 8px; font-size: 1.3rem; }
+    .cta-box p { margin: 0 0 16px; color: #cbd5e1; font-size: 0.96rem; }
+    .cta-meta { font-size: 0.83rem; color: var(--muted); margin-top: 10px; }
+
+    .faq { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--border); }
+    .faq h2 { font-size: 1.3rem; margin: 0 0 14px; }
+    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 1rem; color: var(--text); }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+    .more-tools {
+      margin-top: 34px; padding: 18px; border-radius: 14px;
+      background: var(--card); border: 1px solid var(--border);
+      font-size: 0.9rem; color: var(--muted);
+    }
+    .more-tools strong { color: var(--text); }
+    .tool-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">UNCLOUDING <span>ESSENTIALS</span></div>
+      <div class="badge">100% Client-Side • Zero Server Uploads</div>
+    </div>
+
+    <h1>Is Your PDF Redaction Actually Safe?</h1>
+    <p class="lead">
+      Drawing a black box over a payslip, bank statement, or ID usually leaves the sensitive text
+      <strong>selectable and copyable underneath</strong>—plus hidden Author, Creator, and timestamp metadata.
+      Inspect any PDF right inside your browser before you hit send.
+    </p>
+
+    <div class="dropzone" id="dropzone">
+      <h2>Drop a PDF here to audit it locally</h2>
+      <p>Nothing leaves your device. Works completely in browser memory.</p>
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="pickBtn">Choose PDF File</button>
+        <button type="button" class="btn btn-secondary" id="sampleBtn">Try Sample Leaked Paystub</button>
+      </div>
+      <input type="file" id="fileInput" accept="application/pdf,.pdf" hidden>
+      <div class="privacy-note" id="engineStatus">Engine ready • Strictly local ArrayBuffer inspection</div>
+    </div>
+
+    <div id="results">
+      <div class="verdict" id="verdictBox">
+        <h3 id="verdictTitle"></h3>
+        <p id="verdictDesc"></p>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>Text Layer &amp; PII Exposure</h3>
+          <div class="stat-row"><span class="stat-label">File</span><span class="stat-val" id="statFile">—</span></div>
+          <div class="stat-row"><span class="stat-label">Pages</span><span class="stat-val" id="statPages">—</span></div>
+          <div class="stat-row"><span class="stat-label">Selectable Characters</span><span class="stat-val" id="statChars">—</span></div>
+          <div class="stat-row"><span class="stat-label">Detected PII Patterns</span><span class="stat-val" id="statPiiCount">—</span></div>
+          <div class="pii-list" id="piiList"></div>
+          <details>
+            <summary>Show raw extracted text layer</summary>
+            <pre id="rawText">(none)</pre>
+          </details>
+        </div>
+
+        <div class="panel">
+          <h3>Hidden PDF Metadata</h3>
+          <div id="metaRows"></div>
+        </div>
+      </div>
+
+      <div class="cta-box">
+        <h2>Fix It Permanently Offline with SanitizePDF (iPhone &amp; iPad)</h2>
+        <p>
+          Unlike markup tools that float shapes above live text, <strong>SanitizePDF</strong> flattens every page at
+          <strong>300+ DPI into pixel-only PDFs</strong>, scrubs hidden metadata &amp; EXIF, and adds anti-fraud
+          diagonal ID watermarks—100% offline in Airplane Mode.
+        </p>
+        <div class="btn-row" style="justify-content: flex-start;">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6839132973" target="_blank" rel="noopener">Download SanitizePDF on App Store</a>
+          <a class="btn btn-secondary" href="https://uncloudingessentials.com/sanitizepdf.html" target="_blank" rel="noopener">How 300-DPI Flattening Works</a>
+        </div>
+        <div class="cta-meta">
+          Try 2 real documents free • Early-adopter lifetime unlock $9.99 USD once until Dec 31, 2026 ($29.99 after — zero subscriptions). Available outside EU/EEA.
+        </div>
+      </div>
+    </div>
+
+    <section class="faq">
+      <h2>Quick FAQ</h2>
+      <div class="faq-item">
+        <h3>Why do black boxes fail on PDFs?</h3>
+        <p>Annotation and highlighter tools simply draw a black shape over existing vector text. Pressing Ctrl+A / Cmd+A and copying reveals the underlying numbers or names.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What does a truly safe redacted PDF look like in this checker?</h3>
+        <p>A rasterized/flattened PDF shows <strong>0 selectable characters</strong> (or only non-sensitive visible text if selective redaction wasn't rasterized) and clean, stripped Author/Creator/Producer metadata.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is anything uploaded when I test my document here?</h3>
+        <p>No. Your PDF is read locally via the browser File API into an in-memory <code>ArrayBuffer</code> and never transmitted to any server.</p>
+      </div>
+    </section>
+
+    <div class="more-tools">
+      <strong>More 100% Offline, No-Subscription iOS Tools by Unclouding Essentials:</strong>
+      <div class="tool-links">
+        <a href="https://uncloudingessentials.com/ghostalign.html" target="_blank" rel="noopener">GhostAlign (Before &amp; After Overlay Camera + Client PDF)</a>
+        <a href="https://uncloudingessentials.com/calipershot.html" target="_blank" rel="noopener">CaliperShot (Photo Dimensioning &amp; 1/16" Cut Specs)</a>
+        <a href="https://uncloudingessentials.com/" target="_blank" rel="noopener">Unclouding Essentials Portal</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script>
+    (function () {
+      const WORKER_URL = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+      if (window.pdfjsLib && window.pdfjsLib.GlobalWorkerOptions) {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = WORKER_URL;
+      }
+
+      const dropzone = document.getElementById("dropzone");
+      const fileInput = document.getElementById("fileInput");
+      const pickBtn = document.getElementById("pickBtn");
+      const sampleBtn = document.getElementById("sampleBtn");
+      const engineStatus = document.getElementById("engineStatus");
+      const resultsEl = document.getElementById("results");
+
+      pickBtn.addEventListener("click", (e) => { e.stopPropagation(); fileInput.click(); });
+      dropzone.addEventListener("click", () => fileInput.click());
+      dropzone.addEventListener("dragover", (e) => { e.preventDefault(); dropzone.classList.add("dragover"); });
+      dropzone.addEventListener("dragleave", () => dropzone.classList.remove("dragover"));
+      dropzone.addEventListener("drop", (e) => {
+        e.preventDefault();
+        dropzone.classList.remove("dragover");
+        const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+        if (f) inspectFile(f);
+      });
+      fileInput.addEventListener("change", () => {
+        if (fileInput.files && fileInput.files[0]) inspectFile(fileInput.files[0]);
+      });
+
+      sampleBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const bytes = buildSampleLeakedPdf();
+        inspectBytes("sample_blackbox_paystub.pdf", bytes);
+      });
+
+      function buildSampleLeakedPdf() {
+        const enc = new TextEncoder();
+        const streamBody = [
+          "BT",
+          "/F1 16 Tf 50 740 Td (ACME PAYROLL STATEMENT) Tj",
+          "/F1 12 Tf 0 -36 Td (Employee: Alex Morgan) Tj",
+          "0 -24 Td (Bank Account: 062-000 1234 5678) Tj",
+          "0 -24 Td (Tax ID / SSN: 123-45-6789) Tj",
+          "0 -24 Td (Email: alex.morgan@example.com) Tj",
+          "ET",
+          "0 0 0 rg",
+          "132 674 160 16 re f",
+          "128 650 130 16 re f",
+          "90 626 195 16 re f"
+        ].join("\n");
+
+        const objects = [
+          "1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n",
+          "2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n",
+          "3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>\nendobj\n",
+          "4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\n",
+          "5 0 obj\n<< /Length " + enc.encode(streamBody).length + " >>\nstream\n" + streamBody + "\nendstream\nendobj\n",
+          "6 0 obj\n<< /Title (Sample Redacted Paystub) /Author (Alex Morgan - Payroll Dept) /Creator (Standard PDF Markup Viewer) /Producer (Demo Black-Box Generator) /Keywords (payroll, confidential, bsb, ssn) /CreationDate (D:20261201100000Z) >>\nendobj\n"
+        ];
+
+        let pdf = "%PDF-1.4\n";
+        const offsets = [0];
+        for (const obj of objects) {
+          offsets.push(enc.encode(pdf).length);
+          pdf += obj;
+        }
+        const xrefOffset = enc.encode(pdf).length;
+        pdf += "xref\n0 " + (objects.length + 1) + "\n";
+        pdf += "0000000000 65535 f \n";
+        for (let i = 1; i <= objects.length; i++) {
+          pdf += String(offsets[i]).padStart(10, "0") + " 00000 n \n";
+        }
+        pdf += "trailer\n<< /Size " + (objects.length + 1) + " /Root 1 0 R /Info 6 0 R >>\n";
+        pdf += "startxref\n" + xrefOffset + "\n%%EOF\n";
+        return enc.encode(pdf);
+      }
+
+      async function inspectFile(file) {
+        engineStatus.textContent = "Inspecting " + file.name + " locally...";
+        const buf = await file.arrayBuffer();
+        await inspectBytes(file.name, new Uint8Array(buf));
+      }
+
+      function fallbackRawInspect(bytes) {
+        const raw = new TextDecoder("latin1").decode(bytes);
+        const verMatch = raw.match(/%PDF-(\d\.\d)/);
+        const info = {};
+        for (const key of ["Title", "Author", "Subject", "Keywords", "Creator", "Producer", "CreationDate", "ModDate"]) {
+          const m = raw.match(new RegExp("/" + key + "\\s*\\(([^)]*)\\)"));
+          if (m && m[1]) info[key] = m[1];
+        }
+        const tjMatches = [];
+        const re = /\(([^()]{2,200})\)\s*Tj/g;
+        let m;
+        while ((m = re.exec(raw)) !== null) tjMatches.push(m[1]);
+        const pageCount = (raw.match(/\/Type\s*\/Page\b/g) || []).length || 1;
+        return {
+          pdfVersion: verMatch ? verMatch[1] : "Unknown",
+          pages: pageCount,
+          text: tjMatches.join("\n"),
+          info
+        };
+      }
+
+      async function inspectBytes(fileName, bytes) {
+        let pages = 0;
+        let extractedText = "";
+        let info = {};
+        let pdfVersion = "Unknown";
+
+        try {
+          if (window.pdfjsLib && window.pdfjsLib.getDocument) {
+            const loadingTask = window.pdfjsLib.getDocument({ data: bytes });
+            const pdf = await loadingTask.promise;
+            pages = pdf.numPages;
+            const meta = await pdf.getMetadata().catch(() => ({ info: {} }));
+            info = (meta && meta.info) ? meta.info : {};
+            pdfVersion = info.PDFFormatVersion || "1.x";
+            const pageTexts = [];
+            for (let p = 1; p <= pages; p++) {
+              const page = await pdf.getPage(p);
+              const tc = await page.getTextContent();
+              const line = tc.items.map((it) => it.str).join(" ").trim();
+              if (line) pageTexts.push("--- Page " + p + " ---\n" + line);
+            }
+            extractedText = pageTexts.join("\n\n");
+            engineStatus.textContent = "Inspected locally via pdf.js • Zero bytes transmitted";
+          } else {
+            throw new Error("pdfjsLib unavailable");
+          }
+        } catch (err) {
+          const fb = fallbackRawInspect(bytes);
+          pages = fb.pages;
+          extractedText = fb.text;
+          info = fb.info;
+          pdfVersion = fb.pdfVersion;
+          engineStatus.textContent = "Inspected locally via fallback parser • Zero bytes transmitted";
+        }
+
+        renderReport(fileName, pages, extractedText, info, pdfVersion);
+      }
+
+      function detectPii(text) {
+        const patterns = [
+          { label: "Email", re: /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g },
+          { label: "SSN / Tax ID", re: /\b\d{3}[-\s]\d{2}[-\s]\d{4}\b|\b\d{3}[-\s]\d{3}[-\s]\d{3}\b/g },
+          { label: "BSB / Account #", re: /\b\d{3}[-\s]\d{3}\s+\d{4}\s*\d{2,6}\b|\b(?:Account|Acct|IBAN|Routing|BSB|TFN)[:\s#-]*[A-Z0-9-]{5,20}\b/gi },
+          { label: "Phone", re: /(?:\+?\d{1,3}[\s.-]?)?\(?\d{2,4}\)?[\s.-]?\d{3,4}[\s.-]?\d{3,4}\b/g }
+        ];
+        const found = [];
+        for (const p of patterns) {
+          const hits = text.match(p.re);
+          if (hits) {
+            for (const h of hits.slice(0, 5)) {
+              found.push(p.label + ": " + h.trim());
+            }
+          }
+        }
+        return Array.from(new Set(found));
+      }
+
+      function escapeHtml(s) {
+        return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      }
+
+      function renderReport(fileName, pages, text, info, pdfVersion) {
+        resultsEl.style.display = "block";
+        const charCount = text.replace(/\s+/g, "").length;
+        const piiHits = detectPii(text);
+        const sensitiveMetaKeys = ["Author", "Creator", "Producer", "Title", "Subject", "Keywords", "CreationDate", "ModDate"];
+        const populatedMeta = sensitiveMetaKeys.filter((k) => info && info[k] && String(info[k]).trim() !== "");
+
+        const verdictBox = document.getElementById("verdictBox");
+        const verdictTitle = document.getElementById("verdictTitle");
+        const verdictDesc = document.getElementById("verdictDesc");
+
+        if (piiHits.length > 0 || charCount > 0) {
+          verdictBox.className = "verdict " + (piiHits.length > 0 ? "danger" : "warn");
+          verdictTitle.textContent = piiHits.length > 0
+            ? "REDACTION LEAK RISK: Selectable Text & PII Found Inside File"
+            : "TEXT LAYER PRESENT: " + charCount + " Selectable Characters Found";
+          verdictDesc.textContent = piiHits.length > 0
+            ? "Even if numbers look covered by black rectangles visually, the underlying text layer and/or metadata below can still be copied or extracted."
+            : "This PDF still contains a selectable text layer (not flattened pixels). Verify none of those words sit beneath black boxes, and review exposed metadata.";
+        } else if (populatedMeta.length > 0) {
+          verdictBox.className = "verdict warn";
+          verdictTitle.textContent = "0 SELECTABLE CHARACTERS — BUT METADATA PRESENT";
+          verdictDesc.textContent = "Good news: the page appears pixel-flattened (0 copyable characters). However, " + populatedMeta.length + " metadata fields (like Author or Creator) are still attached.";
+        } else {
+          verdictBox.className = "verdict safe";
+          verdictTitle.textContent = "SAFE: Flat Pixel PDF with Clean Metadata";
+          verdictDesc.textContent = "0 selectable characters and no Author/Creator/Keywords metadata detected. Text cannot be un-hidden or copied out.";
+        }
+
+        document.getElementById("statFile").textContent = fileName;
+        document.getElementById("statPages").textContent = String(pages);
+        document.getElementById("statChars").textContent = String(charCount);
+        document.getElementById("statPiiCount").textContent = String(piiHits.length);
+
+        const piiList = document.getElementById("piiList");
+        piiList.innerHTML = piiHits.length
+          ? piiHits.map((x) => '<span class="pii-chip">' + escapeHtml(x) + "</span>").join("")
+          : '<span style="color:var(--muted);font-size:0.85rem;">No common email/phone/ID digit patterns matched.</span>';
+
+        document.getElementById("rawText").textContent = text.trim() ? text : "(No selectable text layer found — pixel-only or scanned pages)";
+
+        const metaRows = document.getElementById("metaRows");
+        const rows = [['PDF Version', pdfVersion]].concat(
+          sensitiveMetaKeys.map((k) => [k, (info && info[k]) ? String(info[k]) : "(none)"])
+        );
+        metaRows.innerHTML = rows.map(([k, v]) =>
+          '<div class="stat-row"><span class="stat-label">' + escapeHtml(k) + '</span><span class="stat-val" style="max-width:65%;text-align:right;word-break:break-word;">' + escapeHtml(v) + "</span></div>"
+        ).join("");
+
+        resultsEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    })();
+  </script>
+</body>
+</html>
