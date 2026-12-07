@@ -1,4 +1,4 @@
-/* Zero-telemetry system font stack (GDPR-safe: no remote Google Fonts IP leak) */
+/* Zero-telemetry system font stack (no remote font CDN IP leak) */
 :root{--ink:#17243b;--muted:#687184;--accent:#bfed5d;--paper:#f9faf7}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
