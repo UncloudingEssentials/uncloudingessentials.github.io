@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mark Millimetre (mm) Dimensions & Cut Clearances on Job Photos Offline — Australian Joinery & Tradie Guide</title>
+  <meta name="description" content="Learn how to accurately mark millimetre dimensions and cut clearances on job photos using CaliperShot's offline tools.">
+  <meta name="apple-itunes-app" content="app-id=6839509822">
+  <link rel="canonical" href="https://uncloudingessentials.com/guides/mark-mm-dimensions-on-job-photos-australia.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+</head>
+<body class="product">
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/calipershot.html">
+          <img src="/caliper-icon.png" alt="CaliperShot icon">
+          <span>CaliperShot</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/calipershot.html">Walkthrough</a>
+        <a href="/CaliperShot/">Full Feature Specs</a>
+        <a href="/CaliperShot/support.html">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#products">All Software</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839509822">View on App Store ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/caliper-icon.png" alt="CaliperShot icon">
+      <h1>Mark Millimetre (mm) Dimensions & Cut Clearances on Job Photos Offline</h1>
+    </div>
+    <p class="product-lead">Learn how to accurately mark millimetre dimensions and cut clearances on job photos using CaliperShot's offline tools.</p>
+
+    <section class="product-section">
+      <h2>Quick Opening-to-Cut Clearance Calculator (mm)</h2>
+      <p>Enter your measured opening size, scribe or hinge gap, and number of doors to instantly calculate the finished cut size per panel.</p>
+      
+      <div class="calculator-widget">
+        <fieldset>
+          <legend>Input Measurements</legend>
+          <label for="opening-width">Measured Opening Width (mm):</label>
+          <input type="number" id="opening-width" min="0" step="0.1" required>
+
+          <label for="opening-height">Measured Opening Height (mm):</label>
+          <input type="number" id="opening-height" min="0" step="0.1" required>
+
+          <label for="left-gap">Left Scribe or Hinge Gap (mm):</label>
+          <input type="number" id="left-gap" min="0" step="0.1" required>
+
+          <label for="right-gap">Right Scribe or Hinge Gap (mm):</label>
+          <input type="number" id="right-gap" min="0" step="0.1" required>
+
+          <label for="door-count">Number of Doors/Panels:</label>
+          <select id="door-count">
+            <option value="1">1 Panel</option>
+            <option value="2">2 Panels</option>
+          </select>
+
+          <button type="button" id="calculate-btn">Calculate Cut Size</button>
+        </fieldset>
+
+        <div class="result-display">
+          <h3>Finished Cut Size per Panel:</h3>
+          <p id="cut-size-result">Enter values and click Calculate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>How to Record Site Alcove Measurements</h2>
+      <p>Use your iPhone or iPad to photograph the alcove, then mark dimensions directly on the image using CaliperShot. This eliminates the need for sketching measurements on cardboard.</p>
+
+      <h2>Why Deduct Clearances in Photos?</h2>
+      <p>Deducting scribe or reveal clearances from the photo before cutting helps avoid workshop miscuts and ensures accurate fitment of your finished panels.</p>
+
+      <h2>How CaliperShot Works Offline</h2>
+      <p>CaliperShot's 4x Corner Loupe and offline PDF Cut-Spec export work seamlessly on iPhone and iPad, allowing you to capture, measure, and export specifications without internet access.</p>
+    </section>
+
+    <section class="product-section">
+      <h2>Verification Reminder</h2>
+      <p>Please always double-check physical tape or laser site measurements and finished cut allowances before cutting materials. These tools assist in precision but should not replace careful verification.</p>
+    </section>
+
+    <script>
+      document.getElementById('calculate-btn').addEventListener('click', function() {
+        const width = parseFloat(document.getElementById('opening-width').value);
+        const height = parseFloat(document.getElementById('opening-height').value);
+        const leftGap = parseFloat(document.getElementById('left-gap').value);
+        const rightGap = parseFloat(document.getElementById('right-gap').value);
+        const doorCount = parseInt(document.getElementById('door-count').value);
+
+        if (isNaN(width) || isNaN(height) || isNaN(leftGap) || isNaN(rightGap)) {
+          document.getElementById('cut-size-result').textContent = "Please enter valid numbers.";
+          return;
+        }
+
+        let cutWidth, cutHeight;
+
+        if (doorCount === 1) {
+          cutWidth = width - leftGap - rightGap;
+          cutHeight = height;
+        } else {
+          const totalGap = leftGap + rightGap;
+          cutWidth = (width - totalGap) / 2;
+          cutHeight = height;
+        }
+
+        const inches = cutWidth / 25.4;
+        const inchesWhole = Math.floor(inches);
+        const inchesFraction = Math.round((inches - inchesWhole) * 16);
+
+        document.getElementById('cut-size-result').innerHTML = `
+          <strong>Width:</strong> ${cutWidth.toFixed(1)} mm (${inchesWhole}"${inchesFraction}/16")<br>
+          <strong>Height:</strong> ${cutHeight.toFixed(1)} mm
+        `;
+      });
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I record site alcove measurements on photos without sketching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use CaliperShot to photograph the alcove and mark dimensions directly on the image. This eliminates the need for sketching measurements on cardboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should I deduct scribe/reveal clearances in photos before cutting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deducting these clearances from the photo helps avoid workshop miscuts and ensures accurate fitment of your finished panels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does CaliperShot's 4x Corner Loupe and offline PDF export work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CaliperShot's 4x Corner Loupe and offline PDF Cut-Spec export work seamlessly on iPhone and iPad, allowing you to capture, measure, and export specifications without internet access."
+          }
+        }
+      ]
+    }
+    </script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">All Software</a>
+          <a href="/CaliperShot/">Full Specs</a>
+          <a href="/CaliperShot/support.html">Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
