@@ -1,0 +1,34 @@
+# Legacy & retired interactive web demo fallback
+/GhostAlign/app    /GhostAlign/trades.html#verified-gallery 301
+/GhostAlign/app/   /GhostAlign/trades.html#verified-gallery 301
+/GhostAlign/app/*  /GhostAlign/trades.html#verified-gallery 301
+/ghostalign/app    /GhostAlign/trades.html#verified-gallery 301
+/ghostalign/app/   /GhostAlign/trades.html#verified-gallery 301
+/ghostalign/app/*  /GhostAlign/trades.html#verified-gallery 301
+
+# Case-insensitive safety nets for lowercase/mixed-case app subroutes
+/sanitizepdf/support       /SanitizePDF/support.html 301
+/sanitizepdf/support.html  /SanitizePDF/support.html 301
+/ghostalign/support        /GhostAlign/support.html 301
+/ghostalign/support.html   /GhostAlign/support.html 301
+/ghostalign/how-it-works   /GhostAlign/how-it-works.html 301
+/ghostalign/trades         /GhostAlign/trades.html 301
+/ghostalign/sample-pdf     /GhostAlign/sample-pdf.html 301
+/calipershot/support       /CaliperShot/support.html 301
+/calipershot/support.html  /CaliperShot/support.html 301
+/PromptGlide               /promptglide 301
+/PromptGlide/              /promptglide 301
+/PromptGlide/*             /promptglide/:splat 301
+/DecibelLedger             /DecibelLedger/support.html 301
+/DecibelLedger/            /DecibelLedger/support.html 301
+/decibelledger             /DecibelLedger/support.html 301
+/decibelledger/            /DecibelLedger/support.html 301
+/decibelledger/*           /DecibelLedger/:splat 301
+/cutnest                   /#products 302
+/cutnest/*                 /#products 302
+/paneshot                  /#products 302
+/paneshot/*                /#products 302
+/toteledger                /#products 302
+/toteledger/*              /#products 302
+/tilesliver                /#products 302
+/tilesliver/*              /#products 302

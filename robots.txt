@@ -1,7 +1,4 @@
 User-agent: *
-Allow: /pdf-check/
-Allow: /privacy/
-Allow: /terms/
-Disallow: /
+Allow: /
 
-Sitemap: https://uncloudingessentials.github.io/sitemap.xml
+Sitemap: https://uncloudingessentials.com/sitemap.xml
