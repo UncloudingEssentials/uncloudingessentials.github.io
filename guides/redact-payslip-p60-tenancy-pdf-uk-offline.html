@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How to Redact a UK Payslip, P60, or Bank Statement PDF on iPhone Offline (Tenancy & Letting Check Guide) | Unclouding Essentials</title>
+  <meta name="description" content="Step-by-step offline workflow for redacting National Insurance numbers, payroll references, and bank details on UK payslips, P60s, and tenancy affordability PDFs by flattening pages to 300+ DPI bitmap images.">
+  <meta name="apple-itunes-app" content="app-id=6839132973">
+  <link rel="canonical" href="https://uncloudingessentials.com/guides/redact-payslip-p60-tenancy-pdf-uk-offline.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+</head>
+<body class="product">
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/sanitizepdf.html">
+          <img src="/sanitize-icon.png" alt="SanitizePDF icon">
+          <span>SanitizePDF</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/sanitizepdf.html">Walkthrough</a>
+        <a href="/SanitizePDF/">Full Feature Specs</a>
+        <a href="/SanitizePDF/support.html">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#products">All Software</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839132973">View on App Store ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/sanitize-icon.png" alt="SanitizePDF icon">
+      <h1>How to Redact a UK Payslip, P60, or Bank Statement PDF on iPhone Offline (Tenancy & Letting Check Guide)</h1>
+    </div>
+    <p class="product-lead">Step-by-step offline workflow for redacting National Insurance numbers, payroll references, and bank details on UK payslips, P60s, and tenancy affordability PDFs by flattening pages to 300+ DPI bitmap images.</p>
+
+    <section class="product-section">
+      <h2>Actual In-App Screens (Captured Live in Airplane Mode)</h2>
+      <p>Every screen shown below is captured directly from the live running SanitizePDF application—what you see here is the exact interface inside the app, with on-device PDF redaction, form/lock controls, and scan options.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:16px;">
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/sanitizepdf/sanitizepdf-pixel_7_api_36-02-workspace.png" alt="Actual SanitizePDF app workspace captured offline in Airplane Mode showing on-device PDF redaction, form/lock, and scan controls" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Actual SanitizePDF workspace running offline in Airplane Mode — zero cloud servers or account logins.</figcaption>
+        </figure>
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/sanitizepdf/sanitizepdf-pixel_7_api_36-03-active-demo.png" alt="Actual SanitizePDF on-device Terms of Service & Disclaimers verification gate showing offline copy and mandatory post-export visual inspection acknowledgment" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">On-device offline legal &amp; verification summary reminding users to visually inspect every exported page before sharing.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>Interactive UK Letting & Affordability Document Pre-Share Redaction Checklist</h2>
+      <p>Zero-network client-side checklist (no data leaves your browser): pick your UK document type (Monthly Payslip, P60 / P45, UK Current Account Statement, or Passport / Driving Licence ID Scan) to see which fields are commonly masked vs kept visible for letting-agent affordability checks, generate a dated diagonal deterrent watermark string (e.g. 'FOR TENANCY REFERENCING ONLY — [AGENT NAME] — DEC 2026'), and run a 4-point post-export verification check before emailing.</p>
+      
+      <div class="interactive-checklist-widget">
+        <fieldset>
+          <legend>Select Document Type</legend>
+          <label><input type="radio" name="doc-type" value="payslip"> Monthly Payslip</label>
+          <label><input type="radio" name="doc-type" value="p60"> P60 / P45</label>
+          <label><input type="radio" name="doc-type" value="bank"> UK Current Account Statement</label>
+          <label><input type="radio" name="doc-type" value="id"> Passport / Driving Licence ID Scan</label>
+
+          <button type="button" id="generate-watermark-btn">Generate Deterrent Watermark</button>
+        </fieldset>
+
+        <div class="watermark-display">
+          <h3>Generated Watermark:</h3>
+          <p id="watermark-result">Select a document type and click Generate.</p>
+        </div>
+
+        <div class="verification-checklist">
+          <h3>Post-Export Verification Checklist</h3>
+          <ul>
+            <li>✓ Confirm your letting agent or lender permits partial field redaction first</li>
+            <li>✓ Open the exported PDF in a separate viewer or test locally at <a href="/pdf-check/">/pdf-check/</a></li>
+            <li>✓ Visually inspect every page at full zoom to confirm solid opaque Blackout boxes cover target fields</li>
+            <li>✓ Test Select All + Copy (Cmd+A / Ctrl+A) and paste into a plain-text note to confirm no underlying PDF text streams remain</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>How to Redact UK Payslips, P60s, and Tenancy PDFs Offline</h2>
+      <p>SanitizePDF supports redacting sensitive data from UK payroll documents and tenancy affordability statements using a two-step process:</p>
+      
+      <ol>
+        <li><strong>Apply Solid Blackout Boxes</strong>: Use the app's annotation tools to draw opaque Blackout rectangles over National Insurance numbers, payroll references, sort codes, or unrelated account lines.</li>
+        <li><strong>Flatten to 300+ DPI Bitmap Images</strong>: Render marked pages into flat 300+ DPI bitmap images and rebuild the PDF without embedded ISO 32000 text streams, form dictionaries, or standard Info/XMP/EXIF metadata fields.</li>
+      </ol>
+
+      <h2>Pricing &amp; Free Evaluation Transparency</h2>
+      <p>SanitizePDF is available for iPhone and iPad (iOS/iPadOS 15.0+ outside EU/EEA storefronts, including the UK, US, Australia, and Canada). It includes interactive evaluation demos plus <strong>2 full real documents free</strong>, with an optional one-time lifetime unlock (<strong>$9.99 USD</strong> New Year offer through 31 Dec 2026; <strong>$29.99 USD</strong> standard one-time thereafter — the Apple App Store displays and charges localized GBP pricing at checkout, with zero recurring subscriptions).</p>
+
+      <h2>Why Use Flattening?</h2>
+      <p>Mosaic/pixelation is for visual masking only; use solid opaque Blackout + 300+ DPI Flatten Export for text/numbers. Confirm letting agent or lender redaction rules first (some agents require full unredacted statements), and always open the exported PDF to visually inspect every page and test select-all/copy before sharing.</p>
+
+      <h2>How SanitizePDF Works Offline</h2>
+      <p>SanitizePDF's on-device redaction tools work seamlessly on iPhone and iPad, allowing you to capture, annotate, and export documents without internet access. Please note that all document processing occurs locally on your device with zero cloud uploads or account logins.</p>
+    </section>
+
+    <section class="product-section">
+      <h2>Verification Reminder</h2>
+      <p>Please always double-check the exported PDF visually and test text selection/copying before sharing. These tools assist in privacy but should not replace careful verification with a local PDF reader or OCR tool.</p>
+    </section>
+
+    <script>
+      document.getElementById('generate-watermark-btn').addEventListener('click', function() {
+        const selectedDoc = document.querySelector('input[name="doc-type"]:checked');
+        if (!selectedDoc) {
+          document.getElementById('watermark-result').textContent = "Please select a document type.";
+          return;
+        }
+
+        const docType = selectedDoc.value;
+        const now = new Date();
+        const month = now.toLocaleString('default', { month: 'short' });
+        const year = now.getFullYear();
+
+        let watermarkText = '';
+        switch(docType) {
+          case 'payslip':
+            watermarkText = `FOR TENANCY REFERENCING ONLY — [AGENT NAME] — ${month} ${year}`;
+            break;
+          case 'p60':
+            watermarkText = `P60 / P45 AFFORDABILITY CHECK — [AGENT NAME] — ${month} ${year}`;
+            break;
+          case 'bank':
+            watermarkText = `BANK STATEMENT FOR TENANCY — [AGENT NAME] — ${month} ${year}`;
+            break;
+          case 'id':
+            watermarkText = `ID SCAN FOR REFERENCING — [AGENT NAME] — ${month} ${year}`;
+            break;
+        }
+
+        document.getElementById('watermark-result').textContent = watermarkText;
+      });
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I redact sensitive data from UK payslips and P60s offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use SanitizePDF's annotation tools to draw solid opaque blackout boxes over sensitive fields, then export each page as a 300+ DPI bitmap image to prevent text recovery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is flattening to bitmap important for redaction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard PDF vector rectangles often sit on top of selectable ISO 32000 text streams. Rendering marked pages into flat 300+ DPI bitmap images with solid opaque Blackout boxes removes the underlying PDF text stream so covered characters are no longer present in the exported file. Always visually inspect every exported page before sharing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does SanitizePDF require internet access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, SanitizePDF works entirely offline on iPhone and iPad. All processing occurs locally on your device with zero cloud uploads or account logins."
+          }
+        }
+      ]
+    }
+    </script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">All Software</a>
+          <a href="/SanitizePDF/">Full Specs</a>
+          <a href="/SanitizePDF/support.html">Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -33,10 +33,10 @@
         },
         {
           "@type": "Question",
-          "name": "What techniques ensure secure redaction on iPhone?",
+          "name": "What techniques help remove underlying PDF text streams on iPhone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Secure redaction involves flattening the document to 300 DPI raster images, scrubbing metadata, and adding visible deterrent watermarks. These steps prevent both digital extraction and visual copying of sensitive data."
+            "text": "Placing solid opaque Blackout boxes over sensitive fields and rendering pages into 300+ DPI raster images strips the underlying PDF text stream and standard metadata dictionaries. Always visually inspect every exported page before sharing."
           }
         }
       ]
@@ -79,15 +79,15 @@
       <img src="/sanitize-icon.png" alt="">
       <h1>How to Redact a Paystub, W-2, or Bank Statement PDF on iPhone Offline (Without Leaving Copyable Text)</h1>
     </div>
-    <p class="product-lead">Protect your sensitive financial documents by redacting them locally on your device. Learn how to ensure no copyable text remains after redaction.</p>
+    <p class="product-lead">Prepare sensitive financial documents locally on your iPhone or iPad by flattening marked pages into 300+ DPI bitmap images and verifying no selectable PDF text streams remain.</p>
 
     <section class="product-section">
       <h2>Why Standard Redactions Fall Short</h2>
       <p>Many standard PDF redaction tools use vector shapes to cover sensitive data. While these may appear effective visually, they often leave the underlying text intact in the document’s structure. This means that someone can still select and copy that information using text selection tools.</p>
 
-      <figure>
-        <img src="/redaction-example.png" alt="Example of a PDF with visible redaction but selectable text underneath">
-        <figcaption>Standard redactions may hide text visually, but it remains selectable in the document data.</figcaption>
+      <figure style="margin:16px 0;background:#0f172a;padding:12px;border-radius:14px;max-width:420px;">
+        <img src="/assets/screens/sanitizepdf/sanitizepdf-pixel_7_api_36-02-workspace.png" alt="Actual SanitizePDF app workspace captured offline in Airplane Mode showing on-device PDF redaction, form/lock, and scan controls" style="width:100%;height:auto;border-radius:10px;display:block;">
+        <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Actual SanitizePDF workspace running offline in Airplane Mode — zero cloud servers or account logins.</figcaption>
       </figure>
 
       <h2>How to Verify Your Redaction</h2>
@@ -107,12 +107,12 @@
         <li><strong>Add Visible Deterrent Watermarks:</strong> Include diagonal watermarks to discourage unauthorized use or copying.</li>
       </ul>
 
-      <figure>
-        <img src="/secure-redaction-process.png" alt="Illustration of the secure redaction process: raster flattening, metadata scrubbing, and watermarking">
-        <figcaption>Secure redaction combines raster flattening, metadata removal, and visible deterrent watermarks.</figcaption>
+      <figure style="margin:16px 0;background:#0f172a;padding:12px;border-radius:14px;max-width:420px;">
+        <img src="/assets/screens/sanitizepdf/sanitizepdf-pixel_7_api_36-03-active-demo.png" alt="Actual SanitizePDF on-device Terms of Service & Disclaimers verification gate showing offline copy and mandatory post-export visual inspection acknowledgment" style="width:100%;height:auto;border-radius:10px;display:block;">
+        <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">On-device offline legal &amp; verification summary reminding users to visually inspect every exported page before sharing.</figcaption>
       </figure>
 
-      <p><strong>Verification Reminder:</strong> Always visually inspect your exported file and test-copy it before sharing. This ensures that no sensitive information remains accessible to others.</p>
+      <p><strong>Verification Reminder:</strong> Always open your exported PDF (or test it locally at <a href="/pdf-check/">/pdf-check/</a>), visually inspect every page, and test Select All + Copy before sharing sensitive documents.</p>
     </section>
   </main>
 
