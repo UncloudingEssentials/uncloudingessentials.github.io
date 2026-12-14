@@ -39,7 +39,7 @@
     </div>
 
     <h2>1. Zero Developer Collection of User Files, Scripts, Photos, or Video</h2>
-    <p>When you write scripts, record camera/microphone takes, generate <code>.srt</code> captions, redact PDFs, align before-and-after photos, or annotate dimensions inside PromptGlide Teleprompter, SanitizePDF, GhostAlign, CaliperShot, or DecibelLedger, your content stays locally on your device. RVS Logic Labs does not upload, view, store, or transmit your scripts, audio, video takes, documents, or photos to any Developer server.</p>
+    <p>When you write scripts, record camera/microphone takes, generate <code>.srt</code> captions, redact PDFs, perspective-scan or translate documents on-device, align before-and-after photos, or annotate dimensions inside PromptGlide Teleprompter, SanitizePDF, GhostAlign, CaliperShot, or DecibelLedger, your content stays locally on your device. RVS Logic Labs does not upload, view, store, or transmit your scripts, audio, video takes, documents, translations, or photos to any Developer server.</p>
 
     <h2>2. Camera, Microphone &amp; Speech Recognition (PromptGlide Teleprompter)</h2>
     <ul>
@@ -47,8 +47,8 @@
       <li><strong>Speech Recognition:</strong> On iOS and iPadOS, PromptGlide Teleprompter configures Apple Speech Recognition with on-device recognition required (<code>requiresOnDeviceRecognition = true</code>) so spoken-word matching runs strictly on your device without sending speech audio off your device. If you run a web version inside a desktop or mobile browser, speech recognition uses your browser&rsquo;s built-in <code>SpeechRecognition</code> service subject to your browser provider&rsquo;s privacy settings.</li>
     </ul>
 
-    <h2>3. Local Device Storage, Disk Capacity Readout &amp; User Exports</h2>
-    <p>Application data and preferences remain in local device storage (such as IndexedDB, app sandbox directories, device preferences, or iOS Keychain). Where an app displays a local storage meter, it reads device storage capacity locally solely to show used and available space in the interface. If you choose to export or share a file or backup archive via your operating system&rsquo;s native Files or Share picker (for example, to personal cloud storage or another storage service you installed), that transfer is governed by your chosen provider&rsquo;s privacy policy.</p>
+    <h2>3. Local Device Storage, Optional Local Language Packs &amp; User Exports</h2>
+    <p>Application data and preferences remain in local device storage (such as IndexedDB, app sandbox directories, device preferences, or iOS Keychain). In SanitizePDF, language auto-detection and whole-document translation execute locally on your device using native operating-system on-device translation where available, or—only after your explicit consent—by downloading and caching an open-source (<code>Apache-2.0</code>) neural translation model binary locally onto your device from public model repositories; your document text is never sent off your device. Where an app displays a local storage meter, it reads device storage capacity locally solely to show used and available space in the interface. If you choose to export or share a file or backup archive via your operating system&rsquo;s native Files or Share picker (for example, to personal cloud storage or another storage service you installed), that transfer is governed by your chosen provider&rsquo;s privacy policy.</p>
 
     <h2>4. In-App Purchases &amp; Support Inquiries</h2>
     <p>Store purchases and restores are processed directly by Apple (StoreKit) or Google Play Billing; we never receive or store your payment card details. If you email us voluntarily at <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>, we use your email address and message solely to reply to your inquiry and never sell or share it with marketers.</p>
