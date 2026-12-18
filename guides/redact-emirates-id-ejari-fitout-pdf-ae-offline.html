@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How to Redact Emirates ID, Ejari Tenancy, and Fit-Out PDFs Offline in UAE | Unclouding Essentials</title>
+  <meta name="description" content="Step-by-step offline workflow for redacting Emirates ID copies, Ejari tenancy contracts, and fit-out approval PDFs in the UAE by flattening pages to 300+ DPI bitmap images.">
+  <meta name="apple-itunes-app" content="app-id=6839132973">
+  <link rel="canonical" href="https://uncloudingessentials.com/guides/redact-emirates-id-ejari-fitout-pdf-ae-offline.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+</head>
+<body class="product">
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/sanitizepdf.html">
+          <img src="/sanitize-icon.png" alt="SanitizePDF icon">
+          <span>SanitizePDF</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/sanitizepdf.html">Walkthrough</a>
+        <a href="/SanitizePDF/">Full Feature Specs</a>
+        <a href="/SanitizePDF/support.html">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#products">All Software</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839132973">View on App Store ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/sanitize-icon.png" alt="SanitizePDF icon">
+      <h1>How to Redact Emirates ID, Ejari Tenancy, and Fit-Out PDFs Offline in UAE</h1>
+    </div>
+    <p class="product-lead">Step-by-step offline workflow for redacting Emirates ID copies, Ejari tenancy contracts, and fit-out approval PDFs in the UAE by flattening pages to 300+ DPI bitmap images.</p>
+
+    <section class="product-section">
+      <h2>Actual In-App Screens (Captured Live in Airplane Mode)</h2>
+      <p>Every screen shown below is captured directly from the live running SanitizePDF application—what you see here is the exact interface inside the app, with on-device PDF redaction, form/lock controls, and scan options.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:16px;">
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-01-welcome.png" alt="Actual SanitizePDF v2.1 app workspace captured offline showing on-device PDF redaction, form/lock, perspective scanner, and document translation controls" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Actual SanitizePDF v2.1 workspace running offline — zero cloud servers or account logins.</figcaption>
+        </figure>
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-03-perspective-crop.png" alt="Actual SanitizePDF v2.1 Multi-Page 8-DOF Perspective Scanner Studio with 4-corner &amp; 4-edge handles and Clean White filter" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Multi-page 8-DOF perspective &amp; ID/document scanner studio before 300+ DPI redaction or on-device translation.</figcaption>
+        </figure>
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-04-translation.png" alt="Actual SanitizePDF v2.1 on-device translation interface showing 30+ language support for .DOCX, Bilingual .DOCX, .ODT, or PDF documents" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">On-device translation for multilingual contractor/helper instructions (30+ languages) with manual proofreading reminder.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>Interactive UAE Ejari, Emirates ID & Fit-Out Pre-Share Checker</h2>
+      <p>Zero-network client-side checklist (no data leaves your browser): pick your document type to see which fields are commonly masked vs kept visible for Ejari tenancy, Emirates ID copy, or fit-out approval checks, generate a dated diagonal deterrent watermark string (e.g. 'FOR EJARI TENANCY ONLY — [RECIPIENT] — DEC 2026'), and run a 4-point post-export verification check before emailing.</p>
+      
+      <div class="interactive-checklist-widget">
+        <fieldset>
+          <legend>Select UAE Document Type</legend>
+          <label><input type="radio" name="doc-type" value="ejari" checked> Ejari Tenancy Contract / Renewal</label>
+          <label><input type="radio" name="doc-type" value="emirates_id"> Emirates ID Copy (When Required by Landlord / Management)</label>
+          <label><input type="radio" name="doc-type" value="fitout"> Fit-Out NOC / Drawing & Snagging Pack</label>
+          <label><input type="radio" name="doc-type" value="salary"> Salary Certificate / Bank Statement for Tenancy</label>
+
+          <div id="doc-guidance-box" style="margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,0.06);">
+            <p id="doc-guidance-mask" style="margin:0 0 6px 0;"></p>
+            <p id="doc-guidance-keep" style="margin:0;"></p>
+          </div>
+
+          <div style="margin-top:12px;">
+            <label for="recipient-name">Optional Recipient / Building Management / Agency Name:</label>
+            <input type="text" id="recipient-name" placeholder="e.g., Marina Tower Management">
+          </div>
+
+          <button type="button" id="generate-watermark-btn" style="margin-top:10px;">Generate Deterrent Watermark</button>
+        </fieldset>
+
+        <div class="watermark-display">
+          <h3>Generated Diagonal Watermark Text:</h3>
+          <p id="watermark-result">Click Generate Deterrent Watermark above.</p>
+        </div>
+
+        <div class="eid-preview" style="margin-top:14px;">
+          <h3>Offline Emirates ID Partial-Mask Format Previewer (Zero Network)</h3>
+          <label for="eid-dummy-input">Test with a dummy string only (never paste real Emirates IDs unnecessarily):</label>
+          <input type="text" id="eid-dummy-input" value="784-0000-0000000-0" maxlength="18" style="margin:6px 0;">
+          <p>Locally formatted partial mask: <code id="eid-masked-output">784-****-***0000-0</code></p>
+          <p><strong>Note:</strong> Always confirm whether your recipient accepts partial last-4 characters or requires full removal. Use solid opaque Blackout + 300+ DPI Flatten Export rather than visual pixelation when masking text or numbers.</p>
+        </div>
+
+        <div class="verification-checklist">
+          <h3>Post-Export Verification Checklist</h3>
+          <ul>
+            <li>✓ Confirm your landlord, building management, or authority permits partial field redaction first</li>
+            <li>✓ Open the exported PDF in a separate viewer or test locally at <a href="/pdf-check/">/pdf-check/</a></li>
+            <li>✓ Visually inspect every page at full zoom to confirm solid opaque Blackout boxes cover target fields</li>
+            <li>✓ Test Select All + Copy (Cmd+A / Ctrl+A) and paste into a plain-text note to confirm no underlying PDF text streams remain</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>How to Redact UAE Ejari, Emirates ID, and Fit-Out PDFs Offline</h2>
+      <p>SanitizePDF supports redacting sensitive data from UAE tenancy documents and fit-out approval records using a three-step offline workflow:</p>
+      
+      <ol>
+        <li><strong>Confirm with the landlord, building management, or authority</strong> whether partial or full masking is accepted before editing.</li>
+        <li><strong>Apply Solid Blackout Boxes &amp; Optional Watermark</strong>: Use the app's annotation tools to draw solid opaque Blackout rectangles over full Emirates ID numbers, bank accounts, or unrelated lines, and optionally add a dated diagonal deterrent watermark (note: mosaic/pixelation is visual masking only; use solid opaque Blackout + 300+ DPI Flatten Export for text/numbers).</li>
+        <li><strong>Flatten to 300+ DPI Bitmap Images &amp; Optional AES-256 Lock / Translation</strong>: Render marked pages into flat 300+ DPI bitmap images and rebuild the PDF without embedded ISO 32000 text streams, form dictionaries, or standard Info/XMP/EXIF metadata fields. Optionally apply a 256-bit AES password lock (always keep an unencrypted backup, as lost passwords cannot be recovered) or translate contractor/helper instructions into 30+ languages locally (manually proofread approximate OCR/translation output before sharing).</li>
+      </ol>
+
+      <h2>Pricing &amp; Free Evaluation Transparency</h2>
+      <p>SanitizePDF is available for iPhone and iPad (iOS/iPadOS 15.0+ outside EU/EEA storefronts, including UAE). It includes interactive evaluation demos plus <strong>2 full real documents free</strong>, with an optional one-time lifetime unlock (<strong>$9.99 USD</strong> New Year offer through 31 Dec 2026; <strong>$29.99 USD</strong> standard one-time thereafter — Apple App Store displays and charges localized AED pricing at checkout, with zero recurring subscriptions).</p>
+
+      <h2>Why Use Bitmap Flattening?</h2>
+      <p>Mosaic/pixelation is for visual masking only; use solid opaque Blackout + 300+ DPI Flatten Export for text and numbers. Confirm landlord, building management, or authority redaction rules first (some parties require unredacted records for statutory verification), and always open the exported PDF to visually inspect every page and test select-all/copy before sharing.</p>
+
+      <h2>How SanitizePDF Works Offline</h2>
+      <p>SanitizePDF's on-device redaction tools work seamlessly on iPhone and iPad, allowing you to capture, annotate, and export documents without internet access. Please note that all document processing occurs locally on your device with zero cloud uploads or account logins.</p>
+    </section>
+
+    <section class="product-section">
+      <h2>Verification Reminder</h2>
+      <p>Please always double-check the exported PDF visually and test text selection/copying before sharing. These tools assist in privacy but should not replace careful verification with a local PDF reader or OCR tool.</p>
+    </section>
+
+    <script>
+      const docGuidance = {
+        ejari: {
+          mask: 'Commonly masked when not needed: Full Emirates ID digits, personal bank account numbers, and unrelated household member details.',
+          keep: 'Commonly kept visible: Property unit address, tenancy start/end dates, meter readings, inventory item notes, and authorized signatures.'
+        },
+        emirates_id: {
+          mask: 'Commonly masked when sharing with sub-contractors: Photograph, barcode/QR code, and first 5 characters (when partial confirmation is accepted).',
+          keep: 'Commonly kept visible: Name and last 4 alphanumeric characters (confirm recipient requirements before sending).'
+        },
+        fitout: {
+          mask: 'Commonly masked when sharing with contractors: Homeowner full Emirates ID, private phone/email if handled via main ID, and payment card details.',
+          keep: 'Commonly kept visible: Unit number/room labels, fit-out scope lines, target rectification dates, and contractor signature fields.'
+        },
+        salary: {
+          mask: 'Commonly masked when permitted by landlord/agent: Full Emirates ID prefix, employee ID, bank account number, and unrelated deduction codes.',
+          keep: 'Commonly kept visible: Full name, employer name, pay period dates, and gross/net monthly income totals.'
+        }
+      };
+
+      function updateDocGuidance() {
+        const selectedDoc = document.querySelector('input[name="doc-type"]:checked');
+        const info = docGuidance[selectedDoc ? selectedDoc.value : 'ejari'];
+        document.getElementById('doc-guidance-mask').textContent = info.mask;
+        document.getElementById('doc-guidance-keep').textContent = info.keep;
+      }
+
+      document.querySelectorAll('input[name="doc-type"]').forEach(function(radio) {
+        radio.addEventListener('change', updateDocGuidance);
+      });
+      updateDocGuidance();
+
+      function updateEidMask() {
+        const raw = (document.getElementById('eid-dummy-input').value || '').trim().toUpperCase();
+        const digits = raw.replace(/[^A-Z0-9]/g, '');
+        if (digits.length <= 4) {
+          document.getElementById('eid-masked-output').textContent = '*'.repeat(digits.length);
+          return;
+        }
+        const tail = digits.slice(-5);
+        document.getElementById('eid-masked-output').textContent =
+          (digits.length >= 7 ? digits.slice(0, 3) + '-' : '') +
+          '*'.repeat(Math.max(4, digits.length - 8)) + '-' +
+          tail.slice(0, 4) + '-' + tail.slice(4);
+      }
+      document.getElementById('eid-dummy-input').addEventListener('input', updateEidMask);
+      updateEidMask();
+
+      document.getElementById('generate-watermark-btn').addEventListener('click', function() {
+        const selectedDoc = document.querySelector('input[name="doc-type"]:checked');
+        if (!selectedDoc) {
+          document.getElementById('watermark-result').textContent = "Please select a document type.";
+          return;
+        }
+
+        const docType = selectedDoc.value;
+        const recipientName = (document.getElementById('recipient-name').value || '[RECIPIENT]').trim().toUpperCase();
+        const now = new Date();
+        const month = now.toLocaleString('en-AE', { month: 'short' }).toUpperCase();
+        const year = now.getFullYear();
+
+        let watermarkText = '';
+        switch(docType) {
+          case 'ejari':
+            watermarkText = `FOR EJARI TENANCY ONLY — ${recipientName} — ${month} ${year}`;
+            break;
+          case 'emirates_id':
+            watermarkText = `EMIRATES ID COPY ONLY — ${recipientName} — ${month} ${year}`;
+            break;
+          case 'fitout':
+            watermarkText = `FIT-OUT APPROVAL ONLY — ${recipientName} — ${month} ${year}`;
+            break;
+          case 'salary':
+            watermarkText = `SALARY VERIFICATION ONLY — ${recipientName} — ${month} ${year}`;
+            break;
+        }
+
+        document.getElementById('watermark-result').textContent = watermarkText;
+      });
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I redact sensitive data from UAE Ejari tenancy and fit-out PDFs offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use SanitizePDF's annotation tools to draw solid opaque Blackout boxes over sensitive fields, then export each page as a 300+ DPI bitmap image so underlying selectable ISO 32000 text streams under covered regions are removed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is flattening to bitmap important for redaction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard PDF vector rectangles often sit on top of selectable ISO 32000 text streams. Rendering marked pages into flat 300+ DPI bitmap images with solid opaque Blackout boxes removes the underlying PDF text stream so covered characters are no longer present in the exported file. Always visually inspect every exported page before sharing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does SanitizePDF require internet access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, SanitizePDF works entirely offline on iPhone and iPad. All processing occurs locally on your device with zero cloud uploads or account logins."
+          }
+        }
+      ]
+    }
+    </script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">All Software</a>
+          <a href="/SanitizePDF/">Full Specs</a>
+          <a href="/SanitizePDF/support.html">Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
