@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -37,7 +37,7 @@
       </nav>
 
       <div class="nav-actions">
-        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839132973">View on App Store ↗</a>
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839132973">View on App Store â†—</a>
       </div>
     </div>
   </header>
@@ -51,11 +51,11 @@
 
     <section class="product-section">
       <h2>Actual In-App Screens (Captured Live in Airplane Mode)</h2>
-      <p>Every screen shown below is captured directly from the live running SanitizePDF application—what you see here is the exact interface inside the app, with on-device PDF redaction, form/lock controls, and scan options.</p>
+      <p>Every screen shown below is captured directly from the live running SanitizePDF applicationâ€”what you see here is the exact interface inside the app, with on-device PDF redaction, form/lock controls, and scan options.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:16px;">
         <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
           <img src="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-01-welcome.png" alt="Actual SanitizePDF v2.1 app workspace captured offline showing on-device PDF redaction, form/lock, perspective scanner, and document translation controls" style="width:100%;height:auto;border-radius:10px;display:block;">
-          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Actual SanitizePDF v2.1 workspace running offline — zero cloud servers or account logins.</figcaption>
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Actual SanitizePDF v2.1 workspace running offline â€” zero cloud servers or account logins.</figcaption>
         </figure>
         <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
           <img src="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-03-perspective-crop.png" alt="Actual SanitizePDF v2.1 Multi-Page 8-DOF Perspective Scanner Studio with 4-corner &amp; 4-edge handles and Clean White filter" style="width:100%;height:auto;border-radius:10px;display:block;">
@@ -70,7 +70,7 @@
 
     <section class="product-section">
       <h2>Interactive Singapore Tenancy, Renovation & NRIC Pre-Share Checker</h2>
-      <p>Zero-network client-side checklist (no data leaves your browser): pick your document type to see which fields are commonly masked vs kept visible for tenancy handover or renovation defect checks, generate a dated diagonal deterrent watermark string (e.g. 'FOR TENANCY HANDOVER ONLY — [RECIPIENT] — DEC 2026'), and run a 4-point post-export verification check before emailing.</p>
+      <p>Zero-network client-side checklist (no data leaves your browser): pick your document type to see which fields are commonly masked vs kept visible for tenancy handover or renovation defect checks, generate a dated diagonal deterrent watermark string (e.g. 'FOR TENANCY HANDOVER ONLY â€” [RECIPIENT] â€” DEC 2026'), and run a 4-point post-export verification check before emailing.</p>
       
       <div class="interactive-checklist-widget">
         <fieldset>
@@ -109,10 +109,10 @@
         <div class="verification-checklist">
           <h3>Post-Export Verification Checklist</h3>
           <ul>
-            <li>✓ Confirm your landlord, managing agent, or contractor permits partial field redaction first</li>
-            <li>✓ Open the exported PDF in a separate viewer or test locally at <a href="/pdf-check/">/pdf-check/</a></li>
-            <li>✓ Visually inspect every page at full zoom to confirm solid opaque Blackout boxes cover target fields</li>
-            <li>✓ Test Select All + Copy (Cmd+A / Ctrl+A) and paste into a plain-text note to confirm no underlying PDF text streams remain</li>
+            <li>âœ“ Confirm your landlord, managing agent, or contractor permits partial field redaction first</li>
+            <li>âœ“ Open the exported PDF in a separate viewer or test locally at <a href="/pdf-check/">/pdf-check/</a></li>
+            <li>âœ“ Visually inspect every page at full zoom to confirm solid opaque Blackout boxes cover target fields</li>
+            <li>âœ“ Test Select All + Copy (Cmd+A / Ctrl+A) and paste into a plain-text note to confirm no underlying PDF text streams remain</li>
           </ul>
         </div>
       </div>
@@ -129,7 +129,7 @@
       </ol>
 
       <h2>Pricing &amp; Free Evaluation Transparency</h2>
-      <p>SanitizePDF is available for iPhone and iPad (iOS/iPadOS 15.0+ outside EU/EEA storefronts, including Singapore). It includes interactive evaluation demos plus <strong>2 full real documents free</strong>, with an optional one-time lifetime unlock (<strong>$9.99 USD</strong> New Year offer through 31 Dec 2026; <strong>$29.99 USD</strong> standard one-time thereafter — the Apple App Store displays and charges localized SGD pricing at checkout, with zero recurring subscriptions).</p>
+      <p>SanitizePDF is available for iPhone and iPad (iOS/iPadOS 15.0+ outside EU/EEA storefronts, including Singapore). It includes interactive evaluation demos plus <strong>30-day full-feature free trial</strong>, with an optional one-time lifetime unlock (<strong>$6.99 USD (A$9.99 AUD) flat one-time unlock</strong> one-time lifetime unlock<strong>$6.99 USD</strong> standard one-time thereafter â€” the Apple App Store displays and charges localized SGD pricing at checkout, with zero recurring subscriptions).</p>
 
       <h2>Why Use Bitmap Flattening?</h2>
       <p>Mosaic/pixelation is for visual masking only; use solid opaque Blackout + 300+ DPI Flatten Export for text and numbers. Confirm landlord, managing agent, or MCST redaction rules first (some parties require unredacted records for statutory verification), and always open the exported PDF to visually inspect every page and test select-all/copy before sharing.</p>
@@ -202,16 +202,16 @@
         let watermarkText = '';
         switch(docType) {
           case 'tenancy':
-            watermarkText = `FOR TENANCY HANDOVER ONLY — ${recipientName} — ${month} ${year}`;
+            watermarkText = `FOR TENANCY HANDOVER ONLY â€” ${recipientName} â€” ${month} ${year}`;
             break;
           case 'renovation':
-            watermarkText = `RENOVATION DEFECT CHECK ONLY — ${recipientName} — ${month} ${year}`;
+            watermarkText = `RENOVATION DEFECT CHECK ONLY â€” ${recipientName} â€” ${month} ${year}`;
             break;
           case 'payslip':
-            watermarkText = `RENTAL INCOME CHECK ONLY — ${recipientName} — ${month} ${year}`;
+            watermarkText = `RENTAL INCOME CHECK ONLY â€” ${recipientName} â€” ${month} ${year}`;
             break;
           case 'nric':
-            watermarkText = `FOR VERIFICATION ONLY — ${recipientName} — ${month} ${year}`;
+            watermarkText = `FOR VERIFICATION ONLY â€” ${recipientName} â€” ${month} ${year}`;
             break;
         }
 
@@ -276,7 +276,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</span>
+        <span>Unclouding Essentialsâ„¢ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</span>
         <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
       </div>
     </div>
