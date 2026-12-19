@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Australian Wardrobe & Kitchen Joinery mm Cut-List & Scribe Clearance Calculator (Offline Guide)</title>
+  <meta name="description" content="Plan millimetre (mm) built-in wardrobe, laundry, and kitchen joinery cut-lists with scribe clearances offline. Includes a free browser cut-list calculator and real CaliperShot workflow guide.">
+  <meta name="apple-itunes-app" content="app-id=6839509822">
+  <link rel="canonical" href="https://uncloudingessentials.com/guides/wardrobe-joinery-mm-cutlist-calculator-australia.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+</head>
+<body class="product">
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/calipershot.html">
+          <img src="/caliper-icon.png" alt="CaliperShot icon">
+          <span>CaliperShot</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/calipershot.html">Walkthrough</a>
+        <a href="/CaliperShot/">Full Feature Specs</a>
+        <a href="/CaliperShot/support.html">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#products">All Software</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839509822">View on App Store →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/caliper-icon.png" alt="CaliperShot icon">
+      <h1>Australian Wardrobe & Kitchen Joinery mm Cut-List & Scribe Clearance Calculator (Offline Guide)</h1>
+    </div>
+    <p class="product-lead">Plan millimetre (mm) built-in wardrobe, laundry, and kitchen joinery cut-lists with scribe clearances offline. Includes a free browser cut-list calculator and real CaliperShot workflow guide.</p>
+
+    <section class="product-section">
+      <h2>Actual In-App Screens (Captured Live in Airplane Mode)</h2>
+      <p>Every screen shown below is captured directly from the live running CaliperShot application—what you see here is the exact interface inside the app, with millimetre (<code>mm</code>) + dual fractional readouts and a live cut & hardware schedule.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:16px;">
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-03-active-demo.png" alt="Actual CaliperShot app screen running offline in Airplane Mode showing a kitchen fridge alcove annotated with 915 mm and 1,820 mm callouts and a 4-item Live Spec, Cut & Hardware Schedule" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Annotated alcove photo (915 mm × 1,820 mm) with Spec Sheet PDF &amp; Cut-List CSV exports.</figcaption>
+        </figure>
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-02-workspace.png" alt="Actual CaliperShot app project workspace screen showing mm unit selector, Dual ON toggle, and photo capture controls" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Clean offline workspace with <code>mm</code> unit mode, Snap ON, and 4x Corner Magnifier Loupe.</figcaption>
+        </figure>
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-01-launch.png" alt="Actual CaliperShot app project workspace launch screen showing offline project workspace with mm unit selector and photo capture controls" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Offline project workspace launch screen.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>AU Joinery mm Cut-List & Scribe Clearance Calculator</h2>
+      <p>Plan millimetre (mm) built-in wardrobe, laundry, and kitchen joinery cut-lists with scribe clearances offline. This calculator helps you convert between both units while accounting for scribe or hinge clearances.</p>
+
+      <div class="calculator-widget">
+        <fieldset>
+          <legend>Input Measurements</legend>
+          <label for="preset-select">Preset:</label>
+          <select id="preset-select">
+            <option value="custom">Custom Opening</option>
+            <option value="wardrobe">Built-in Wardrobe Alcove (2-Door, 1820 x 2100 mm)</option>
+            <option value="kitchen">Kitchen Fridge Recess (915 x 1820 mm)</option>
+            <option value="laundry">Laundry Overhead Cupboard (1200 x 720 mm)</option>
+          </select>
+
+          <label for="part-label">Part Label:</label>
+          <input type="text" id="part-label" placeholder="e.g. Wardrobe Door Pair" required>
+
+          <label for="opening-width">Opening Width (mm):</label>
+          <input type="number" id="opening-width" required min="1">
+
+          <label for="opening-height">Opening Height (mm):</label>
+          <input type="number" id="opening-height" required min="1">
+
+          <label for="left-scribe">Left Scribe Allowance (mm):</label>
+          <input type="number" id="left-scribe" value="10" min="0">
+
+          <label for="right-scribe">Right Scribe Allowance (mm):</label>
+          <input type="number" id="right-scribe" value="10" min="0">
+
+          <label for="top-bottom-clearance">Top/Bottom Clearance (mm):</label>
+          <input type="number" id="top-bottom-clearance" value="5" min="0">
+
+          <label for="door-count">Door/Bay Count:</label>
+          <select id="door-count">
+            <option value="1">1 Panel</option>
+            <option value="2">2 Panels</option>
+            <option value="3">3 Panels</option>
+          </select>
+
+          <label for="reveal-gap">Centre Reveal Gap per Split (mm):</label>
+          <input type="number" id="reveal-gap" value="3" min="0">
+
+          <label for="material-thickness">Material Thickness (mm):</label>
+          <input type="number" id="material-thickness" value="16" min="1">
+
+          <div class="btn-row">
+            <button type="button" id="calculate-btn">Calculate & Add to Cut-List</button>
+            <button type="button" id="export-btn">Export Cut-List CSV</button>
+            <button type="button" id="copy-spec-btn">Copy Spec Line</button>
+            <button type="button" id="clear-list-btn">Clear List</button>
+          </div>
+        </fieldset>
+
+        <div class="result-display">
+          <h3>Finished Cut Size per Panel:</h3>
+          <p id="cut-size-result">Enter values and click Calculate.</p>
+        </div>
+
+        <table id="cut-list-table" style="width:100%;border-collapse:collapse;margin-top:16px;">
+          <thead>
+            <tr>
+              <th>Part Label</th>
+              <th>Width (mm)</th>
+              <th>Height (mm)</th>
+              <th>Thickness (mm)</th>
+              <th>Width (in)</th>
+              <th>Height (in)</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="cut-list-body">
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>Technical Workflow &amp; Offline App Capabilities</h2>
+      <p>CaliperShot is built for offline site use on Australian unit, strata, and residential joinery renovations. Every opening measurement is captured manually by the user with a physical tape measure or laser measurer:</p>
+      <ul>
+        <li>4x Corner Crosshair Loupe (auto-flips opposite your thumb)</li>
+        <li>1-tap 1/16" woodworking fraction keys & inline clearance math (e.g. 2130 - 20)</li>
+        <li>Numbered callout pins and cutout boxes populating a Spec & Hardware table</li>
+        <li>Offline ISO 32000 PDF Spec Sheet, flattened PNG/JPG, and Cut-List CSV/JSON exports</li>
+      </ul>
+
+      <p><strong>Manual Measurement Requirement:</strong> Dimensions are entered manually by the user from a physical tape measure or laser measurer. Optional reference-plane scaling only estimates unmarked segments from a user-calibrated arrow and should be verified physically before cutting materials.</p>
+
+      <p><strong>Pricing:</strong> 30-Day Full-Feature Free Trial (unlimited projects, PDF spec sheets & CSV exports, no card or account required); optional flat $6.99 USD (A$9.99 AUD; App Store converts locally) One-Time Lifetime Unlock, zero recurring subscriptions, zero developer cloud servers.</p>
+    </section>
+
+    <section class="product-section">
+      <h2>Verification & Scope Notice</h2>
+      <p>This guide provides general technical workflow information only. CaliperShot is a manual photo-annotation and cut-spec helper tool. Users must verify all measurements with physical tools before cutting materials.</p>
+      <p><strong>Consumer Law Note:</strong> While this guide does not make warranty claims, Australian Consumer Law provides non-excludable guarantees that may apply to the use of these tools in practice.</p>
+    </section>
+
+    <script>
+      function parseMeasure(input) {
+        const clean = String(input || '').trim().replace(/"/g, '');
+        if (!clean) return NaN;
+        const mixed = clean.match(/^(\d+(?:\.\d+)?)\s+(\d+)\/(\d+)$/);
+        if (mixed) {
+          const den = parseFloat(mixed[3]);
+          return den ? parseFloat(mixed[1]) + parseFloat(mixed[2]) / den : NaN;
+        }
+        const frac = clean.match(/^(\d+)\/(\d+)$/);
+        if (frac) {
+          const den = parseFloat(frac[2]);
+          return den ? parseFloat(frac[1]) / den : NaN;
+        }
+        const num = parseFloat(clean);
+        return Number.isFinite(num) ? num : NaN;
+      }
+
+      function gcd(a, b) {
+        return b ? gcd(b, a % b) : a;
+      }
+
+      function toFraction(value, maxDenominator = 16) {
+        const sign = value < 0 ? '-' : '';
+        const abs = Math.abs(value);
+        let whole = Math.floor(abs);
+        let num = Math.round((abs - whole) * maxDenominator);
+        if (num === maxDenominator) {
+          whole += 1;
+          num = 0;
+        }
+        if (num === 0) return `${sign}${whole}"`;
+        const d = gcd(num, maxDenominator);
+        return `${sign}${whole > 0 ? whole + ' ' : ''}${num / d}/${maxDenominator / d}"`;
+      }
+
+      let cutList = [];
+
+      function sanitizeCsvCell(value) {
+        const str = String(value ?? '').replace(/"/g, '""');
+        const safe = /^[=+\-@\t\r]/.test(str) ? "'" + str : str;
+        return `"${safe}"`;
+      }
+
+      function calculateCutSize() {
+        const presetSelect = document.getElementById('preset-select');
+        const rawLabel = document.getElementById('part-label').value.trim();
+        const partLabel = rawLabel || presetSelect.options[presetSelect.selectedIndex].text.split(' (')[0] || 'Joinery Panel';
+        const width = parseMeasure(document.getElementById('opening-width').value);
+        const height = parseMeasure(document.getElementById('opening-height').value);
+        const leftScribe = parseMeasure(document.getElementById('left-scribe').value);
+        const rightScribe = parseMeasure(document.getElementById('right-scribe').value);
+        const topBottomClearance = parseMeasure(document.getElementById('top-bottom-clearance').value);
+        const doorCount = parseInt(document.getElementById('door-count').value, 10);
+        const revealGap = parseMeasure(document.getElementById('reveal-gap').value);
+        const materialThickness = parseMeasure(document.getElementById('material-thickness').value);
+
+        if (![width, height, leftScribe, rightScribe, topBottomClearance, revealGap, materialThickness].every(Number.isFinite) || width <= 0 || height <= 0 || leftScribe < 0 || rightScribe < 0 || topBottomClearance < 0 || revealGap < 0 || materialThickness <= 0) {
+          document.getElementById('cut-size-result').textContent = 'Please enter valid positive numbers.';
+          return;
+        }
+
+        const totalHorizontalDeduction = leftScribe + rightScribe + (doorCount - 1) * revealGap;
+        if (totalHorizontalDeduction >= width) {
+          document.getElementById('cut-size-result').textContent = 'Clearances exceed the measured opening width.';
+          return;
+        }
+
+        const widthPerPanel = (width - totalHorizontalDeduction) / doorCount;
+        const heightPerPanel = height - topBottomClearance;
+
+        if (widthPerPanel <= 0 || heightPerPanel <= 0) {
+          document.getElementById('cut-size-result').textContent = 'Invalid dimensions after deductions.';
+          return;
+        }
+
+        const mmWidth = widthPerPanel;
+        const mmHeight = heightPerPanel;
+        const inWidth = mmWidth / 25.4;
+        const inHeight = mmHeight / 25.4;
+
+        document.getElementById('cut-size-result').innerHTML = `
+          <strong>Finished Width per Panel (${doorCount}x):</strong> ${mmWidth.toFixed(1)} mm (${toFraction(inWidth)})<br>
+          <strong>Finished Height:</strong> ${mmHeight.toFixed(1)} mm (${toFraction(inHeight)})<br>
+          <strong>Board Thickness:</strong> ${materialThickness.toFixed(1)} mm &middot; <strong>Total Horizontal Deduction:</strong> ${totalHorizontalDeduction.toFixed(1)} mm
+        `;
+
+        const row = {
+          label: `${partLabel} (${doorCount}x)`,
+          width: mmWidth,
+          height: mmHeight,
+          thickness: materialThickness,
+          widthIn: inWidth,
+          heightIn: inHeight
+        };
+
+        cutList.push(row);
+        updateCutListTable();
+      }
+
+      function updateCutListTable() {
+        const tbody = document.getElementById('cut-list-body');
+        tbody.innerHTML = '';
+        cutList.forEach((row, index) => {
+          const tr = document.createElement('tr');
+          const cells = [
+            row.label,
+            row.width.toFixed(1),
+            row.height.toFixed(1),
+            row.thickness.toFixed(1),
+            toFraction(row.widthIn),
+            toFraction(row.heightIn)
+          ];
+          cells.forEach((text) => {
+            const td = document.createElement('td');
+            td.textContent = text;
+            tr.appendChild(td);
+          });
+          const actionTd = document.createElement('td');
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.textContent = 'Delete';
+          delBtn.addEventListener('click', () => deleteRow(index));
+          actionTd.appendChild(delBtn);
+          tr.appendChild(actionTd);
+          tbody.appendChild(tr);
+        });
+      }
+
+      function deleteRow(index) {
+        cutList.splice(index, 1);
+        updateCutListTable();
+      }
+
+      function exportCSV() {
+        if (cutList.length === 0) {
+          document.getElementById('cut-size-result').textContent = 'Add at least one panel before exporting CSV.';
+          return;
+        }
+        let csvContent = "Part Label,Width (mm),Height (mm),Thickness (mm),Width (in),Height (in)\n";
+        cutList.forEach(row => {
+          const widthIn = toFraction(row.widthIn);
+          const heightIn = toFraction(row.heightIn);
+          csvContent += [
+            sanitizeCsvCell(row.label),
+            sanitizeCsvCell(row.width.toFixed(1)),
+            sanitizeCsvCell(row.height.toFixed(1)),
+            sanitizeCsvCell(row.thickness.toFixed(1)),
+            sanitizeCsvCell(widthIn),
+            sanitizeCsvCell(heightIn)
+          ].join(',') + "\n";
+        });
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.setAttribute('href', url);
+        link.setAttribute('download', 'au-joinery-cutlist.csv');
+        link.style.visibility = 'hidden';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      function copySpecLine() {
+        if (cutList.length === 0) {
+          calculateCutSize();
+          if (cutList.length === 0) return;
+        }
+        const lastRow = cutList[cutList.length - 1];
+        const specLine = `${lastRow.label}: ${lastRow.width.toFixed(1)} mm x ${lastRow.height.toFixed(1)} mm x ${lastRow.thickness.toFixed(1)} mm (${toFraction(lastRow.widthIn)} x ${toFraction(lastRow.heightIn)})`;
+        const statusEl = document.getElementById('cut-size-result');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(specLine).then(() => {
+            statusEl.innerHTML += '<br><em>Spec line copied locally to clipboard.</em>';
+          }).catch(() => {
+            statusEl.innerHTML += `<br><em>Copy manually: ${specLine}</em>`;
+          });
+        } else {
+          statusEl.innerHTML += `<br><em>Copy manually: ${specLine}</em>`;
+        }
+      }
+
+      function clearList() {
+        cutList = [];
+        updateCutListTable();
+        document.getElementById('cut-size-result').textContent = 'Enter values and click Calculate.';
+      }
+
+      function applyPreset() {
+        const preset = document.getElementById('preset-select').value;
+        switch (preset) {
+          case 'wardrobe':
+            document.getElementById('part-label').value = 'Wardrobe Alcove';
+            document.getElementById('opening-width').value = 1820;
+            document.getElementById('opening-height').value = 2100;
+            document.getElementById('door-count').value = '2';
+            break;
+          case 'kitchen':
+            document.getElementById('part-label').value = 'Kitchen Fridge Recess';
+            document.getElementById('opening-width').value = 915;
+            document.getElementById('opening-height').value = 1820;
+            document.getElementById('door-count').value = '1';
+            break;
+          case 'laundry':
+            document.getElementById('part-label').value = 'Laundry Overhead Cupboard';
+            document.getElementById('opening-width').value = 1200;
+            document.getElementById('opening-height').value = 720;
+            document.getElementById('door-count').value = '2';
+            break;
+          default:
+            document.getElementById('part-label').value = '';
+            document.getElementById('opening-width').value = '';
+            document.getElementById('opening-height').value = '';
+        }
+      }
+
+      document.getElementById('calculate-btn').addEventListener('click', calculateCutSize);
+      document.getElementById('export-btn').addEventListener('click', exportCSV);
+      document.getElementById('copy-spec-btn').addEventListener('click', copySpecLine);
+      document.getElementById('clear-list-btn').addEventListener('click', clearList);
+      document.getElementById('preset-select').addEventListener('change', applyPreset);
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I measure Australian wardrobe alcoves using CaliperShot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use your iPhone or iPad to photograph the alcove, then mark dimensions directly on the image using CaliperShot. This eliminates the need for sketching measurements on cardboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should I deduct scribe/reveal clearances in photos before cutting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recording left/right scribe and centre reveal deductions alongside opening photos keeps workshop panel calculations transparent and reduces arithmetic mix-ups. Always verify final dimensions with a physical tape or laser measurer before cutting materials."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does CaliperShot's offline workflow work for Australian projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CaliperShot's 4x Corner Loupe and offline PDF Spec Sheet / Cut-List CSV exports run locally on iPhone and iPad without internet access. All measurements are measured physically and typed manually by the user."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the pricing model for CaliperShot in Australia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CaliperShot offers a 30-Day Full-Feature Free Trial; optional $6.99 USD one-time Pro License (App Store converts locally to AUD in Australia) for unlimited projects with zero recurring subscriptions, zero accounts, and zero developer cloud servers."
+          }
+        }
+      ]
+    }
+    </script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">All Software</a>
+          <a href="/CaliperShot/">Full Specs</a>
+          <a href="/CaliperShot/support.html">Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
