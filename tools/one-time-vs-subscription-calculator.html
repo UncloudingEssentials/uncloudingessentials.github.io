@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>One-Time Offline App vs. Monthly Cloud Subscription Calculator | Unclouding Essentials</title>
+  <meta name="description" content="Compare the 1-year, 3-year, and 5-year cumulative cost of typical recurring monthly cloud utility subscriptions against a flat $6.99 USD one-time offline app purchase.">
+  <meta name="apple-itunes-app" content="app-id=6839135942">
+  <link rel="canonical" href="https://uncloudingessentials.com/tools/one-time-vs-subscription-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+</head>
+<body class="product">
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/tools/one-time-vs-subscription-calculator.html">
+          <img src="/assets/tool-icon.svg" alt="">
+          <span>Calculator</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/tools/">All Tools</a>
+        <a href="/tools/one-time-vs-subscription-calculator.html" class="active">Cost Comparison</a>
+        <a href="/tools/privacy-calculator.html">Privacy Score</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="/tools/">More Tools ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/assets/tool-icon.svg" alt="">
+      <h1>One-Time vs. Subscription Cost Calculator</h1>
+    </div>
+    <p class="product-lead">Compare the cumulative cost of typical monthly cloud utility subscriptions against a flat $6.99 USD one-time offline app purchase.</p>
+
+    <section class="product-section">
+      <h2>Interactive Cost Comparison Tool</h2>
+      <div class="calculator-container">
+        <div class="input-group">
+          <label for="utility-category">Utility Category:</label>
+          <select id="utility-category">
+            <option value="pdf-editor">Typical Monthly PDF Editor Subscription ($14.99/mo)</option>
+            <option value="contractor-photo">Typical Monthly Contractor Photo App ($29.00/mo)</option>
+            <option value="job-measurement">Typical Monthly Job Measurement App ($19.99/mo)</option>
+            <option value="custom">Custom Monthly Utility Subscription</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="currency-symbol">Currency:</label>
+          <select id="currency-symbol">
+            <option value="$">USD ($)</option>
+            <option value="£">GBP (£)</option>
+            <option value="A$">AUD (A$)</option>
+            <option value="C$">CAD (C$)</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="monthly-fee">Monthly Subscription Fee:</label>
+          <input type="number" id="monthly-fee" min="0" step="0.01" value="14.99">
+        </div>
+
+        <div class="input-group">
+          <label for="team-seats">Number of Team/Device Seats:</label>
+          <input type="number" id="team-seats" min="1" max="10" value="1">
+        </div>
+
+        <div class="input-group">
+          <label for="horizon-years">Horizon Years:</label>
+          <select id="horizon-years">
+            <option value="1">1 Year</option>
+            <option value="2">2 Years</option>
+            <option value="3" selected>3 Years</option>
+            <option value="5">5 Years</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="one-time-price">One-Time Offline App Price:</label>
+          <input type="number" id="one-time-price" min="0" step="0.01" value="6.99">
+        </div>
+
+        <div class="output-card">
+          <h3>Cost Summary</h3>
+          <p><strong>Total Recurring Cost:</strong> <span id="recurring-cost">$0.00</span></p>
+          <p><strong>Total One-Time Cost:</strong> <span id="one-time-cost">$0.00</span></p>
+          <p><strong>Net Cumulative Difference:</strong> <span id="net-difference">$0.00</span></p>
+          <p><strong>Break-even Months:</strong> <span id="break-even">0</span></p>
+
+          <div class="bar-comparison">
+            <div class="bar-container">
+              <div class="recurring-bar" id="recurring-bar"></div>
+              <div class="one-time-bar" id="one-time-bar"></div>
+            </div>
+            <div class="bar-labels">
+              <span>Recurring</span>
+              <span>One-Time</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>In-App Screenshots</h2>
+      <p>Authentic screenshots from our one-time apps. Each includes a 30-day free trial and a flat $6.99 USD unlock.</p>
+      <div class="screenshot-grid">
+        <figure>
+          <a href="/assets/screens/ghostalign/ghostalign-pixel_7_api_36-02-workspace.png" aria-label="Open full-size image: GhostAlign workspace screenshot">
+            <img src="/assets/screens/ghostalign/ghostalign-pixel_7_api_36-02-workspace.png" loading="lazy" alt="GhostAlign — Workspace view">
+          </a>
+          <figcaption>GhostAlign</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-01-welcome.png" aria-label="Open full-size image: SanitizePDF welcome screenshot">
+            <img src="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-01-welcome.png" loading="lazy" alt="SanitizePDF — Welcome screen">
+          </a>
+          <figcaption>SanitizePDF</figcaption>
+        </figure>
+        <figure>
+          <a href="/assets/screens/calipershot/calipershot-pixel_7_api_36-03-active-demo.png" aria-label="Open full-size image: CaliperShot demo screenshot">
+            <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-03-active-demo.png" loading="lazy" alt="CaliperShot — Active demo">
+          </a>
+          <figcaption>CaliperShot</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h2>Legal Compliance Notice</h2>
+      <p>This tool provides simple arithmetic estimates based on inputs. Actual App Store pricing converts locally and may vary by region.</p>
+      <p>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</p>
+      <p><a href="/ghostalign.html">GhostAlign</a> | <a href="/sanitizepdf.html">SanitizePDF</a> | <a href="/calipershot.html">CaliperShot</a> | <a href="/tools/">All Tools</a> | <a href="/templates/">Templates</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">All Software</a>
+          <a href="/tools/">Tools</a>
+          <a href="/privacy/ghostalign.html">Privacy Policy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const inputs = [
+        'utility-category',
+        'currency-symbol',
+        'monthly-fee',
+        'team-seats',
+        'horizon-years',
+        'one-time-price'
+      ];
+
+      const outputElements = {
+        recurringCost: document.getElementById('recurring-cost'),
+        oneTimeCost: document.getElementById('one-time-cost'),
+        netDifference: document.getElementById('net-difference'),
+        breakEven: document.getElementById('break-even'),
+        recurringBar: document.getElementById('recurring-bar'),
+        oneTimeBar: document.getElementById('one-time-bar')
+      };
+
+      function calculate() {
+        const category = document.getElementById('utility-category').value;
+        const currencySymbol = document.getElementById('currency-symbol').value;
+        const monthlyFee = parseFloat(document.getElementById('monthly-fee').value) || 0;
+        const teamSeats = parseInt(document.getElementById('team-seats').value) || 1;
+        const horizonYears = parseInt(document.getElementById('horizon-years').value) || 3;
+        const oneTimePrice = parseFloat(document.getElementById('one-time-price').value) || 6.99;
+
+        const totalRecurringCost = monthlyFee * teamSeats * horizonYears * 12;
+        const totalOneTimeCost = oneTimePrice * teamSeats;
+        const netDifference = totalRecurringCost - totalOneTimeCost;
+        const breakEvenMonths = Math.ceil(totalOneTimeCost / (monthlyFee * teamSeats));
+
+        outputElements.recurringCost.textContent = `${currencySymbol}${totalRecurringCost.toFixed(2)}`;
+        outputElements.oneTimeCost.textContent = `${currencySymbol}${totalOneTimeCost.toFixed(2)}`;
+        outputElements.netDifference.textContent = `${currencySymbol}${netDifference.toFixed(2)}`;
+        outputElements.breakEven.textContent = breakEvenMonths;
+
+        const maxBarValue = Math.max(totalRecurringCost, totalOneTimeCost);
+        if (maxBarValue > 0) {
+          const recurringWidth = (totalRecurringCost / maxBarValue) * 100;
+          const oneTimeWidth = (totalOneTimeCost / maxBarValue) * 100;
+          outputElements.recurringBar.style.width = `${recurringWidth}%`;
+          outputElements.oneTimeBar.style.width = `${oneTimeWidth}%`;
+        } else {
+          outputElements.recurringBar.style.width = '0%';
+          outputElements.oneTimeBar.style.width = '0%';
+        }
+      }
+
+      inputs.forEach(id => {
+        const element = document.getElementById(id);
+        if (element) {
+          element.addEventListener('input', calculate);
+        }
+      });
+
+      calculate();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+# llms-full.txt
+
+**Website:** https://uncloudingessentials.com/  
+**Company:** RVS Logic Labs  
+**Apps:** GhostAlign, SanitizePDF, CaliperShot  
+**Platform:** iOS & iPadOS (Android/Windows editions in pipeline)  
+**Pricing:** 30-Day Full-Feature Free Trial (no card or account required); optional flat $6.99 USD (A$9.99 AUD; App Store converts locally) One-Time Lifetime Unlock, zero subscriptions  
+**Privacy:** Offline-first on-device processing; zero developer cloud servers; Data Not Collected  
+
+---
+
+## Apps
+
+### GhostAlign  
+**App Store:** https://apps.apple.com/app/id6839135942  
+**Description:** Camera-based ghost-overlay tool with live opacity slider (0-100%), Trade Job Vault, 50/50 split Comparison Studio, branded Client PDF Proof Sheets.  
+**Features:**  
+- Live ghost-overlay with opacity control  
+- Trade Job Vault for secure document storage  
+- 50/50 split Comparison Studio  
+- Branded Client PDF Proof Sheets  
+
+**User Verification Reminder:** Visually inspect exported files/measurements/photos for accuracy and completeness.  
+
+**Tools:**  
+- [Tools](/tools/)  
+- [PDF Check](/pdf-check/)  
+- [One-Time vs Subscription Calculator](/tools/one-time-vs-subscription-calculator.html)  
+
+**Guides:**  
+- [Before-After Tenancy Deposit Tradesperson Photos (UK Offline)](/guides/before-after-tenancy-deposit-tradesperson-photos-uk-offline.html)  
+- [Redact Paystub SSN (iPhone Offline)](/guides/redact-paystub-ssn-iphone-offline.html)  
+- [Redact Payslip P60 Tenancy PDF (UK Offline)](/guides/redact-payslip-p60-tenancy-pdf-uk-offline.html)  
+- [Measure MM Dimensions on Job Photos (Australia)](/guides/mark-mm-dimensions-on-job-photos-australia.html)  
+- [Wardrobe Joinery MM Cutlist Calculator (Australia)](/guides/wardrobe-joinery-mm-cutlist-calculator-australia.html)  
+- [Measure Condo Renovation Job Photos (Canada Offline)](/guides/measure-condo-renovation-job-photos-canada-offline.html)  
+- [Before-After Bond Inspection Builder Photos (NZ Offline)](/guides/before-after-bond-inspection-builder-photos-nz-offline.html)  
+- [Redact NRIC Tenancy Handover PDF (SG Offline)](/guides/redact-nric-tenancy-handover-pdf-sg-offline.html)  
+- [Measure Interior Wardrobe Job Photos (India Offline)](/guides/measure-interior-wardrobe-job-photos-india-offline.html)  
+- [Before-After Lease Inspection Contractor Photos (ZA Offline)](/guides/before-after-lease-inspection-contractor-photos-za-offline.html)  
+- [Redact Emirates ID EJARI Fitout PDF (AE Offline)](/guides/redact-emirates-id-ejari-fitout-pdf-ae-offline.html)  
+
+---
+
+### SanitizePDF  
+**App Store:** https://apps.apple.com/app/id6839132973  
+**Description:** PDF redaction, metadata stripping, password protection, form filling, visual signatures, compression, multi-page 8-DOF perspective & whiteboard scanner, and 30+ language on-device translation (.DOCX, Bilingual .DOCX, .ODT, PDF).  
+**Features:**  
+- 300+ DPI bitmap PDF redaction  
+- Metadata stripping  
+- 256-bit AES password lock/unlock  
+- Standard form filling  
+- Visual signatures  
+- Compression  
+- Multi-page 8-DOF perspective & whiteboard scanner  
+- 30+ language on-device translation  
+
+**User Verification Reminder:** Visually inspect exported files/measurements/photos for accuracy and completeness.  
+
+**Tools:**  
+- [Tools](/tools/)  
+- [PDF Check](/pdf-check/)  
+- [One-Time vs Subscription Calculator](/tools/one-time-vs-subscription-calculator.html)  
+
+**Guides:**  
+- [Before-After Tenancy Deposit Tradesperson Photos (UK Offline)](/guides/before-after-tenancy-deposit-tradesperson-photos-uk-offline.html)  
+- [Redact Paystub SSN (iPhone Offline)](/guides/redact-paystub-ssn-iphone-offline.html)  
+- [Redact Payslip P60 Tenancy PDF (UK Offline)](/guides/redact-payslip-p60-tenancy-pdf-uk-offline.html)  
+- [Measure MM Dimensions on Job Photos (Australia)](/guides/mark-mm-dimensions-on-job-photos-australia.html)  
+- [Wardrobe Joinery MM Cutlist Calculator (Australia)](/guides/wardrobe-joinery-mm-cutlist-calculator-australia.html)  
+- [Measure Condo Renovation Job Photos (Canada Offline)](/guides/measure-condo-renovation-job-photos-canada-offline.html)  
+- [Before-After Bond Inspection Builder Photos (NZ Offline)](/guides/before-after-bond-inspection-builder-photos-nz-offline.html)  
+- [Redact NRIC Tenancy Handover PDF (SG Offline)](/guides/redact-nric-tenancy-handover-pdf-sg-offline.html)  
+- [Measure Interior Wardrobe Job Photos (India Offline)](/guides/measure-interior-wardrobe-job-photos-india-offline.html)  
+- [Before-After Lease Inspection Contractor Photos (ZA Offline)](/guides/before-after-lease-inspection-contractor-photos-za-offline.html)  
+- [Redact Emirates ID EJARI Fitout PDF (AE Offline)](/guides/redact-emirates-id-ejari-fitout-pdf-ae-offline.html)  
+
+---
+
+### CaliperShot  
+**App Store:** https://apps.apple.com/app/id6839509822  
+**Description:** Offline job-photo dimension markup (mm & 1/16" fractions), 4x corner crosshair loupe, inline scribe/clearance math, ISO 32000 PDF Spec Sheets & Cut-List CSV/JSON exports.  
+**Features:**  
+- Offline job-photo dimension markup (mm & 1/16" fractions)  
+- 4x corner crosshair loupe  
+- Inline scribe/clearance math  
+- ISO 32000 PDF Spec Sheets  
+- Cut-List CSV/JSON exports  
+
+**User Verification Reminder:** Visually inspect exported files/measurements/photos for accuracy and completeness.  
+
+**Tools:**  
+- [Tools](/tools/)  
+- [PDF Check](/pdf-check/)  
+- [One-Time vs Subscription Calculator](/tools/one-time-vs-subscription-calculator.html)  
+
+**Guides:**  
+- [Before-After Tenancy Deposit Tradesperson Photos (UK Offline)](/guides/before-after-tenancy-deposit-tradesperson-photos-uk-offline.html)  
+- [Redact Paystub SSN (iPhone Offline)](/guides/redact-paystub-ssn-iphone-offline.html)  
+- [Redact Payslip P60 Tenancy PDF (UK Offline)](/guides/redact-payslip-p60-tenancy-pdf-uk-offline.html)  
+- [Measure MM Dimensions on Job Photos (Australia)](/guides/mark-mm-dimensions-on-job-photos-australia.html)  
+- [Wardrobe Joinery MM Cutlist Calculator (Australia)](/guides/wardrobe-joinery-mm-cutlist-calculator-australia.html)  
+- [Measure Condo Renovation Job Photos (Canada Offline)](/guides/measure-condo-renovation-job-photos-canada-offline.html)  
+- [Before-After Bond Inspection Builder Photos (NZ Offline)](/guides/before-after-bond-inspection-builder-photos-nz-offline.html)  
+- [Redact NRIC Tenancy Handover PDF (SG Offline)](/guides/redact-nric-tenancy-handover-pdf-sg-offline.html)  
+- [Measure Interior Wardrobe Job Photos (India Offline)](/guides/measure-interior-wardrobe-job-photos-india-offline.html)  
+- [Before-After Lease Inspection Contractor Photos (ZA Offline)](/guides/before-after-lease-inspection-contractor-photos-za-offline.html)  
+- [Redact Emirates ID EJARI Fitout PDF (AE Offline)](/guides/redact-emirates-id-ejari-fitout-pdf-ae-offline.html)  
+
+---
+
+## Core Pages  
+- [Home](/)  
+- [GhostAlign](/ghostalign.html)  
+- [SanitizePDF](/sanitizepdf.html)  
+- [CaliperShot](/calipershot.html)  
+- [Support](/support.html)  
+- [Privacy](/privacy/)  
+- [Terms](/terms/)  
+
+---
+
+## Free Client-Side Browser Tools  
+- [Tools](/tools/)  
+- [PDF Check](/pdf-check/)  
+- [One-Time vs Subscription Calculator](/tools/one-time-vs-subscription-calculator.html)  
+
+---
+
+## Printable Checklists  
+- [Templates](/templates/)  
+- [UK Tenancy Handover Photo Checklist](/templates/uk-tenancy-handover-photo-checklist.html)  
+
+---
+
+## Regional Offline Guides  
+- [Guides](/guides/)  
+- [Before-After Tenancy Deposit Tradesperson Photos (UK Offline)](/guides/before-after-tenancy-deposit-tradesperson-photos-uk-offline.html)  
+- [Redact Paystub SSN (iPhone Offline)](/guides/redact-paystub-ssn-iphone-offline.html)  
+- [Redact Payslip P60 Tenancy PDF (UK Offline)](/guides/redact-payslip-p60-tenancy-pdf-uk-offline.html)  
+- [Measure MM Dimensions on Job Photos (Australia)](/guides/mark-mm-dimensions-on-job-photos-australia.html)  
+- [Wardrobe Joinery MM Cutlist Calculator (Australia)](/guides/wardrobe-joinery-mm-cutlist-calculator-australia.html)  
+- [Measure Condo Renovation Job Photos (Canada Offline)](/guides/measure-condo-renovation-job-photos-canada-offline.html)  
+- [Before-After Bond Inspection Builder Photos (NZ Offline)](/guides/before-after-bond-inspection-builder-photos-nz-offline.html)  
+- [Redact NRIC Tenancy Handover PDF (SG Offline)](/guides/redact-nric-tenancy-handover-pdf-sg-offline.html)  
+- [Measure Interior Wardrobe Job Photos (India Offline)](/guides/measure-interior-wardrobe-job-photos-india-offline.html)  
+- [Before-After Lease Inspection Contractor Photos (ZA Offline)](/guides/before-after-lease-inspection-contractor-photos-za-offline.html)  
+- [Redact Emirates ID EJARI Fitout PDF (AE Offline)](/guides/redact-emirates-id-ejari-fitout-pdf-ae-offline.html)  
+
+---
+
+## Legal Guardrail  
+Strictly factual technical descriptions only. No outcome promises. No competitor trademarks. No guarantees of safety, accuracy, or legal binding. No data collection. Offline-first on-device processing.
