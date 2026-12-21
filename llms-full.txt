@@ -123,12 +123,15 @@
 ## Free Client-Side Browser Tools  
 - [Tools](/tools/)  
 - [PDF Check](/pdf-check/)  
+- [Interactive Redaction Copy-Leak Demo](/tools/redaction-copy-leak-demo.html)  
+- [30-Second Airplane-Mode Offline Verification Guide](/tools/airplane-mode-proof.html)  
 - [One-Time vs Subscription Calculator](/tools/one-time-vs-subscription-calculator.html)  
 
 ---
 
 ## Printable Checklists  
 - [Templates](/templates/)  
+- [Printable Workshop mm to Fractional Inch & Joinery Reference Chart](/templates/workshop-mm-inch-joinery-chart.html)  
 - [UK Tenancy Handover Photo Checklist](/templates/uk-tenancy-handover-photo-checklist.html)  
 
 ---
