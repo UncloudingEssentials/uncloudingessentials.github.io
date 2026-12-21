@@ -89,6 +89,7 @@
 - [Measure Interior Wardrobe Job Photos (India Offline)](/guides/measure-interior-wardrobe-job-photos-india-offline.html)  
 - [Before-After Lease Inspection Contractor Photos (ZA Offline)](/guides/before-after-lease-inspection-contractor-photos-za-offline.html)  
 - [Redact Emirates ID EJARI Fitout PDF (AE Offline)](/guides/redact-emirates-id-ejari-fitout-pdf-ae-offline.html)  
+- [Redact Paystub, SIN, T4 &amp; Condo PDF (Canada Offline)](/guides/redact-paystub-sin-t4-canada-offline.html)  
 
 ---
 

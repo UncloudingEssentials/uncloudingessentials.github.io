@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Redact Paystub, SIN, T4, Bank & Condo Docs - SanitizePDF</title>
+  <meta name="description" content="On-device Pro PDF &amp; Document Scanner Suite on iPhone and iPad: 300+ DPI bitmap redaction, 256-bit AES password lock, form filling, multi-page perspective &amp; whiteboard scanner, and on-device 30+ language translation to .DOCX and PDF.">
+  <meta name="apple-itunes-app" content="app-id=6839132973">
+  <meta name="theme-color" content="#f9faf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://uncloudingessentials.com/guides/redact-paystub-sin-t4-canada-offline.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the recommended redaction method for Canadian paystubs, SINs, and T4 PDFs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apply solid opaque blackout rectangles over sensitive fields and flatten marked pages into 300+ DPI bitmap images while stripping standard Info, XMP, and EXIF metadata dictionaries. Mosaic or blur effects are for visual masking only. Always visually inspect every exported page and test Select-All/Copy before sharing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does SanitizePDF cost in Canada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SanitizePDF includes a 30-day full-feature free trial with no card or account required, followed by an optional $6.99 USD one-time lifetime unlock (Apple App Store displays localized CAD pricing at checkout, with zero subscriptions)."
+          }
+        }
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "SanitizePDF",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "2.2.0",
+      "offers": {
+        "@type": "Offer",
+        "price": "6.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --primary-color: #84cc16;
+      --secondary-color: #bfed5d;
+      --card-bg: #ffffff;
+      --text-primary: #1e293b;
+      --text-secondary: #64748b;
+      --border-color: #e2e8f0;
+      --focus-ring: 0 0 0 3px rgba(132, 204, 22, 0.5);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary-color: #84cc16;
+        --secondary-color: #bfed5d;
+        --card-bg: #1e293b;
+        --text-primary: #f1f5f9;
+        --text-secondary: #94a3b8;
+        --border-color: #334155;
+        --focus-ring: 0 0 0 3px rgba(132, 204, 22, 0.5);
+      }
+    }
+
+    body {
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background-color: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #0f172a;
+      }
+    }
+
+    .product-main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+    .product-intro {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .product-intro img {
+      width: 64px;
+      height: 64px;
+    }
+
+    .product-lead {
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-secondary);
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    .button:focus-visible {
+      outline: none;
+      box-shadow: var(--focus-ring);
+    }
+
+    .button.dark {
+      background-color: #1e293b;
+      color: #f1f5f9;
+    }
+
+    .button.sage {
+      background-color: #84cc16;
+      color: #0f172a;
+    }
+
+    .product-section {
+      margin-bottom: 2rem;
+    }
+
+    .product-section h2 {
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    .walkthrough-item summary {
+      cursor: pointer;
+      padding: 0.75rem;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      margin-bottom: 0.75rem;
+    }
+
+    .walkthrough-item figure {
+      margin: 0;
+      padding: 0.75rem;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    .walkthrough-item img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .screen-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .tool-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .tool-card h3 {
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+    }
+
+    .tool-card p {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .radio-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .radio-label {
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      transition: all 0.2s ease;
+    }
+
+    .radio-label:hover {
+      background-color: #f8fafc;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .radio-label:hover {
+        background-color: #334155;
+      }
+    }
+
+    .radio-label input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+    }
+
+    .radio-label:has(input[type="radio"]:checked) {
+      border-color: var(--primary-color);
+      background-color: rgba(132, 204, 22, 0.14);
+      font-weight: 700;
+    }
+
+    .watermark-controls, .sin-preview-controls, .upload-size-controls {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .watermark-controls h3, .sin-preview-controls h3, .upload-size-controls h3 {
+      margin-top: 0;
+      margin-bottom: 0.75rem;
+    }
+
+    .watermark-output {
+      background-color: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 0.75rem;
+      font-family: monospace;
+      margin-bottom: 1rem;
+      word-break: break-all;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .watermark-output {
+        background-color: #334155;
+      }
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-group button {
+      min-height: 44px;
+      padding: 0.75rem 1.25rem;
+      border-radius: 10px;
+      cursor: pointer;
+      border: none;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .btn-group button:focus-visible {
+      outline: none;
+      box-shadow: var(--focus-ring);
+    }
+
+    .btn-primary {
+      background-color: var(--primary-color);
+      color: #0f172a;
+    }
+
+    .btn-secondary {
+      background-color: #94a3b8;
+      color: #0f172a;
+    }
+
+    input[type="number"], select {
+      width: 100%;
+      padding: 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+      background-color: var(--card-bg);
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+    }
+
+    input[type="number"] {
+      max-width: 100px;
+    }
+
+    .input-group {
+      margin-bottom: 1rem;
+    }
+
+    .input-group label {
+      display: block;
+      margin-bottom: 0.25rem;
+      font-weight: 600;
+    }
+
+    .input-group input, .input-group select {
+      width: 100%;
+    }
+
+    .input-group input:focus-visible, .input-group select:focus-visible {
+      outline: none;
+      box-shadow: var(--focus-ring);
+    }
+
+    .output-hint {
+      background-color: #f8fafc;
+      border-left: 4px solid var(--primary-color);
+      padding: 0.75rem;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .output-hint {
+        background-color: #334155;
+      }
+    }
+
+    .output-hint strong {
+      color: var(--primary-color);
+    }
+
+    .section-divider {
+      height: 1px;
+      background-color: var(--border-color);
+      margin: 2rem 0;
+    }
+
+    .doc-guidance {
+      display: none;
+    }
+
+    .doc-guidance.active {
+      display: block;
+    }
+
+    .doc-guidance h3 {
+      margin-top: 0;
+      margin-bottom: 0.75rem;
+    }
+
+    .doc-guidance ul {
+      padding-left: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .doc-guidance li {
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body class="product">
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/sanitizepdf.html">
+          <img src="/sanitize-icon.png" alt="">
+          <span>SanitizePDF</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/sanitizepdf.html">Walkthrough</a>
+        <a href="/SanitizePDF/">Full Feature Specs</a>
+        <a href="/SanitizePDF/support.html">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#products">All Software</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839132973">View on App Store ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/sanitize-icon.png" alt="">
+      <h1>Redact Paystub, SIN, T4, Bank & Condo Docs</h1>
+    </div>
+    <p class="product-lead">On-device PDF &amp; Document Scanner Suite (v2.2.0 on iPhone &amp; iPad; Android &amp; Windows editions in preparation): apply solid opaque blackout boxes, flatten marked pages into 300+ DPI bitmap images, strip standard Info/XMP/EXIF metadata, lock or unlock PDFs with 256-bit AES passwords, fill standard PDF form fields, place visual signatures, compress for portal limits, perspective-scan multi-page documents and whiteboards, and translate whole documents on-device into 30+ languages (.DOCX, Bilingual .DOCX, .ODT, or PDF). Includes a 30-day full-feature free trial (no card, no account) and an optional flat $6.99 USD one-time lifetime unlock (App Store converts locally to CAD at checkout, zero subscriptions).</p>
+    <div class="btn-row">
+      <a class="button dark" href="https://apps.apple.com/app/id6839132973">View on the App Store</a>
+      <a class="button sage" href="/SanitizePDF/">Explore All 3 Pro Suite Modes →</a>
+    </div>
+
+    <section class="product-section">
+      <h2>Interactive Canadian Document Pre-Share Checker (Zero Network)</h2>
+      <p>Select a document type to review common pre-share masking practices (runs locally in your browser &mdash; confirm your landlord, lender, or condo corporation&rsquo;s exact rules before editing).</p>
+
+      <div class="radio-group">
+        <label class="radio-label">
+          <input type="radio" name="doc-type" value="paystub" checked>
+          <span>Paystub</span>
+        </label>
+        <label class="radio-label">
+          <input type="radio" name="doc-type" value="t4">
+          <span>T4</span>
+        </label>
+        <label class="radio-label">
+          <input type="radio" name="doc-type" value="bank">
+          <span>Bank Statement</span>
+        </label>
+        <label class="radio-label">
+          <input type="radio" name="doc-type" value="condo">
+          <span>Condo Documents</span>
+        </label>
+      </div>
+
+      <div id="paystub-guidance" class="doc-guidance active">
+        <h3>Paystub Redaction Guidance</h3>
+        <ul>
+          <li><strong>Mask:</strong> SIN, employee ID, bank account digits, home street address (if not needed for verification)</li>
+          <li><strong>Keep:</strong> Employer name, pay period dates, gross/net pay, YTD totals</li>
+        </ul>
+      </div>
+
+      <div id="t4-guidance" class="doc-guidance">
+        <h3>T4 Redaction Guidance</h3>
+        <ul>
+          <li><strong>Mask:</strong> 9-digit SIN (Box 12), residential street address (if accepted by lender/landlord)</li>
+          <li><strong>Keep:</strong> Tax year, employer name, Box 14 employment income, total income / line 15000 on NOA</li>
+        </ul>
+      </div>
+
+      <div id="bank-guidance" class="doc-guidance">
+        <h3>Bank Statement Redaction Guidance</h3>
+        <ul>
+          <li><strong>Mask:</strong> Account/transit numbers, unrelated debit/e-Transfer recipient names or card numbers</li>
+          <li><strong>Keep:</strong> Account holder name, statement period, opening/closing balance, payroll deposit lines (if requested for affordability)</li>
+        </ul>
+      </div>
+
+      <div id="condo-guidance" class="doc-guidance">
+        <h3>Condo Documents Redaction Guidance</h3>
+        <ul>
+          <li><strong>Mask:</strong> Owner phone/email/unit-owner banking details when forwarding to trades</li>
+          <li><strong>Keep:</strong> Building/unit reference, bylaw/renovation scope clauses, schedule dates, authorized signatures</li>
+        </ul>
+      </div>
+
+      <div class="watermark-controls">
+        <h3>Watermark Generator</h3>
+        <p>Generate a custom watermark for your document redaction.</p>
+        <div class="input-group">
+          <label for="recipient-name">Recipient Name (Optional)</label>
+          <input type="text" id="recipient-name" placeholder="e.g., HR Department">
+        </div>
+        <div class="btn-group">
+          <button id="generate-watermark" class="btn-primary">Generate & Preview Watermark</button>
+          <button id="copy-watermark" class="btn-secondary">Copy Watermark</button>
+        </div>
+        <div class="watermark-output" id="watermark-output"></div>
+      </div>
+
+      <div class="sin-preview-controls">
+        <h3>Dummy SIN Mask Previewer</h3>
+        <p>Preview how a dummy SIN will appear after redaction. Never paste a real SIN!</p>
+        <div class="input-group">
+          <label for="dummy-sin">Dummy SIN Format (000-000-000)</label>
+          <input type="text" id="dummy-sin" value="000-000-000" maxlength="12">
+        </div>
+        <p>Preview: <code id="sin-preview">***-***-000</code></p>
+      </div>
+
+      <div class="upload-size-controls">
+        <h3>Portal Upload Size Estimator</h3>
+        <p>Estimate file size budget for document uploads to online portals.</p>
+        <div class="input-group">
+          <label for="page-count">Number of Pages</label>
+          <input type="number" id="page-count" min="1" max="100" value="4">
+        </div>
+        <div class="input-group">
+          <label for="portal-limit">Portal Upload Limit</label>
+          <select id="portal-limit">
+            <option value="1">1 MB</option>
+            <option value="2">2 MB</option>
+            <option value="5" selected>5 MB</option>
+          </select>
+        </div>
+        <div class="output-hint">
+          <p><strong>Hint:</strong> SanitizePDF includes <strong>&lt; 1 MB</strong>, <strong>&lt; 2 MB</strong>, and <strong>&lt; 5 MB</strong> export size presets. Compare your output size against the portal limit and visually inspect every page for legibility before uploading.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" style="margin-bottom: 1.5rem;">
+        <h3>Post-Export Verification Checklist</h3>
+        <ol>
+          <li>Confirm your landlord, lender, or condo corporation permits partial redaction first.</li>
+          <li>Inspect every exported page at full zoom to confirm opaque Blackout boxes cover target fields.</li>
+          <li>Test Select-All and Copy in a plain-text note (or locally at <a href="/pdf-check/">/pdf-check/</a>) to verify no embedded text streams remain.</li>
+          <li>Compare overlaid vs. flattened PDFs locally in our <a href="/tools/redaction-copy-leak-demo.html">Redaction Copy-Leak Demo</a>.</li>
+        </ol>
+      </div>
+
+      <div class="section-divider"></div>
+
+      <h2>Actual In-App Screens (Captured Live on Android Emulator)</h2>
+      <p>Every screen below was captured directly from the live running SanitizePDF application with zero fabricated mockups.</p>
+      <div class="screen-grid">
+        <figure class="tool-card">
+          <img src="/assets/screens/sanitizepdf/sanitizepdf-pixel_7_api_36-03-active-demo.png" loading="lazy" alt="SanitizePDF v2.2.0 offline Terms &amp; Disclaimers modal on Pixel 7 emulator showing 100% on-device processing and mandatory visual inspection reminder" style="width:100%;height:auto;border-radius:8px;">
+          <figcaption style="margin-top:0.65rem;font-size:0.9rem;color:var(--text-secondary);">Offline Terms &amp; Disclaimers gate (v2.2.0) stating 100% local on-device processing, zero cloud recovery for forgotten passwords, and mandatory manual visual inspection.</figcaption>
+        </figure>
+        <figure class="tool-card">
+          <img src="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-02-scanner-studio.png" loading="lazy" alt="SanitizePDF Document Scanner Studio with Clean White leveling, deskew, OCR &amp; Translate, and Open Scan in PDF Suite buttons" style="width:100%;height:auto;border-radius:8px;">
+          <figcaption style="margin-top:0.65rem;font-size:0.9rem;color:var(--text-secondary);">Document Scanner Studio with Clean White illumination leveling, auto-deskew, and direct handoff to redaction or OCR &amp; translation.</figcaption>
+        </figure>
+        <figure class="tool-card">
+          <img src="/assets/screens/sanitizepdf/sanitizepdf-v210-phone-04-translation.png" loading="lazy" alt="SanitizePDF on-device whole-document language detection and translation preview supporting .docx, Searchable PDF, and .odt outputs" style="width:100%;height:auto;border-radius:8px;">
+          <figcaption style="margin-top:0.65rem;font-size:0.9rem;color:var(--text-secondary);">Whole-document language detection and on-device translation across 30+ languages (including English/French workflows) with manual proofreading reminder.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Step-by-Step Canadian Offline Workflow</h2>
+      <ol>
+        <li><strong>Confirm recipient rules first:</strong> Some lenders, landlords, or condo corporations require unredacted statements &mdash; verify accepted masking before editing.</li>
+        <li><strong>Apply solid opaque Blackout boxes:</strong> Mosaic/pixelation is for visual masking only; use solid Blackout plus optional diagonal deterrent watermarks for text and numbers.</li>
+        <li><strong>Flatten to 300+ DPI bitmap PDF &amp; optionally lock:</strong> Export flattens marked pages and strips standard Info, XMP, and EXIF metadata dictionaries. If you apply 256-bit AES password protection, store an unencrypted backup separately because forgotten passwords cannot be recovered.</li>
+        <li><strong>Visually inspect &amp; test Select-All/Copy:</strong> Always open the exported file in a separate viewer, inspect every page, and verify no selectable text remains before sharing.</li>
+      </ol>
+
+      <h2>Platform Availability &amp; Transparent Pricing</h2>
+      <p>SanitizePDF is available on iPhone and iPad (iOS/iPadOS 15.0+ outside EU/EEA storefronts, including Canada) via the <a href="https://apps.apple.com/app/id6839132973">Apple App Store</a>. Android and Windows editions are in preparation.</p>
+      <p>Includes a <strong>30-day full-feature free trial</strong> (no card or account required), followed by an optional flat <strong>$6.99 USD</strong> one-time lifetime unlock (Apple App Store displays localized CAD pricing at checkout; zero recurring subscriptions).</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">All Software</a>
+          <a href="/SanitizePDF/">Full Specs</a>
+          <a href="/SanitizePDF/support.html">Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Document guidance lookup object
+    const DOC_GUIDANCE = {
+      paystub: {
+        title: "Paystub Redaction Guidance",
+        content: [
+          "<strong>Mask:</strong> SIN, employee ID, bank account digits, home street address (if not needed for verification)",
+          "<strong>Keep:</strong> Employer name, pay period dates, gross/net pay, YTD totals"
+        ]
+      },
+      t4: {
+        title: "T4 Redaction Guidance",
+        content: [
+          "<strong>Mask:</strong> 9-digit SIN (Box 12), residential street address (if accepted by lender/landlord)",
+          "<strong>Keep:</strong> Tax year, employer name, Box 14 employment income, total income / line 15000 on NOA"
+        ]
+      },
+      bank: {
+        title: "Bank Statement Redaction Guidance",
+        content: [
+          "<strong>Mask:</strong> Account/transit numbers, unrelated debit/e-Transfer recipient names or card numbers",
+          "<strong>Keep:</strong> Account holder name, statement period, opening/closing balance, payroll deposit lines (if requested for affordability)"
+        ]
+      },
+      condo: {
+        title: "Condo Documents Redaction Guidance",
+        content: [
+          "<strong>Mask:</strong> Owner phone/email/unit-owner banking details when forwarding to trades",
+          "<strong>Keep:</strong> Building/unit reference, bylaw/renovation scope clauses, schedule dates, authorized signatures"
+        ]
+      }
+    };
+
+    // Radio button event listeners
+    document.querySelectorAll('input[name="doc-type"]').forEach(radio => {
+      radio.addEventListener('change', function() {
+        const selectedType = this.value;
+        document.querySelectorAll('.doc-guidance').forEach(el => el.classList.remove('active'));
+        document.getElementById(`${selectedType}-guidance`).classList.add('active');
+      });
+    });
+
+    // Watermark generator
+    const DOC_LABELS = {
+      paystub: 'PAYSTUB VERIFICATION',
+      t4: 'T4 / CRA CHECK',
+      bank: 'BANK STATEMENT CHECK',
+      condo: 'CONDO / RENOVATION REVIEW'
+    };
+
+    document.getElementById('generate-watermark').addEventListener('click', function() {
+      const selected = document.querySelector('input[name="doc-type"]:checked');
+      const docLabel = DOC_LABELS[selected ? selected.value : 'paystub'] || 'DOCUMENT REVIEW';
+      const recipient = document.getElementById('recipient-name').value.trim();
+      const now = new Date();
+      const month = now.toLocaleString('en-CA', { month: 'short' }).toUpperCase();
+      const year = now.getFullYear();
+      
+      let watermark = `FOR ${docLabel} ONLY - ${recipient || 'RECIPIENT'} - ${month} ${year}`;
+      document.getElementById('watermark-output').textContent = watermark;
+    });
+
+    // Copy watermark to clipboard
+    document.getElementById('copy-watermark').addEventListener('click', function() {
+      const watermark = document.getElementById('watermark-output').textContent;
+      if (watermark) {
+        navigator.clipboard.writeText(watermark).then(() => {
+          alert('Watermark copied to clipboard!');
+        }).catch(err => {
+          console.error('Failed to copy: ', err);
+          alert('Could not copy watermark. Please manually copy the text above.');
+        });
+      }
+    });
+
+    // Dummy SIN previewer
+    const dummySinInput = document.getElementById('dummy-sin');
+    const sinPreview = document.getElementById('sin-preview');
+
+    dummySinInput.addEventListener('input', function() {
+      let value = this.value.replace(/\D/g, '').substring(0, 9);
+      while (value.length < 9) value += '0';
+      
+      // Format as XXX-XXX-XXX
+      const formatted = `${value.substring(0, 3)}-${value.substring(3, 6)}-${value.substring(6, 9)}`;
+      
+      // Show masked preview
+      sinPreview.textContent = `***-***-${value.substring(6, 9)}`;
+    });
+
+    // Upload size estimator
+    const pageCountInput = document.getElementById('page-count');
+    const portalLimitSelect = document.getElementById('portal-limit');
+
+    function updateFileSizeHint() {
+      const pageCount = parseInt(pageCountInput.value);
+      const limit = parseInt(portalLimitSelect.value);
+      
+      if (isNaN(pageCount) || pageCount < 1) return;
+      
+      const estimatedSize = pageCount * 0.5; // Approximate MB per page
+      const hint = document.querySelector('.output-hint');
+      
+      if (estimatedSize > limit) {
+        hint.innerHTML = `<p><strong>Warning:</strong> Estimated size (${estimatedSize.toFixed(1)} MB) exceeds portal limit (${limit} MB). Consider using SanitizePDF's export presets to reduce file size.</p>`;
+      } else {
+        hint.innerHTML = `<p><strong>Hint:</strong> Estimated ${estimatedSize.toFixed(1)} MB fits within the ${limit} MB limit. SanitizePDF includes <strong>&lt; 1 MB</strong>, <strong>&lt; 2 MB</strong>, and <strong>&lt; 5 MB</strong> presets &mdash; visually inspect every page for legibility before uploading.</p>`;
+      }
+    }
+
+    pageCountInput.addEventListener('input', updateFileSizeHint);
+    portalLimitSelect.addEventListener('change', updateFileSizeHint);
+
+    // Initialize
+    updateFileSizeHint();
+  </script>
+</body>
+</html>

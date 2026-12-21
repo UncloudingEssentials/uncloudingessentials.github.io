@@ -4,8 +4,15 @@
   <id>https://uncloudingessentials.com/</id>
   <link href="https://uncloudingessentials.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://uncloudingessentials.com/"/>
-  <updated>2026-12-21T16:30:00+11:00</updated>
+  <updated>2026-12-22T07:45:00+11:00</updated>
   <author><name>RVS Logic Labs</name></author>
+  <entry>
+    <title>Redact Canadian Paystub, SIN, T4, Bank &amp; Condo PDF Offline</title>
+    <id>https://uncloudingessentials.com/guides/redact-paystub-sin-t4-canada-offline.html</id>
+    <link href="https://uncloudingessentials.com/guides/redact-paystub-sin-t4-canada-offline.html"/>
+    <updated>2026-12-22T07:45:00+11:00</updated>
+    <summary>Offline workflow and interactive Canadian pre-share document checker for paystubs, SINs, T4 slips, bank statements, and condo documents using 300+ DPI bitmap flattening.</summary>
+  </entry>
   <entry>
     <title>Interactive Redaction Copy-Leak Demo</title>
     <id>https://uncloudingessentials.com/tools/redaction-copy-leak-demo.html</id>
