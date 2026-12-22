@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Measure BTO Renovation & Tenancy Handover Photos Offline (mm Cut Specs) — Singapore Guide</title>
+  <meta name="description" content="Mark millimetre (mm) dimensions, scribe allowances, and defect callouts on Singapore BTO renovation and tenancy handover photos offline on iPhone and iPad. 30-day free trial with optional one-time Pro license.">
+  <meta name="apple-itunes-app" content="app-id=6839509822">
+  <link rel="canonical" href="https://uncloudingessentials.com/guides/measure-renovation-defect-tenancy-handover-photos-sg-offline.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+  <style>
+    :root {
+      --sg-card: #ffffff;
+      --sg-card-alt: #f3f6ee;
+      --sg-border: #d4dec7;
+      --sg-text: #17243b;
+      --sg-muted: #475569;
+      --sg-accent: #17243b;
+      --sg-accent-text: #ffffff;
+      --sg-btn-sec-bg: #e8eedb;
+      --sg-btn-sec-text: #17243b;
+      --sg-notice-bg: #fef3c7;
+      --sg-notice-border: #d97706;
+      --sg-notice-text: #451a03;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0f172a;
+        --ink: #f1f5f9;
+        --muted: #cbd5e1;
+        --sg-card: #162237;
+        --sg-card-alt: #1e293b;
+        --sg-border: #334155;
+        --sg-text: #f1f5f9;
+        --sg-muted: #cbd5e1;
+        --sg-accent: #99cd47;
+        --sg-accent-text: #0f172a;
+        --sg-btn-sec-bg: #1e293b;
+        --sg-btn-sec-text: #f1f5f9;
+        --sg-notice-bg: #2b2109;
+        --sg-notice-border: #f59e0b;
+        --sg-notice-text: #fde68a;
+      }
+    }
+
+    body.product, .product-section h2, .product-main h1 {
+      color: var(--sg-text);
+    }
+
+    body.product {
+      background: var(--paper);
+    }
+
+    .screenshots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin: 16px 0 28px;
+    }
+
+    .screenshot {
+      margin: 0;
+      background: #0f172a;
+      padding: 12px;
+      border-radius: 14px;
+    }
+
+    .screenshot img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .screenshot figcaption {
+      font-size: 13px;
+      color: #e2e8f0;
+      margin-top: 8px;
+    }
+
+    .calculator-section {
+      background: var(--sg-card);
+      color: var(--sg-text);
+      border: 1px solid var(--sg-border);
+      border-radius: 16px;
+      padding: 20px;
+      margin: 18px 0 28px;
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    input, select {
+      min-height: 44px;
+      font-size: 1rem;
+      padding: 10px 12px;
+      width: 100%;
+      box-sizing: border-box;
+      background: var(--sg-card-alt);
+      color: var(--sg-text);
+      border: 1px solid var(--sg-border);
+      border-radius: 10px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .btn {
+      min-height: 44px;
+      padding: 10px 18px;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+      border: 1px solid var(--sg-border);
+      transition: transform 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--sg-accent);
+      color: var(--sg-accent-text);
+      border-color: transparent;
+    }
+
+    .btn-secondary {
+      background: var(--sg-btn-sec-bg);
+      color: var(--sg-btn-sec-text);
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid #3b82f6;
+      outline-offset: 2px;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .result-card {
+      margin-top: 16px;
+      padding: 14px;
+      border-radius: 12px;
+      background: var(--sg-card-alt);
+      color: var(--sg-text);
+      border: 1px solid var(--sg-border);
+    }
+
+    .manual-notice {
+      background: var(--sg-notice-bg);
+      color: var(--sg-notice-text);
+      border-left: 4px solid var(--sg-notice-border);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 18px 0;
+    }
+
+    details.faq-item {
+      background: var(--sg-card);
+      border: 1px solid var(--sg-border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body class="product">
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/"><span class="brand-wordmark"><span>unclouding</span><strong>essentials</strong></span></a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/calipershot.html"><img src="/caliper-icon.png" alt="CaliperShot icon"><span>CaliperShot</span></a>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/calipershot.html">Walkthrough</a>
+        <a href="/CaliperShot/">Full Feature Specs</a>
+        <a href="/CaliperShot/support.html">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#products">All Software</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839509822">View on App Store ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/caliper-icon.png" alt="CaliperShot icon" width="48" height="48">
+      <h1>Measure BTO Renovation &amp; Tenancy Handover Photos Offline (mm Cut Specs)</h1>
+    </div>
+    <p class="product-lead">Use offline photo annotation to mark millimetre dimensions, scribe allowances, and defect callouts on Singapore BTO renovation and tenancy handover photos with CaliperShot.</p>
+
+    <section class="product-section">
+      <p>CaliperShot helps you mark and organize manual tape or laser measurements on BTO renovation or tenancy handover photos offline, producing clear millimetre cut specifications with scribe allowances and defect callouts.</p>
+
+      <h2>Example Screenshots</h2>
+      <div class="screenshots-grid">
+        <figure class="screenshot">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-03-active-demo.png" alt="CaliperShot active demo showing measurement tools and annotations on a photo." width="400" height="711">
+          <figcaption>Active demo with measurement tools and annotations.</figcaption>
+        </figure>
+
+        <figure class="screenshot">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-02-workspace.png" alt="CaliperShot workspace showing photo with drawn measurements." width="400" height="711">
+          <figcaption>Workspace with drawn measurements and annotations.</figcaption>
+        </figure>
+
+        <figure class="screenshot">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-01-launch.png" alt="CaliperShot launch screen showing photo selection interface." width="400" height="711">
+          <figcaption>Launch screen with photo selection interface.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Built-In Carpentry & Defect Clearance Calculator</h2>
+      <p>Use this calculator to determine scribe allowances and panel dimensions for built-in carpentry or defect clearance in BTO units.</p>
+
+      <section class="calculator-section">
+        <div class="calc-grid">
+          <div class="input-group">
+            <label for="defect-label">Defect Label:</label>
+            <input type="text" id="defect-label" placeholder="e.g., Wall out of plumb">
+          </div>
+
+          <div class="input-group">
+            <label for="unit-mode">Unit Mode:</label>
+            <select id="unit-mode">
+              <option value="mm">Millimeters (mm)</option>
+              <option value="inches">Inches</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="opening-width">Opening Width:</label>
+            <input type="number" id="opening-width" min="0" step="0.1" value="915">
+          </div>
+
+          <div class="input-group">
+            <label for="opening-height">Opening Height:</label>
+            <input type="number" id="opening-height" min="0" step="0.1" value="1820">
+          </div>
+
+          <div class="input-group">
+            <label for="left-scribe">Left Scribe:</label>
+            <input type="number" id="left-scribe" min="0" step="0.1" value="5">
+          </div>
+
+          <div class="input-group">
+            <label for="right-scribe">Right Scribe:</label>
+            <input type="number" id="right-scribe" min="0" step="0.1" value="5">
+          </div>
+
+          <div class="input-group">
+            <label for="panel-count">Panel Count:</label>
+            <input type="number" id="panel-count" min="1" value="1">
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button id="calculate-btn" class="btn btn-primary">Calculate</button>
+          <button id="copy-btn" class="btn btn-secondary">Copy Spec Line</button>
+          <button id="reset-btn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <div id="result-card" class="result-card"></div>
+        <div id="copy-status" aria-live="polite"></div>
+      </section>
+
+      <h2>Workflow Steps</h2>
+      <ol>
+        <li>Select a BTO renovation or tenancy handover photo.</li>
+        <li>Use CaliperShot to measure key dimensions in millimeters.</li>
+        <li>Mark scribe allowances and defect callouts using the annotation tools.</li>
+        <li>Export your annotated image for documentation or communication with contractors.</li>
+      </ol>
+
+      <h2>Verified Pricing & Platform Availability</h2>
+      <p>CaliperShot is available on iOS 15.0+ and iPadOS 15.0+.</p>
+      <ul>
+        <li>30-Day Full-Feature Free Trial</li>
+        <li>$6.99 USD / A$9.99 AUD one-time Pro license (App Store converts locally to SGD in Singapore)</li>
+        <li>No subscriptions or developer cloud servers required</li>
+      </ul>
+
+      <div class="manual-notice">
+        <p><strong>Manual Measurement & Verification Notice:</strong> Always verify final site measurements with a physical tape or laser measure before cutting. Scribe gaps provide trimming allowance for built-in panels or doors where HDB or condo walls are slightly out of plumb.</p>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+      <details class="faq-item">
+        <summary>What is the purpose of scribe allowances?</summary>
+        <p>Scribe gaps provide trimming allowance for built-in panels or doors where HDB or condo walls are slightly out of plumb. Always verify final site measurements with a physical tape or laser measure before cutting.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Can I use CaliperShot offline?</summary>
+        <p>Yes, CaliperShot works completely offline once installed from the App Store. No internet connection is required for measurement or annotation tasks.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do I copy my spec line?</summary>
+        <p>After calculating your dimensions, click the "Copy Spec Line" button to copy a formatted specification line to your clipboard.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What are typical scribe allowances for BTO units?</summary>
+        <p>Typical scribe allowances range from 3–10 mm on each side of an opening, depending on wall plumbness and panel type. Always measure actual site conditions.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap nav-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/"><span class="brand-wordmark"><span>unclouding</span><strong>essentials</strong></span></a>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">All Software</a>
+          <a href="/CaliperShot/">CaliperShot</a>
+          <a href="/CaliperShot/support.html">Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Unclouding Essentials™ is an app collection by RVS Logic Labs. &copy; 2026 RVS Logic Labs for its original material.<br>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the purpose of scribe allowances?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scribe gaps provide trimming allowance for built-in panels or doors where HDB or condo walls are slightly out of plumb. Always verify final site measurements with a physical tape or laser measure before cutting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use CaliperShot offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, CaliperShot works completely offline once installed from the App Store. No internet connection is required for measurement or annotation tasks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I copy my spec line?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After calculating your dimensions, click the \"Copy Spec Line\" button to copy a formatted specification line to your clipboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are typical scribe allowances for BTO units?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typical scribe allowances range from 3–10 mm on each side of an opening, depending on wall plumbness and panel type. Always measure actual site conditions."
+          }
+        }
+      ]
+    }
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const unitMode = document.getElementById('unit-mode');
+      const openingWidth = document.getElementById('opening-width');
+      const openingHeight = document.getElementById('opening-height');
+      const leftScribe = document.getElementById('left-scribe');
+      const rightScribe = document.getElementById('right-scribe');
+      const panelCount = document.getElementById('panel-count');
+      const calculateBtn = document.getElementById('calculate-btn');
+      const copyBtn = document.getElementById('copy-btn');
+      const resetBtn = document.getElementById('reset-btn');
+      const resultCard = document.getElementById('result-card');
+      const copyStatus = document.getElementById('copy-status');
+
+      function convertToMM(value, isInches) {
+        return isInches ? value * 25.4 : value;
+      }
+
+      function validateInputs() {
+        const width = parseFloat(openingWidth.value);
+        const height = parseFloat(openingHeight.value);
+        const leftScribeVal = parseFloat(leftScribe.value);
+        const rightScribeVal = parseFloat(rightScribe.value);
+
+        if (isNaN(width) || isNaN(height) || width <= 0 || height <= 0) {
+          return 'Opening dimensions must be greater than zero.';
+        }
+
+        if (isNaN(leftScribeVal) || isNaN(rightScribeVal) || leftScribeVal < 0 || rightScribeVal < 0) {
+          return 'Scribe values must be non-negative.';
+        }
+
+        const totalScribes = leftScribeVal + rightScribeVal;
+        if (width - totalScribes <= 0) {
+          return 'Total scribes exceed opening width.';
+        }
+
+        return null;
+      }
+
+      function calculate() {
+        const unitModeValue = unitMode.value;
+        const width = parseFloat(openingWidth.value);
+        const height = parseFloat(openingHeight.value);
+        const leftScribeVal = parseFloat(leftScribe.value);
+        const rightScribeVal = parseFloat(rightScribe.value);
+        const panelCountVal = parseInt(panelCount.value);
+
+        if (isNaN(width) || isNaN(height) || isNaN(leftScribeVal) || isNaN(rightScribeVal) || isNaN(panelCountVal)) {
+          resultCard.innerHTML = '<p style="color: red;">Please enter valid numbers.</p>';
+          return;
+        }
+
+        const isMM = unitModeValue === 'mm';
+        const widthMM = convertToMM(width, !isMM);
+        const heightMM = convertToMM(height, !isMM);
+        const leftScribeMM = convertToMM(leftScribeVal, !isMM);
+        const rightScribeMM = convertToMM(rightScribeVal, !isMM);
+
+        const error = validateInputs();
+        if (error) {
+          resultCard.innerHTML = `<p style="color: red;">${error}</p>`;
+          return;
+        }
+
+        const panelWidth = (widthMM - leftScribeMM - rightScribeMM) / panelCountVal;
+
+        const defectLabel = document.getElementById('defect-label').value || 'Defect';
+
+        const resultDiv = document.createElement('div');
+        const h3 = document.createElement('h3');
+        h3.textContent = 'Spec Line';
+        resultDiv.appendChild(h3);
+
+        const p1 = document.createElement('p');
+        p1.textContent = `Opening: ${widthMM.toFixed(1)} × ${heightMM.toFixed(1)} mm`;
+        resultDiv.appendChild(p1);
+
+        const p2 = document.createElement('p');
+        p2.textContent = `Scribes: Left: ${leftScribeMM.toFixed(1)} mm, Right: ${rightScribeMM.toFixed(1)} mm`;
+        resultDiv.appendChild(p2);
+
+        const p3 = document.createElement('p');
+        p3.textContent = `Panel Count: ${panelCountVal}`;
+        resultDiv.appendChild(p3);
+
+        const p4 = document.createElement('p');
+        p4.textContent = `Panel Width: ${panelWidth.toFixed(1)} mm`;
+        resultDiv.appendChild(p4);
+
+        const p5 = document.createElement('p');
+        p5.textContent = `Defect Label: ${defectLabel}`;
+        resultDiv.appendChild(p5);
+
+        resultCard.innerHTML = '';
+        resultCard.appendChild(resultDiv);
+      }
+
+      function copySpecLine() {
+        const defectLabel = document.getElementById('defect-label').value || 'Defect';
+        const isMM = unitMode.value === 'mm';
+        const widthMM = convertToMM(parseFloat(openingWidth.value), !isMM);
+        const heightMM = convertToMM(parseFloat(openingHeight.value), !isMM);
+        const leftScribeMM = convertToMM(parseFloat(leftScribe.value), !isMM);
+        const rightScribeMM = convertToMM(parseFloat(rightScribe.value), !isMM);
+        const panelCountVal = parseInt(panelCount.value, 10) || 1;
+        if ([widthMM, heightMM, leftScribeMM, rightScribeMM].some(isNaN)) return;
+        const panelWidth = (widthMM - leftScribeMM - rightScribeMM) / panelCountVal;
+        if (panelWidth <= 0) return;
+
+        const specLine = `Opening: ${widthMM.toFixed(1)} × ${heightMM.toFixed(1)} mm, Scribes: Left ${leftScribeMM.toFixed(1)} mm / Right ${rightScribeMM.toFixed(1)} mm, Panels: ${panelCountVal}, Panel Width: ${panelWidth.toFixed(1)} mm, Label: ${defectLabel}`;
+        if (!navigator.clipboard || !navigator.clipboard.writeText) {
+          copyStatus.textContent = specLine;
+          return;
+        }
+        navigator.clipboard.writeText(specLine).then(() => {
+          copyStatus.textContent = 'Copied to clipboard!';
+          setTimeout(() => { copyStatus.textContent = ''; }, 2000);
+        }).catch(() => {
+          copyStatus.textContent = specLine;
+        });
+      }
+
+      function resetForm() {
+        openingWidth.value = 915;
+        openingHeight.value = 1820;
+        leftScribe.value = 5;
+        rightScribe.value = 5;
+        panelCount.value = 1;
+        unitMode.value = 'mm';
+        resultCard.innerHTML = '';
+        copyStatus.textContent = '';
+      }
+
+      calculateBtn.addEventListener('click', calculate);
+      copyBtn.addEventListener('click', copySpecLine);
+      resetBtn.addEventListener('click', resetForm);
+      unitMode.addEventListener('change', () => {
+        const isInches = unitMode.value === 'inches';
+        const width = parseFloat(openingWidth.value);
+        const height = parseFloat(openingHeight.value);
+        const leftScribeVal = parseFloat(leftScribe.value);
+        const rightScribeVal = parseFloat(rightScribe.value);
+
+        if (isInches) {
+          if (Number.isFinite(width)) openingWidth.value = (width / 25.4).toFixed(2);
+          if (Number.isFinite(height)) openingHeight.value = (height / 25.4).toFixed(2);
+          if (Number.isFinite(leftScribeVal)) leftScribe.value = (leftScribeVal / 25.4).toFixed(2);
+          if (Number.isFinite(rightScribeVal)) rightScribe.value = (rightScribeVal / 25.4).toFixed(2);
+        } else {
+          if (Number.isFinite(width)) openingWidth.value = (width * 25.4).toFixed(1);
+          if (Number.isFinite(height)) openingHeight.value = (height * 25.4).toFixed(1);
+          if (Number.isFinite(leftScribeVal)) leftScribe.value = (leftScribeVal * 25.4).toFixed(1);
+          if (Number.isFinite(rightScribeVal)) rightScribe.value = (rightScribeVal * 25.4).toFixed(1);
+        }
+        calculate();
+      });
+
+      calculate();
+    });
+  </script>
+</body>
+</html>
