@@ -91,6 +91,7 @@
 - [Redact Emirates ID EJARI Fitout PDF (AE Offline)](/guides/redact-emirates-id-ejari-fitout-pdf-ae-offline.html)  
 - [Redact Paystub, SIN, T4 &amp; Condo PDF (Canada Offline)](/guides/redact-paystub-sin-t4-canada-offline.html)  
 - [Measure BTO Renovation &amp; Tenancy Handover Photos (SG Offline)](/guides/measure-renovation-defect-tenancy-handover-photos-sg-offline.html)  
+- [Before &amp; After Joinery, Builder &amp; Detailing Client Proof Photos (NZ Offline)](/guides/joinery-builder-before-after-client-proof-nz-offline.html)  
 
 ---
 
