@@ -326,13 +326,17 @@
       const font = '14px ui-monospace, Menlo, Consolas, monospace';
       ctx.font = font;
 
+      const isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const textColor = isDark ? '#f8fafc' : '#0f172a';
+      const barColor = isDark ? '#020617' : '#0f172a';
+
       // Sample lines
       const lines = [
-        { label: "Document:", secret: "SYNTHETIC PAYSLIP (SAMPLE)" },
-        { label: "Employee:", secret: "Alex Sample" },
-        { label: "Synthetic ID:", secret: "000-00-1234" },
-        { label: "Sample Account:", secret: "0000-9999-4242" },
-        { label: "Sample Address:", secret: "123 Example Lane" }
+        { label: "Document: ", value: "SYNTHETIC PAYSLIP (SAMPLE)", redact: false },
+        { label: "Employee: ", value: "Alex Sample", redact: true },
+        { label: "Synthetic ID: ", value: "000-00-1234", redact: true },
+        { label: "Sample Account: ", value: "0000-9999-4242", redact: true },
+        { label: "Sample Address: ", value: "123 Example Lane", redact: true }
       ];
 
       const yPositions = [32, 66, 100, 134, 168];
@@ -340,19 +344,20 @@
       lines.forEach((line, i) => {
         const y = yPositions[i];
         const lw = ctx.measureText(line.label).width;
-        const sw = ctx.measureText(line.secret).width;
+        const vw = ctx.measureText(line.value).width;
 
         // Draw label
-        ctx.fillStyle = '#0f172a';
-        ctx.fillText(line.label, 10, y);
+        ctx.fillStyle = textColor;
+        ctx.fillText(line.label, 12, y);
 
-        // Draw redaction bar
-        ctx.fillStyle = '#0f172a';
-        ctx.fillRect(10 + lw + 4, y - 14, sw + 14, 20);
-
-        // Draw secret text over the bar
-        ctx.fillStyle = '#ffffff';
-        ctx.fillText(line.secret, 10 + lw + 11, y);
+        if (line.redact) {
+          // Paint solid flattened redaction block (zero underlying text layer)
+          ctx.fillStyle = barColor;
+          ctx.fillRect(12 + lw + 2, y - 14, vw + 14, 20);
+        } else {
+          ctx.fillStyle = textColor;
+          ctx.fillText(line.value, 12 + lw, y);
+        }
       });
 
       document.getElementById('simulate-a').addEventListener('click', function(e) {
@@ -379,7 +384,7 @@
           <div class="success-card">
             <p><strong>No Text Leaked:</strong></p>
             <p>0 characters of hidden text extracted from the flattened image layer.</p>
-            <p>Flattened redactions remove the underlying text data, ensuring no information can be recovered via copy-paste or OCR.</p>
+            <p>Flattened rasterization converts marked pages into bitmap pixels with no underlying PDF text layer. Always visually inspect every exported page before sharing.</p>
           </div>
         `;
       });
