@@ -4,130 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Interactive Redaction Copy-Leak Demo | Unclouding Essentials</title>
-  <meta name="description" content="Demonstration of redaction methods showing how visual black rectangles can leak text data. Zero uploads, client-side only.">
+  <meta name="description" content="Demonstration of how visual redactions in PDFs can leak underlying text. See why flattening is essential for true document sanitization.">
   <meta name="apple-itunes-app" content="app-id=6839132973">
   <link rel="canonical" href="https://uncloudingessentials.com/tools/redaction-copy-leak-demo.html">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
   <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
   <link rel="stylesheet" href="/product.css?v=20261205-unified">
-  <link rel="stylesheet" href="/style.css?v=20261205-unified">
-  <style>
-    .demo-container {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      margin-top: 1rem;
-    }
-
-    @media (min-width: 768px) {
-      .demo-container {
-        flex-direction: row;
-      }
-    }
-
-    .panel {
-      flex: 1;
-      border: 1px solid #ccc;
-      padding: 1rem;
-      min-height: 300px;
-      position: relative;
-    }
-
-    .method-a {
-      background-color: #f9f9f9;
-    }
-
-    .method-b {
-      background-color: #fff;
-    }
-
-    .document-content {
-      font-family: monospace;
-      white-space: pre-wrap;
-      user-select: text;
-    }
-
-    .redacted {
-      background: #111;
-      color: #111;
-      user-select: text;
-    }
-
-    .canvas-container {
-      width: 100%;
-      height: 300px;
-      border: 1px solid #ccc;
-      overflow: hidden;
-    }
-
-    canvas {
-      display: block;
-    }
-
-    .output-box {
-      margin-top: 1rem;
-      padding: 1rem;
-      background-color: #f0f0f0;
-      border: 1px solid #ccc;
-      min-height: 50px;
-    }
-
-    .highlight-leak {
-      color: #d32f2f;
-      font-weight: bold;
-    }
-
-    .button-group {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-    }
-
-    button {
-      padding: 0.5rem 1rem;
-      background-color: #007bff;
-      color: white;
-      border: none;
-      cursor: pointer;
-      border-radius: 4px;
-    }
-
-    button:hover {
-      background-color: #0056b3;
-    }
-
-    .app-screenshots {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-      margin-top: 2rem;
-    }
-
-    .screenshot {
-      flex: 1 1 45%;
-      max-width: 300px;
-    }
-
-    .screenshot img {
-      width: 100%;
-      height: auto;
-    }
-
-    .app-description {
-      margin-top: 1rem;
-      line-height: 1.6;
-    }
-
-    .legal-notice {
-      margin-top: 2rem;
-      padding: 1rem;
-      background-color: #fff8e1;
-      border-left: 4px solid #ffc107;
-      font-size: 0.9rem;
-    }
-  </style>
 </head>
-<body class="tools">
+<body class="product">
   <header class="site-header">
     <div class="wrap nav-inner">
       <div class="brand-cluster">
@@ -139,94 +23,89 @@
         </a>
         <span class="brand-divider">/</span>
         <a class="subbrand-pill" href="/tools/">
-          <img src="/assets/favicon.svg?v=20261205-text-only" alt="">
+          <img src="/sanitize-icon.png" alt="">
           <span>Tools Hub</span>
         </a>
       </div>
 
       <nav class="site-nav" aria-label="Primary">
-        <a href="/tools/">Hub</a>
-        <a href="/tools/one-time-vs-subscription-calculator.html">Calculator</a>
-        <a href="/pdf-check/">PDF Inspector</a>
-        <a href="/guides/before-after-tenancy-deposit-tradesperson-photos-uk-offline.html">Photo Splitter</a>
+        <a href="/tools/">Tools</a>
+        <a href="/pdf-check/">PDF Check</a>
+        <a href="/sanitizepdf/">SanitizePDF</a>
         <a href="/#products">All Software</a>
       </nav>
 
       <div class="nav-actions">
-        <a class="nav-cta solid" href="/tools/">View Tools Hub ↗</a>
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839132973">Get SanitizePDF ↗</a>
       </div>
     </div>
   </header>
 
-  <main class="tools-main">
-    <section class="hero-intro">
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/sanitize-icon.png" alt="">
       <h1>Interactive Redaction Copy-Leak Demo</h1>
-      <p>Demonstrates how visual redactions can leak text data. Zero uploads, client-side only.</p>
-    </section>
+    </div>
+    <p class="product-lead">100% synthetic sample document running locally in browser memory (zero file uploads). Drag-select over the black bars on the left or click "Simulate Select-All & Copy" to see why visual black rectangles leave underlying text exposed.</p>
 
-    <div class="demo-container">
-      <div class="panel method-a">
-        <h2>Method A: Visual Black Rectangle Overlay (Text Layer Remains)</h2>
-        <div id="method-a-content" class="document-content">
-Employee: Alex Sample
-Synthetic ID: 000-00-1234
-Sample Account: 0000-9999-4242
-Sample Address: 123 Example Lane
+    <div class="demo-grid">
+      <div class="demo-card">
+        <span class="pill-badge amber">Visual Overlay Only — Text Layer Remains</span>
+        <div id="method-a-doc" class="doc-sheet">
+          <p>Document: SYNTHETIC PAYSLIP (SAMPLE)</p>
+          <p>Employee: <span class="fake-redact">Alex Sample</span></p>
+          <p>Synthetic ID: <span class="fake-redact">000-00-1234</span></p>
+          <p>Sample Account: <span class="fake-redact">0000-9999-4242</span></p>
+          <p>Sample Address: <span class="fake-redact">123 Example Lane</span></p>
         </div>
-        <div class="button-group">
-          <button onclick="simulateCopyA()">Simulate Select-All & Copy</button>
-        </div>
+        <p class="tip-caption">Try highlighting the black bars above with your mouse or tap-hold, or press the button below.</p>
       </div>
 
-      <div class="panel method-b">
-        <h2>Method B: Flattened Rasterized Rendering (No Underlying Text Layer)</h2>
-        <div class="canvas-container">
-          <canvas id="method-b-canvas"></canvas>
+      <div class="demo-card">
+        <span class="pill-badge green">Flattened Rasterized Layer — No Text Layer</span>
+        <div class="canvas-wrap">
+          <canvas id="method-b-canvas" width="300" height="196"></canvas>
         </div>
-        <div class="button-group">
-          <button onclick="simulateCopyB()">Simulate Select-All & Copy</button>
-        </div>
+        <p class="tip-caption">The black bars are now part of the image layer, not text.</p>
       </div>
     </div>
 
-    <div class="output-box" id="output">
-      Extracted text will appear here.
+    <div class="btn-row">
+      <a class="button dark" href="#" id="simulate-a">Simulate Select-All & Copy (Method A)</a>
+      <a class="button sage" href="#" id="simulate-b">Simulate Select-All & Copy (Method B)</a>
     </div>
 
-    <section class="app-screenshots">
-      <div class="screenshot">
-        <img src="/assets/screens/sanitizepdf/sanitizepdf-pixel_7_api_36-02-workspace.png" alt="SanitizePDF offline workspace screen">
-      </div>
-      <div class="screenshot">
-        <img src="/assets/screens/sanitizepdf/sanitizepdf-pixel_7_api_36-03-active-demo.png" alt="SanitizePDF redaction and document tools screen">
+    <div id="leak-output"></div>
+
+    <section class="product-section">
+      <h2>SanitizePDF Redaction Tools</h2>
+      <p>See how SanitizePDF handles document redaction and sanitization in real-world scenarios.</p>
+
+      <div class="screen-grid">
+        <figure>
+          <img src="/sanitize-redact.png" alt="SanitizePDF: Place solid Blackout boxes, optional watermarks, or AES-256 passwords locally.">
+          <figcaption>SanitizePDF: Place solid Blackout boxes, optional watermarks, or AES-256 passwords locally.</figcaption>
+        </figure>
+        <figure>
+          <img src="/sanitize-saved.png" alt="SanitizePDF: Review the automated export check (0 selectable text streams & stripped standard metadata) before sharing.">
+          <figcaption>SanitizePDF: Review the automated export check (0 selectable text streams & stripped standard metadata) before sharing.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="app-description">
-      <h2>SanitizePDF: Local PDF Redaction Tool</h2>
-      <p>SanitizePDF runs 100% offline on iOS & iPadOS devices (Android/Windows editions in pipeline). Features include:</p>
-      <ul>
-        <li>300+ DPI bitmap page rasterization for redaction</li>
-        <li>Standard PDF metadata dictionary stripping</li>
-        <li>256-bit AES password lock/unlock, form filling, visual signatures, compression</li>
-        <li>Multi-page perspective & whiteboard scanner, and 30+ language on-device translation</li>
-      </ul>
-      <p>App Store privacy label: Data Not Collected. Pricing: 30-Day Full-Feature Free Trial (no card or account required); optional flat $6.99 USD (A$9.99 AUD) One-Time Lifetime Unlock, zero subscriptions.</p>
-      <p><a href="https://apps.apple.com/app/id6839132973">Download SanitizePDF on the App Store</a> or visit <a href="/sanitizepdf.html">product page</a>.</p>
-    </section>
-
-    <div class="legal-notice">
-      <p><strong>Point-of-Use Verification & Statutory Notice:</strong> This browser demo is for educational illustration only; provided "AS IS" without express warranties, while preserving non-excludable statutory consumer guarantees (including Australian Consumer Law s. 64 / s. 64A where applicable). Users should visually inspect every exported PDF and test text selection before sharing sensitive documents.</p>
-      <p>Publisher: RVS Logic Labs (Unclouding Essentials). See <a href="/privacy/tools.html">Tools Privacy</a> and <a href="/terms/">Terms & EULA</a>.</p>
+    <div class="btn-row">
+      <a class="button dark" href="https://apps.apple.com/app/id6839132973">Try SanitizePDF Free for 30 Days</a>
+      <a class="button sage" href="/pdf-check/">Inspect Your Own PDF Locally →</a>
     </div>
 
-    <section class="tools-grid">
-      <div class="tool-card">
-        <a href="/pdf-check/">
-          <h2>Inspect Your Own PDF Locally in Browser</h2>
-          <p>Test your own files offline without uploading them to any server.</p>
-        </a>
-      </div>
+    <section class="product-section">
+      <h2>Pricing & Platform</h2>
+      <p>iOS & iPadOS (Android/Windows editions in pipeline). 30-Day Full-Feature Free Trial (no card or account required); optional flat $6.99 USD (A$9.99 AUD; App Store converts locally) One-Time Lifetime Unlock, zero subscriptions. App Store privacy label: Data Not Collected.</p>
+    </section>
+
+    <section class="product-section">
+      <h2>Point-of-Use Verification & Statutory Notice</h2>
+      <p>Visually inspect every exported PDF before sharing. The software is provided "AS IS" without express warranties while preserving non-excludable statutory consumer guarantees including Australian Consumer Law s. 64 / s. 64A where applicable. Publisher: RVS Logic Labs / Unclouding Essentials. <a href="/privacy/">Privacy Policy</a> | <a href="/terms/">Terms & EULA</a></p>
     </section>
   </main>
 
@@ -245,11 +124,10 @@ Sample Address: 123 Example Lane
 
         <nav class="footer-nav" aria-label="Footer">
           <a href="/#products">All Software</a>
-          <a href="/tools/">Tools Hub</a>
-          <a href="/tools/one-time-vs-subscription-calculator.html">Calculator</a>
-          <a href="/pdf-check/">PDF Inspector</a>
-          <a href="/privacy/tools.html">Tools Privacy</a>
-          <a href="/terms/">Terms &amp; EULA</a>
+          <a href="/SanitizePDF/">Full Specs</a>
+          <a href="/SanitizePDF/support.html">Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms & EULA</a>
         </nav>
       </div>
 
@@ -260,69 +138,252 @@ Sample Address: 123 Example Lane
     </div>
   </footer>
 
+  <style>
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.5rem;
+      margin: 1.75rem 0;
+    }
+
+    .demo-card {
+      background: #ffffff;
+      border: 1px solid rgba(15,23,42,0.12);
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 20px rgba(15,23,42,0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .pill-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      align-self: flex-start;
+    }
+
+    .amber {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .green {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .doc-sheet {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.15rem 1.25rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92rem;
+      line-height: 2;
+      color: #0f172a;
+    }
+
+    .fake-redact {
+      background: #0f172a;
+      color: #0f172a;
+      padding: 2px 7px;
+      border-radius: 3px;
+      user-select: text;
+      -webkit-user-select: text;
+      cursor: text;
+    }
+
+    .fake-redact::selection {
+      background: #dc2626;
+      color: #ffffff;
+    }
+
+    .canvas-wrap {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.15rem 1.25rem;
+      width: 100%;
+      height: 196px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #method-b-canvas {
+      width: 100%;
+      height: 196px;
+    }
+
+    .tip-caption {
+      font-size: 0.875rem;
+      color: #64748b;
+      margin-top: 0.25rem;
+    }
+
+    #leak-output {
+      margin-top: 1.5rem;
+    }
+
+    .alert-card {
+      background: #fef3c7;
+      border: 1px solid #fbbf24;
+      border-radius: 10px;
+      padding: 1.25rem;
+      color: #92400e;
+      margin-top: 1rem;
+    }
+
+    .success-card {
+      background: #d1fae5;
+      border: 1px solid #10b981;
+      border-radius: 10px;
+      padding: 1.25rem;
+      color: #065f46;
+      margin-top: 1rem;
+    }
+
+    .screen-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin: 1.75rem 0;
+    }
+
+    .screen-grid figure {
+      border-radius: 14px;
+      border: 1px solid rgba(15,23,42,0.1);
+      overflow: hidden;
+      background: #fff;
+      max-height: 520px;
+      width: 100%;
+      object-fit: contain;
+    }
+
+    .screen-grid img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .screen-grid figcaption {
+      padding: 0.75rem;
+      font-size: 0.875rem;
+      color: #64748b;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .demo-card {
+        background: #1e293b;
+        border-color: rgba(255,255,255,0.1);
+      }
+
+      .doc-sheet {
+        background: #0f172a;
+        border-color: #334155;
+        color: #f8fafc;
+      }
+
+      .fake-redact {
+        background: #f8fafc;
+        color: #f8fafc;
+      }
+
+      .canvas-wrap {
+        background: #0f172a;
+        border-color: #334155;
+      }
+
+      .alert-card {
+        background: #92400e;
+        border-color: #92400e;
+        color: #fef3c7;
+      }
+
+      .success-card {
+        background: #065f46;
+        border-color: #065f46;
+        color: #d1fae5;
+      }
+    }
+  </style>
+
   <script>
-    // Method A content
-    const methodAContent = document.getElementById('method-a-content');
-    methodAContent.innerHTML = `Employee: Alex Sample
-Synthetic ID: 000-00-1234
-Sample Account: 0000-9999-4242
-Sample Address: 123 Example Lane`;
+    document.addEventListener('DOMContentLoaded', function() {
+      const canvas = document.getElementById('method-b-canvas');
+      const ctx = canvas.getContext('2d');
+      const dpr = window.devicePixelRatio || 1;
 
-    // Method B canvas setup
-    const canvas = document.getElementById('method-b-canvas');
-    const ctx = canvas.getContext('2d');
+      // Set canvas size to match display size
+      canvas.width = canvas.offsetWidth * dpr;
+      canvas.height = canvas.offsetHeight * dpr;
+      ctx.scale(dpr, dpr);
 
-    // Set canvas dimensions to match container
-    function resizeCanvas() {
-      const container = canvas.parentElement;
-      canvas.width = container.clientWidth;
-      canvas.height = container.clientHeight;
+      // Font settings
+      const font = '14px ui-monospace, Menlo, Consolas, monospace';
+      ctx.font = font;
 
-      drawMethodB();
-    }
+      // Sample lines
+      const lines = [
+        { label: "Document:", secret: "SYNTHETIC PAYSLIP (SAMPLE)" },
+        { label: "Employee:", secret: "Alex Sample" },
+        { label: "Synthetic ID:", secret: "000-00-1234" },
+        { label: "Sample Account:", secret: "0000-9999-4242" },
+        { label: "Sample Address:", secret: "123 Example Lane" }
+      ];
 
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
+      const yPositions = [32, 66, 100, 134, 168];
 
-    function drawMethodB() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      lines.forEach((line, i) => {
+        const y = yPositions[i];
+        const lw = ctx.measureText(line.label).width;
+        const sw = ctx.measureText(line.secret).width;
 
-      // Draw sample document background
-      ctx.fillStyle = '#ffffff';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
+        // Draw label
+        ctx.fillStyle = '#0f172a';
+        ctx.fillText(line.label, 10, y);
 
-      // Draw text content
-      ctx.fillStyle = '#000000';
-      ctx.font = '14px monospace';
-      ctx.fillText('Employee: Alex Sample', 20, 30);
-      ctx.fillText('Synthetic ID: 000-00-1234', 20, 50);
-      ctx.fillText('Sample Account: 0000-9999-4242', 20, 70);
-      ctx.fillText('Sample Address: 123 Example Lane', 20, 90);
+        // Draw redaction bar
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(10 + lw + 4, y - 14, sw + 14, 20);
 
-      // Draw redaction rectangles
-      ctx.fillStyle = '#000000';
-      ctx.fillRect(150, 20, 100, 20); // Redact ID
-      ctx.fillRect(160, 40, 120, 20); // Redact Account
-      ctx.fillRect(170, 60, 130, 20); // Redact Address
-    }
+        // Draw secret text over the bar
+        ctx.fillStyle = '#ffffff';
+        ctx.fillText(line.secret, 10 + lw + 11, y);
+      });
 
-    function simulateCopyA() {
-      const text = methodAContent.innerText;
-      const output = document.getElementById('output');
-      output.innerHTML = '';
+      document.getElementById('simulate-a').addEventListener('click', function(e) {
+        e.preventDefault();
+        const output = document.getElementById('leak-output');
+        output.innerHTML = `
+          <div class="alert-card">
+            <p><strong>Text Leaked:</strong></p>
+            <ul>
+              <li>Employee: Alex Sample</li>
+              <li>Synthetic ID: 000-00-1234</li>
+              <li>Sample Account: 0000-9999-4242</li>
+              <li>Sample Address: 123 Example Lane</li>
+            </ul>
+            <p>Visual redactions only hide the visual appearance but do not remove the underlying text from the document's data layer.</p>
+          </div>
+        `;
+      });
 
-      // Highlight sensitive data
-      let highlightedText = text.replace(/(Synthetic ID: )(\d{3}-\d{2}-\d{4})/g, '$1<span class="highlight-leak">$2</span>');
-      highlightedText = highlightedText.replace(/(Sample Account: )(\d{4}-\d{4}-\d{4})/g, '$1<span class="highlight-leak">$2</span>');
-      highlightedText = highlightedText.replace(/(Sample Address: )(.+)/g, '$1<span class="highlight-leak">$2</span>');
-
-      output.innerHTML = `<p>Extracted text from Method A:</p><p>${highlightedText}</p>`;
-    }
-
-    function simulateCopyB() {
-      const output = document.getElementById('output');
-      output.innerHTML = '<p>0 characters of hidden text extracted from the flattened image layer.</p>';
-    }
+      document.getElementById('simulate-b').addEventListener('click', function(e) {
+        e.preventDefault();
+        const output = document.getElementById('leak-output');
+        output.innerHTML = `
+          <div class="success-card">
+            <p><strong>No Text Leaked:</strong></p>
+            <p>0 characters of hidden text extracted from the flattened image layer.</p>
+            <p>Flattened redactions remove the underlying text data, ensuring no information can be recovered via copy-paste or OCR.</p>
+          </div>
+        `;
+      });
+    });
   </script>
 </body>
 </html>
