@@ -4,8 +4,15 @@
   <id>https://uncloudingessentials.com/</id>
   <link href="https://uncloudingessentials.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://uncloudingessentials.com/"/>
-  <updated>2026-12-24T07:45:00+11:00</updated>
+  <updated>2026-12-28T13:45:00+11:00</updated>
   <author><name>RVS Logic Labs</name></author>
+  <entry>
+    <title>Redact Aadhaar, PAN, Rent Agreement &amp; Interior Contractor PDFs Offline (India Guide) — SanitizePDF</title>
+    <id>https://uncloudingessentials.com/guides/redact-aadhaar-pan-rent-agreement-pdf-india-offline.html</id>
+    <link href="https://uncloudingessentials.com/guides/redact-aadhaar-pan-rent-agreement-pdf-india-offline.html"/>
+    <updated>2026-12-28T13:45:00+11:00</updated>
+    <summary>Offline workflow and zero-network India pre-share checklist &amp; watermark builder for masking Aadhaar or PAN fields when permitted and flattening rent agreements and interior contractor PDFs at 300+ DPI using SanitizePDF.</summary>
+  </entry>
   <entry>
     <title>Before &amp; After Joinery, Builder &amp; Detailing Client Proof Photos Offline (NZ Guide) — GhostAlign</title>
     <id>https://uncloudingessentials.com/guides/joinery-builder-before-after-client-proof-nz-offline.html</id>

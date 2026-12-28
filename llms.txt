@@ -92,6 +92,7 @@
 - [Redact Paystub, SIN, T4 &amp; Condo PDF (Canada Offline)](/guides/redact-paystub-sin-t4-canada-offline.html)  
 - [Measure BTO Renovation &amp; Tenancy Handover Photos (SG Offline)](/guides/measure-renovation-defect-tenancy-handover-photos-sg-offline.html)  
 - [Before &amp; After Joinery, Builder &amp; Detailing Client Proof Photos (NZ Offline)](/guides/joinery-builder-before-after-client-proof-nz-offline.html)  
+- [Redact Aadhaar, PAN, Rent Agreement &amp; Interior Contractor PDFs (India Offline)](/guides/redact-aadhaar-pan-rent-agreement-pdf-india-offline.html)  
 
 ---
 
