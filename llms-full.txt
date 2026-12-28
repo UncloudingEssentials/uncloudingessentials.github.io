@@ -42,6 +42,8 @@
 - [Redact Paystub, SIN, T4 &amp; Condo PDF (Canada Offline)](/guides/redact-paystub-sin-t4-canada-offline.html)  
 - [Measure BTO Renovation &amp; Tenancy Handover Photos (SG Offline)](/guides/measure-renovation-defect-tenancy-handover-photos-sg-offline.html)  
 - [Before &amp; After Joinery, Builder &amp; Detailing Client Proof Photos (NZ Offline)](/guides/joinery-builder-before-after-client-proof-nz-offline.html)  
+- [Measure Contractor, Joinery &amp; Lease Snagging Photos (South Africa Offline)](/guides/measure-contractor-lease-snag-photos-za-offline.html)  
+- [Printable Contractor &amp; Joinery Site Measure &amp; Scribe Sheet (mm &amp; 1/16&quot;)](/templates/contractor-site-measure-scribe-sheet.html)  
 
 ---
 
@@ -80,6 +82,8 @@
 - [Redact Paystub, SIN, T4 &amp; Condo PDF (Canada Offline)](/guides/redact-paystub-sin-t4-canada-offline.html)  
 - [Measure BTO Renovation &amp; Tenancy Handover Photos (SG Offline)](/guides/measure-renovation-defect-tenancy-handover-photos-sg-offline.html)  
 - [Before &amp; After Joinery, Builder &amp; Detailing Client Proof Photos (NZ Offline)](/guides/joinery-builder-before-after-client-proof-nz-offline.html)  
+- [Measure Contractor, Joinery &amp; Lease Snagging Photos (South Africa Offline)](/guides/measure-contractor-lease-snag-photos-za-offline.html)  
+- [Printable Contractor &amp; Joinery Site Measure &amp; Scribe Sheet (mm &amp; 1/16&quot;)](/templates/contractor-site-measure-scribe-sheet.html)  
 
 ---
 
@@ -115,6 +119,8 @@
 - [Redact Paystub, SIN, T4 &amp; Condo PDF (Canada Offline)](/guides/redact-paystub-sin-t4-canada-offline.html)  
 - [Measure BTO Renovation &amp; Tenancy Handover Photos (SG Offline)](/guides/measure-renovation-defect-tenancy-handover-photos-sg-offline.html)  
 - [Before &amp; After Joinery, Builder &amp; Detailing Client Proof Photos (NZ Offline)](/guides/joinery-builder-before-after-client-proof-nz-offline.html)  
+- [Measure Contractor, Joinery &amp; Lease Snagging Photos (South Africa Offline)](/guides/measure-contractor-lease-snag-photos-za-offline.html)  
+- [Printable Contractor &amp; Joinery Site Measure &amp; Scribe Sheet (mm &amp; 1/16&quot;)](/templates/contractor-site-measure-scribe-sheet.html)  
 
 ---
 
@@ -161,6 +167,8 @@
 - [Redact Paystub, SIN, T4 &amp; Condo PDF (Canada Offline)](/guides/redact-paystub-sin-t4-canada-offline.html)  
 - [Measure BTO Renovation &amp; Tenancy Handover Photos (SG Offline)](/guides/measure-renovation-defect-tenancy-handover-photos-sg-offline.html)  
 - [Before &amp; After Joinery, Builder &amp; Detailing Client Proof Photos (NZ Offline)](/guides/joinery-builder-before-after-client-proof-nz-offline.html)  
+- [Measure Contractor, Joinery &amp; Lease Snagging Photos (South Africa Offline)](/guides/measure-contractor-lease-snag-photos-za-offline.html)  
+- [Printable Contractor &amp; Joinery Site Measure &amp; Scribe Sheet (mm &amp; 1/16&quot;)](/templates/contractor-site-measure-scribe-sheet.html)  
 
 ---
 

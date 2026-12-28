@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-itunes-app" content="app-id=6839509822">
+  <meta name="description" content="Mark millimetre (mm) dimensions, scribe clearances, and snagging callouts on South African contractor, built-in cupboard, and lease inspection photos offline on iPhone and iPad. 30-day free trial with optional $6.99 USD one-time Pro license.">
+  <link rel="canonical" href="https://uncloudingessentials.com/guides/measure-contractor-lease-snag-photos-za-offline.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+
+  <title>Measure Contractor, Joinery & Lease Snagging Photos Offline in South Africa (mm Cut Specs) — CaliperShot</title>
+
+  <script type="application/ld+json">
+    {
+      "@context": {
+        "@vocab": "https://schema.org/",
+        "SoftwareApplication": "SoftwareApplication",
+        "FAQPage": "FAQPage"
+      },
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "CaliperShot",
+          "operatingSystem": "iOS 15.0+, iPadOS 15.0+",
+          "applicationCategory": "Design Tool",
+          "offers": {
+            "@type": "Offer",
+            "price": "6.99",
+            "priceCurrency": "USD"
+          },
+          "url": "https://apps.apple.com/app/id6839509822",
+          "publisher": {
+            "@type": "Organization",
+            "name": "RVS Logic Labs (Unclouding Essentials)",
+            "email": "uncloudingessentials@gmail.com"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What are the standard millimetre scribe allowances for built-in cupboards in South Africa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Typically 5–10 mm for internal fitments, with 10 mm for external clearances."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use CaliperShot offline during load-shedding or poor signal in my basement?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, all data is stored locally on your device. No internet required."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does the 4x corner loupe feature work in CaliperShot?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Magnifies the photo area for precise dimensioning and inspection."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there a free trial or one-time purchase option for CaliperShot?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, 30-day full-feature free trial with optional $6.99 USD one-time Pro license."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand-wordmark">Unclouding Essentials</div>
+  <nav class="subbrand-pill">
+    <a href="/calipershot.html"><img src="/caliper-icon.png" alt="CaliperShot Icon"> CaliperShot</a>
+    <ul>
+      <li><a href="/calipershot.html">Overview</a></li>
+      <li><a href="/guides/">Guides</a></li>
+      <li><a href="/templates/">Templates</a></li>
+      <li><a href="/tools/">Tools</a></li>
+      <li><a href="#products">Products</a></li>
+    </ul>
+    <a class="cta-button" href="https://apps.apple.com/app/id6839509822" target="_blank">View on App Store ↗</a>
+  </nav>
+</header>
+
+<main class="content">
+  <h1>Measure Contractor, Joinery & Lease Snagging Photos Offline in South Africa (mm Cut Specs)</h1>
+
+  <p>Document built-in cupboard (BIC) openings, kitchen/vanity alcoves, gate/burglar-bar clearances, and lease snagging/handover repairs in millimetres (<code>mm</code>) on site — offline with zero cloud upload even in basement parkades or low-signal estates.</p>
+
+  <div class="screenshots-grid">
+    <figure>
+      <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-03-active-demo.png" alt="CaliperShot active demo showing dimension arrows, cutout box, callout pin, 4x loupe note, and live spec/cut & hardware schedule">
+      <figcaption>Dimension Arrows, Cutout Box, Callout Pin, 4x Loupe Note, Live Spec/Cut & Hardware Schedule</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-02-workspace.png" alt="Clean workspace with project sheet selector and export buttons">
+      <figcaption>Clean Workspace with Project Sheet Selector & Export Buttons</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-01-launch.png" alt="First-launch offline storage & terms gate">
+      <figcaption>First-Launch Offline Storage & Terms Gate</figcaption>
+    </figure>
+  </div>
+
+  <section class="tool-section">
+    <h2>South Africa Contractor & Lease Snagging mm Cut-List Calculator</h2>
+    <p>Calculate and export precise millimetre dimensions for your site measurements.</p>
+
+    <form id="cutlist-form">
+      <label for="item-label">Item/Bay Label:</label>
+      <input type="text" id="item-label" value="Built-in Cupboard Alcove">
+
+      <label for="opening-width">Opening Width mm:</label>
+      <input type="number" id="opening-width" value="1800">
+
+      <label for="opening-height">Opening Height mm:</label>
+      <input type="number" id="opening-height" value="2100">
+
+      <label for="width-scribe">Width Scribe/Clearance Deduction mm:</label>
+      <input type="number" id="width-scribe" value="10">
+
+      <label for="height-clearance">Height Clearance Deduction mm:</label>
+      <input type="number" id="height-clearance" value="15">
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" value="1">
+
+      <div class="preset-buttons">
+        <button type="button" onclick="fillPreset('Kitchen BIC (1800×2100)')">Kitchen BIC (1800×2100)</button>
+        <button type="button" onclick="fillPreset('Fridge Alcove (915×1820)')">Fridge Alcove (915×1820)</button>
+        <button type="button" onclick="fillPreset('Vanity Gap (800×850)')">Vanity Gap (800×850)</button>
+        <button type="button" onclick="fillPreset('Door Frame (813×2032)')">Door Frame (813×2032)</button>
+      </div>
+
+      <div class="action-buttons">
+        <button type="button" onclick="addToCutList()">Add to Cut-List</button>
+        <button type="button" onclick="copySpecLine()">Copy Spec Line</button>
+        <button type="button" onclick="exportCSV()">Export CSV</button>
+        <button type="button" onclick="printSheet()">Print Sheet</button>
+        <button type="button" onclick="resetForm()">Reset</button>
+      </div>
+    </form>
+
+    <div id="output-card">
+      <h3>Finished Cut Dimensions</h3>
+      <p><strong>Width:</strong> <span id="output-width">0 mm</span> (<span id="output-width-inch">0</span> in)</p>
+      <p><strong>Height:</strong> <span id="output-height">0 mm</span> (<span id="output-height-inch">0</span> in)</p>
+      <p><strong>Formula:</strong> <span id="formula-string">-</span></p>
+    </div>
+
+    <div id="cutlist-table-container">
+      <h3>Cut-List Schedule</h3>
+      <table id="cutlist-table">
+        <thead>
+          <tr>
+            <th>Item/Bay Label</th>
+            <th>Width mm</th>
+            <th>Height mm</th>
+            <th>Quantity</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cutlist-body">
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <p><a href="/templates/contractor-site-measure-scribe-sheet.html">Companion Scribe Sheet Template</a> and <a href="/guides/before-after-lease-inspection-contractor-photos-za-offline.html">Before/After Lease Inspection Guide</a>.</p>
+
+  <section class="pricing-section">
+    <h2>Pricing & Availability</h2>
+    <p>CaliperShot is available for iOS 15.0+ and iPadOS 15.0+. A 30-day full-feature free trial is included with no card or account required. Optional one-time Pro license is <strong>$6.99 USD</strong> (<strong>A$9.99 AUD</strong>; App Store converts locally to ZAR at checkout). No subscriptions, no developer cloud servers.</p>
+  </section>
+
+  <section class="disclaimer-section">
+    <h2>Point-of-Use & Statutory Notice</h2>
+    <p>Verify physical tape or laser measurements on site before cutting materials. CaliperShot's 2D reference-plane estimator marks unverified estimates as <code>~ Est.</code> until physically checked. This tool is for estimation purposes only and does not constitute legal advice. Australian Consumer Law s.64 / s.64A consumer guarantee carve-out applies where relevant.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>RVS Logic Labs &lt;uncloudingessentials@gmail.com&gt;</p>
+  <nav>
+    <a href="#products">Products</a> |
+    <a href="/CaliperShot/">CaliperShot</a> |
+    <a href="/templates/contractor-site-measure-scribe-sheet.html">Scribe Sheet Template</a> |
+    <a href="/privacy/">Privacy Policy</a> |
+    <a href="/terms/">Terms of Service</a>
+  </nav>
+</footer>
+
+<style>
+  :root {
+    --za-card: #ffffff;
+    --za-card-alt: #f3f6ee;
+    --za-border: #d4dec7;
+    --za-text: #17243b;
+    --za-muted: #475569;
+    --za-accent: #17243b;
+    --za-accent-text: #ffffff;
+    --za-btn-sec-bg: #e8eedb;
+    --za-btn-sec-text: #17243b;
+    --za-notice-bg: #fef3c7;
+    --za-notice-border: #d97706;
+    --za-notice-text: #451a03;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0f172a;
+      --ink: #f1f5f9;
+      --muted: #cbd5e1;
+      --za-card: #162237;
+      --za-card-alt: #1e293b;
+      --za-border: #334155;
+      --za-text: #f1f5f9;
+      --za-muted: #cbd5e1;
+      --za-accent: #99cd47;
+      --za-accent-text: #0f172a;
+      --za-btn-sec-bg: #1e293b;
+      --za-btn-sec-text: #f1f5f9;
+      --za-notice-bg: #2b2109;
+      --za-notice-border: #f59e0b;
+      --za-notice-text: #fde68a;
+    }
+  }
+
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--za-text);
+    background-color: var(--za-card);
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    background-color: var(--za-card-alt);
+    border-bottom: 1px solid var(--za-border);
+    padding: 1rem;
+  }
+
+  .brand-wordmark {
+    font-weight: bold;
+    font-size: 1.25rem;
+  }
+
+  nav.subbrand-pill {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5rem;
+  }
+
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    color: var(--za-text);
+  }
+
+  .cta-button {
+    background-color: var(--za-accent);
+    color: var(--za-accent-text);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+
+  h1, h2, h3 {
+    color: var(--za-accent);
+  }
+
+  .screenshots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+
+  .screenshots-grid img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--za-border);
+  }
+
+  .tool-section {
+    background-color: var(--za-card);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  label {
+    font-weight: bold;
+  }
+
+  input {
+    padding: 0.5rem;
+    border: 1px solid var(--za-border);
+    border-radius: 4px;
+    min-height: 44px;
+  }
+
+  .preset-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .preset-buttons button {
+    padding: 0.5rem 1rem;
+    background-color: var(--za-btn-sec-bg);
+    color: var(--za-btn-sec-text);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    min-height: 44px;
+  }
+
+  .action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .action-buttons button {
+    padding: 0.5rem 1rem;
+    background-color: var(--za-accent);
+    color: var(--za-accent-text);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    min-height: 44px;
+  }
+
+  #output-card {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: var(--za-card-alt);
+    border: 1px solid var(--za-border);
+    border-radius: 8px;
+  }
+
+  #cutlist-table-container {
+    margin-top: 1.5rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.5rem;
+  }
+
+  th, td {
+    padding: 0.5rem;
+    text-align: left;
+    border-bottom: 1px solid var(--za-border);
+  }
+
+  .remove-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--za-card-alt);
+    border-top: 1px solid var(--za-border);
+    margin-top: 2rem;
+  }
+
+  @media print {
+    nav, .action-buttons, .preset-buttons, footer {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  const cutList = [];
+
+  function fillPreset(label) {
+    const presets = {
+      'Kitchen BIC (1800×2100)': { width: 1800, height: 2100, scribe: 10, clearance: 15 },
+      'Fridge Alcove (915×1820)': { width: 915, height: 1820, scribe: 10, clearance: 15 },
+      'Vanity Gap (800×850)': { width: 800, height: 850, scribe: 10, clearance: 15 },
+      'Door Frame (813×2032)': { width: 813, height: 2032, scribe: 10, clearance: 15 }
+    };
+
+    const preset = presets[label];
+    if (!preset) return;
+
+    document.getElementById('item-label').value = label;
+    document.getElementById('opening-width').value = preset.width;
+    document.getElementById('opening-height').value = preset.height;
+    document.getElementById('width-scribe').value = preset.scribe;
+    document.getElementById('height-clearance').value = preset.clearance;
+  }
+
+  function addToCutList() {
+    const label = document.getElementById('item-label').value;
+    const width = parseInt(document.getElementById('opening-width').value);
+    const height = parseInt(document.getElementById('opening-height').value);
+    const scribe = parseInt(document.getElementById('width-scribe').value);
+    const clearance = parseInt(document.getElementById('height-clearance').value);
+    const quantity = parseInt(document.getElementById('quantity').value);
+
+    const finishedWidth = width - scribe;
+    const finishedHeight = height - clearance;
+
+    const row = {
+      label,
+      width,
+      height,
+      scribe,
+      clearance,
+      quantity,
+      finishedWidth,
+      finishedHeight
+    };
+
+    cutList.push(row);
+    renderCutList();
+    updateOutputCard(finishedWidth, finishedHeight, width, height, scribe, clearance);
+  }
+
+  function updateOutputCard(width, height, origWidth, origHeight, scribe, clearance) {
+    document.getElementById('output-width').textContent = width + ' mm';
+    document.getElementById('output-height').textContent = height + ' mm';
+
+    const widthInch = (width / 25.4).toFixed(3);
+    const heightInch = (height / 25.4).toFixed(3);
+
+    document.getElementById('output-width-inch').textContent = widthInch;
+    document.getElementById('output-height-inch').textContent = heightInch;
+
+    const formula = `${origWidth} - ${scribe} = ${width} mm`;
+    document.getElementById('formula-string').textContent = formula;
+  }
+
+  function renderCutList() {
+    const tbody = document.getElementById('cutlist-body');
+    tbody.innerHTML = '';
+
+    cutList.forEach((row, index) => {
+      const tr = document.createElement('tr');
+
+      const removeBtn = document.createElement('button');
+      removeBtn.textContent = 'Remove';
+      removeBtn.className = 'remove-btn';
+      removeBtn.onclick = () => {
+        cutList.splice(index, 1);
+        renderCutList();
+      };
+
+      tr.innerHTML = `
+        <td>${row.label}</td>
+        <td>${row.finishedWidth} mm</td>
+        <td>${row.finishedHeight} mm</td>
+        <td>${row.quantity}</td>
+        <td></td>
+      `;
+
+      tr.cells[4].appendChild(removeBtn);
+      tbody.appendChild(tr);
+    });
+  }
+
+  function copySpecLine() {
+    const width = document.getElementById('output-width').textContent;
+    const height = document.getElementById('output-height').textContent;
+    const formula = document.getElementById('formula-string').textContent;
+
+    const specLine = `${width} × ${height} (${formula})`;
+    navigator.clipboard.writeText(specLine).then(() => {
+      alert('Spec line copied to clipboard!');
+    });
+  }
+
+  function exportCSV() {
+    if (cutList.length === 0) return;
+
+    let csvContent = "Item/Bay Label,Opening Width mm,Opening Height mm,Width Scribe mm,Height Clearance mm,Quantity,Finished Width mm,Finished Height mm\n";
+
+    cutList.forEach(row => {
+      const line = [
+        `"${row.label}"`,
+        row.width,
+        row.height,
+        row.scribe,
+        row.clearance,
+        row.quantity,
+        row.finishedWidth,
+        row.finishedHeight
+      ].join(',');
+      csvContent += line + '\n';
+    });
+
+    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.setAttribute('href', url);
+    link.setAttribute('download', 'za-contractor-cutlist.csv');
+    link.style.visibility = 'hidden';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
+
+  function printSheet() {
+    window.print();
+  }
+
+  function resetForm() {
+    document.getElementById('cutlist-form').reset();
+    cutList.length = 0;
+    renderCutList();
+    document.getElementById('output-width').textContent = '0 mm';
+    document.getElementById('output-height').textContent = '0 mm';
+    document.getElementById('output-width-inch').textContent = '0';
+    document.getElementById('output-height-inch').textContent = '0';
+    document.getElementById('formula-string').textContent = '-';
+  }
+</script>
+
+</body>
+</html>

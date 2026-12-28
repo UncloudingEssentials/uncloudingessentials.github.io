@@ -72,6 +72,7 @@
 ## Printable Checklists  
 - [Templates](/templates/)  
 - [Printable Workshop mm to Fractional Inch & Joinery Reference Chart](/templates/workshop-mm-inch-joinery-chart.html)  
+- [Printable Contractor & Joinery Site Measure & Scribe Sheet (mm & 1/16")](/templates/contractor-site-measure-scribe-sheet.html)  
 - [UK Tenancy Handover Photo Checklist](/templates/uk-tenancy-handover-photo-checklist.html)  
 
 ---
@@ -93,6 +94,7 @@
 - [Measure BTO Renovation &amp; Tenancy Handover Photos (SG Offline)](/guides/measure-renovation-defect-tenancy-handover-photos-sg-offline.html)  
 - [Before &amp; After Joinery, Builder &amp; Detailing Client Proof Photos (NZ Offline)](/guides/joinery-builder-before-after-client-proof-nz-offline.html)  
 - [Redact Aadhaar, PAN, Rent Agreement &amp; Interior Contractor PDFs (India Offline)](/guides/redact-aadhaar-pan-rent-agreement-pdf-india-offline.html)  
+- [Measure Contractor, Joinery &amp; Lease Snagging Photos (South Africa Offline)](/guides/measure-contractor-lease-snag-photos-za-offline.html)  
 
 ---
 

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-itunes-app" content="app-id=6839509822">
+  <meta name="description" content="Single-page printable A4 / US Letter contractor, cabinetry, and site measure scribe sheet for logging opening widths, clearance deductions, pin offsets, and physical tape verification offline.">
+  <link rel="canonical" href="https://uncloudingessentials.com/templates/contractor-site-measure-scribe-sheet.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+  <title>Printable Contractor & Joinery Site Measure & Scribe Sheet (mm & 1/16") | Unclouding Essentials</title>
+  <style>
+    :root {
+      --font-size: 16px;
+      --line-height: 1.5;
+      --border-color: #ccc;
+      --bg-color: #fff;
+      --text-color: #000;
+      --print-bg: #fff;
+      --print-text: #000;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --border-color: #555;
+        --bg-color: #1a1a1a;
+        --text-color: #f0f0f0;
+      }
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      overflow-x: hidden;
+    }
+
+    .no-print {
+      display: block;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+
+      body {
+        font-size: 12pt;
+        background-color: var(--print-bg);
+        color: var(--print-text);
+      }
+
+      @page {
+        margin: 12mm;
+        size: A4 portrait;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        page-break-inside: avoid;
+      }
+
+      th, td {
+        border: 1px solid #000;
+        padding: 4pt;
+        vertical-align: top;
+        font-size: 10pt;
+      }
+
+      .print-only {
+        display: block;
+      }
+
+      .screen-only {
+        display: none;
+      }
+    }
+
+    .site-header, .site-footer {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      padding: 1rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border-color);
+      margin-top: 1rem;
+    }
+
+    .job-header {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .job-header input {
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid var(--border-color);
+      background-color: var(--bg-color);
+      color: var(--text-color);
+    }
+
+    .measure-table {
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+
+    .measure-table th, .measure-table td {
+      padding: 0.5rem;
+      border: 1px solid var(--border-color);
+      text-align: left;
+    }
+
+    .measure-table input {
+      width: 100%;
+      border: none;
+      background-color: transparent;
+      color: var(--text-color);
+    }
+
+    .measure-table input:focus {
+      outline: 1px solid #000;
+    }
+
+    .reference-strip {
+      font-size: 0.875rem;
+      margin-top: 1rem;
+      padding: 0.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .action-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .action-buttons button {
+      min-height: 44px;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .action-buttons button:hover {
+      background-color: #0056b3;
+    }
+
+    @media print {
+      .action-buttons {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Unclouding Essentials</h1>
+    <p>Printable Contractor & Joinery Site Measure & Scribe Sheet</p>
+  </header>
+
+  <main>
+    <div class="job-header">
+      <div>
+        <label for="project-client">Project / Client:</label>
+        <input type="text" id="project-client" name="project-client" placeholder="e.g., Smith Residence">
+      </div>
+      <div>
+        <label for="site-address">Site Address / Unit:</label>
+        <input type="text" id="site-address" name="site-address" placeholder="e.g., 123 Main St, Apt 4B">
+      </div>
+      <div>
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date">
+      </div>
+      <div>
+        <label>Unit Mode:</label>
+        <label><input type="radio" name="unit-mode" value="mm" checked> mm</label>
+        <label><input type="radio" name="unit-mode" value="1/16"> 1/16"</label>
+      </div>
+      <div>
+        <label for="tape-checked-by">Physical Tape / Laser Checked By:</label>
+        <input type="text" id="tape-checked-by" name="tape-checked-by" placeholder="e.g., John Doe">
+      </div>
+    </div>
+
+    <table class="measure-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Bay / Opening / Snag Location</th>
+          <th>Rough Opening (W × H)</th>
+          <th>Scribe / Gap Deduction</th>
+          <th>Finished Cut Size</th>
+          <th>Cutout / Pin / Valve Offset Notes</th>
+          <th>Tape Verified [ ]</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="text" value="1"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="2"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="3"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="4"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="5"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="6"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="7"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="8"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="9"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="10"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="11"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td><input type="text" value="12"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="checkbox"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="reference-strip">
+      <p><strong>Reference:</strong> Scribe allowance 3–10 mm per side; fridge ventilation gap (50 mm minimum); tile/skirting allowance (10–20 mm). Always verify physical tape or laser measurements on site before cutting materials. Informational template only; no warranty or assurance of fitment.</p>
+      <p><strong>Pairs with CaliperShot offline photo markup (iOS & iPadOS, 30-day free trial, $6.99 USD one-time unlock) — Unclouding Essentials | uncloudingessentials.com/CaliperShot/</strong></p>
+    </div>
+
+    <div class="action-buttons no-print">
+      <button onclick="window.print()">Print</button>
+      <button onclick="location.reload()">Reset</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Unclouding Essentials. All rights reserved.</p>
+    <p><a href="/templates/index.html">Back to Templates</a></p>
+  </footer>
+</body>
+</html>
