@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafbf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6839509822">
+  <title>Measure Cabinetry, Contractor &amp; Job Photos Offline in the US (1/16&quot; &amp; mm Cut Specs) — CaliperShot</title>
+  <meta name="description" content="Mark 1/16-inch fractional and millimetre (mm) dimensions, scribe clearances, and punch-list callouts directly on US cabinetry, contractor, HOA remodel, and move-out inspection photos offline on iPhone and iPad. 30-day free trial with optional $6.99 USD one-time Pro license.">
+  <link rel="canonical" href="https://uncloudingessentials.com/guides/measure-cabinetry-contractor-job-photos-us-offline.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261205-text-only">
+  <link rel="stylesheet" href="/assets/brand.css?v=20261205-text-only">
+  <link rel="stylesheet" href="/product.css?v=20261205-unified">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CaliperShot",
+    "operatingSystem": "iOS 15.0+, iPadOS 15.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://apps.apple.com/app/id6839509822",
+    "offers": {
+      "@type": "Offer",
+      "price": "6.99",
+      "priceCurrency": "USD",
+      "description": "30-Day Full-Feature Free Trial (no card or account needed); optional flat $6.99 USD one-time Pro License with zero recurring subscriptions."
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "RVS Logic Labs (Unclouding Essentials)",
+      "email": "uncloudingessentials@gmail.com"
+    }
+  }
+  </script>
+  <style>
+    body.product {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      touch-action: manipulation;
+    }
+    .guide-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 18px 0 8px;
+    }
+    .guide-cta-row a {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+    .calculator-widget {
+      max-width: 720px;
+      margin: 18px 0 0;
+      padding: 20px;
+      border-radius: 16px;
+      border: 1px solid #d4dec7;
+      background: #f3f6ee;
+    }
+    .calculator-widget fieldset {
+      border: none;
+      padding: 0;
+      margin: 0;
+    }
+    .calculator-widget legend {
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+    }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px 16px;
+    }
+    .calculator-widget label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .calculator-widget input,
+    .calculator-widget select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      font-size: 16px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #0f172a;
+      box-sizing: border-box;
+    }
+    .calc-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .calculator-widget button {
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .calculator-widget button#calculate-btn {
+      background-color: #17243b;
+      color: #ffffff;
+    }
+    .calculator-widget button#add-row-btn,
+    .calculator-widget button#copy-spec-btn,
+    .calculator-widget button#download-csv-btn,
+    .calculator-widget button#clear-list-btn,
+    .cut-list-table button {
+      background-color: #e8eedb;
+      color: #17243b;
+      border-color: #cbd5e1;
+    }
+    .result-display {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid #d4dec7;
+    }
+    .result-display h3 {
+      margin: 0 0 6px;
+      font-size: 1.05rem;
+    }
+    .result-display p {
+      margin: 0;
+      font-size: 1rem;
+    }
+    .cut-list-table {
+      margin-top: 18px;
+      overflow-x: auto;
+    }
+    .cut-list-table table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+    .cut-list-table th,
+    .cut-list-table td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid #cbd5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      body.product {
+        background-color: #0f172a;
+        color: #f1f5f9;
+      }
+      body.product h1,
+      body.product h2,
+      body.product h3,
+      body.product .product-lead,
+      body.product .product-section > p {
+        color: #f1f5f9;
+      }
+      .site-header {
+        background-color: #0f172a;
+        border-bottom-color: #1e293b;
+      }
+      .brand-link,
+      .site-nav a {
+        color: #e2e8f0;
+      }
+      .calculator-widget {
+        background: #1e293b;
+        border-color: #334155;
+      }
+      .calculator-widget input,
+      .calculator-widget select,
+      .result-display {
+        background: #0f172a;
+        color: #f1f5f9;
+        border-color: #475569;
+      }
+      .calculator-widget button#calculate-btn {
+        background-color: #38bdf8;
+        color: #0f172a;
+      }
+      .calculator-widget button#add-row-btn,
+      .calculator-widget button#copy-spec-btn,
+      .calculator-widget button#download-csv-btn,
+      .calculator-widget button#clear-list-btn,
+      .cut-list-table button {
+        background-color: #334155;
+        color: #f1f5f9;
+        border-color: #475569;
+      }
+      .cut-list-table th,
+      .cut-list-table td {
+        border-bottom-color: #334155;
+      }
+    }
+  </style>
+</head>
+<body class="product">
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="/">
+          <span class="brand-wordmark">
+            <span>unclouding</span>
+            <strong>essentials</strong>
+          </span>
+        </a>
+        <span class="brand-divider">/</span>
+        <a class="subbrand-pill" href="/calipershot.html">
+          <img src="/caliper-icon.png" alt="CaliperShot icon">
+          <span>CaliperShot</span>
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/calipershot.html">Walkthrough</a>
+        <a href="/CaliperShot/">Full Feature Specs</a>
+        <a href="/CaliperShot/support.html">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#products">All Software</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-cta solid" href="https://apps.apple.com/app/id6839509822">View on App Store &#8599;</a>
+      </div>
+    </div>
+  </header>
+  <main class="product-main">
+    <div class="product-intro">
+      <img src="/caliper-icon.png" alt="CaliperShot icon">
+      <h1>Measure Cabinetry, Contractor &amp; Job Photos Offline (1/16&quot; &amp; mm Cut Specs)</h1>
+    </div>
+    <p class="product-lead">Mark 1/16&quot; fractional and millimetre (mm) dimensions, scribe clearances, and punch-list callouts directly on US cabinetry, contractor, HOA remodel, and security deposit move-out photos offline on iPhone &amp; iPad. 30-day full-feature free trial with optional $6.99 USD one-time Pro license.</p>
+    <div class="btn-row guide-cta-row">
+      <a class="button dark" href="https://apps.apple.com/app/id6839509822">View on the App Store</a>
+      <a class="button sage" href="/CaliperShot/">Explore 4x Loupe &amp; Fraction Math Specs &#8594;</a>
+    </div>
+    <section class="product-section">
+      <h2>Actual In-App Screens (Captured Live in Airplane Mode)</h2>
+      <p>Every screen shown below is captured directly from the live running CaliperShot application—what you see here is the exact interface inside the app, with millimetre (<code>mm</code>) + dual fractional readouts and a live cut &amp; hardware schedule.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:16px;">
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-03-active-demo.png" alt="Actual CaliperShot app screen running offline in Airplane Mode showing a kitchen fridge alcove annotated with 915 mm and 1,820 mm callouts and a 4-item Live Spec, Cut & Hardware Schedule" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Annotated alcove photo (915 mm &times; 1,820 mm) with Spec Sheet PDF &amp; Cut-List CSV exports.</figcaption>
+        </figure>
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-02-workspace.png" alt="Actual CaliperShot app project workspace screen showing mm unit selector, Dual ON toggle, and photo capture controls" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Clean offline workspace with <code>mm</code> unit mode, Snap ON, and 4x Corner Magnifier Loupe.</figcaption>
+        </figure>
+        <figure style="margin:0;background:#0f172a;padding:12px;border-radius:14px;">
+          <img src="/assets/screens/calipershot/calipershot-pixel_7_api_36-01-launch.png" alt="Actual CaliperShot app project workspace launch screen showing offline project workspace with mm unit selector and photo capture controls" style="width:100%;height:auto;border-radius:10px;display:block;">
+          <figcaption style="font-size:12.5px;color:#cbd5e1;margin-top:8px;">Offline project workspace launch screen.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="product-section">
+      <h2>US Contractor 1/16&quot; Fractional & mm Cabinetry Clearance & Cut-List Calculator</h2>
+      <p>Use this calculator to determine finished cut sizes for US cabinetry, contractor, and HOA punch-list projects. Enter measurements in inches (1/16&quot; fractional) or millimetres (mm), and the tool will calculate finished dimensions and total clearance deducted.</p>
+      <div class="calculator-widget">
+        <fieldset>
+          <legend>Input Measurements</legend>
+          <div class="calc-grid">
+            <div>
+              <label for="unit-mode">Unit Mode:</label>
+              <select id="unit-mode">
+                <option value="inches">Inches (decimal or fraction like 36 or 35 1/4)</option>
+                <option value="mm">Millimetres (mm)</option>
+              </select>
+            </div>
+            <div>
+              <label for="item-label">Item / Bay Label:</label>
+              <input type="text" id="item-label" value="Pantry Base Opening" required>
+            </div>
+            <div>
+              <label for="opening-width">Measured Opening Width:</label>
+              <input type="text" id="opening-width" value="36" required>
+            </div>
+            <div>
+              <label for="opening-height">Measured Opening Height:</label>
+              <input type="text" id="opening-height" value="34 1/2" required>
+            </div>
+            <div>
+              <label for="left-gap">Left Scribe / Reveal Gap:</label>
+              <input type="text" id="left-gap" value="1/8" required>
+            </div>
+            <div>
+              <label for="right-gap">Right Scribe / Reveal Gap:</label>
+              <input type="text" id="right-gap" value="1/8" required>
+            </div>
+            <div>
+              <label for="door-count">Number of Doors / Panels:</label>
+              <select id="door-count">
+                <option value="1">1 Panel</option>
+                <option value="2" selected>2 Panels</option>
+              </select>
+            </div>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="calculate-btn">Calculate Cut Size</button>
+            <button type="button" id="add-row-btn">Add Row to Cut List</button>
+            <button type="button" id="copy-spec-btn">Copy Spec Line</button>
+            <button type="button" id="download-csv-btn">Download Cut-List CSV</button>
+          </div>
+        </fieldset>
+        <div class="result-display">
+          <h3>Finished Cut Size per Panel:</h3>
+          <p id="cut-size-result">Enter values and click Calculate.</p>
+        </div>
+        <div class="cut-list-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Width (1/16&quot;)</th>
+                <th>Width (mm)</th>
+                <th>Height (1/16&quot;)</th>
+                <th>Height (mm)</th>
+                <th>Total Clearance</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="cut-list-body">
+              <!-- Rows will be added here -->
+            </tbody>
+          </table>
+          <button type="button" id="clear-list-btn">Clear List</button>
+        </div>
+      </div>
+    </section>
+    <section class="product-section">
+      <h2>How the Offline Jobsite Workflow Works</h2>
+      <p>CaliperShot's workflow is designed for offline use in US cabinetry, contractor, and HOA punch-list projects. All measurements must be manually entered using a physical tape measure or laser measurer:</p>
+      <ul>
+        <li>4x Corner Crosshair Loupe (auto-flips opposite your thumb)</li>
+        <li>1-tap 1/16&quot; woodworking fraction keys & inline clearance subtraction</li>
+        <li>Numbered callout pins and cutout boxes building a Spec & Hardware table</li>
+        <li>Offline ISO 32000 PDF Spec Sheet, flattened PNG/JPG, and Cut-List CSV/JSON exports</li>
+      </ul>
+      <p><strong>Manual Measurement Notice:</strong> All dimensions are entered manually by the user from a physical tape measure or laser measurer. Always verify measurements with physical tools on site before cutting materials.</p>
+    </section>
+    <section class="product-section">
+      <h2>Transparent Pricing & Manual Verification Notice</h2>
+      <p><strong>Pricing:</strong> 30-Day Full-Feature Free Trial (unlimited projects, PDF spec sheets, and Cut-List CSV exports during trial — no credit card or account required); optional flat $6.99 USD one-time Pro License (zero recurring subscriptions, zero developer cloud servers).</p>
+      <p><strong>Verification &amp; Scope Notice:</strong> This guide provides general technical workflow information only. CaliperShot is a manual photo-annotation and cut-spec helper tool. Always verify all dimensions with physical tape or laser tools on site before cutting materials.</p>
+    </section>
+    <script>
+      function parseMeasure(input) {
+        const clean = String(input || '').trim().replace(/"/g, '');
+        if (!clean) return NaN;
+        const mixed = clean.match(/^(\d+(?:\.\d+)?)\s+(\d+)\/(\d+)$/);
+        if (mixed) {
+          const den = parseFloat(mixed[3]);
+          return den ? parseFloat(mixed[1]) + parseFloat(mixed[2]) / den : NaN;
+        }
+        const frac = clean.match(/^(\d+)\/(\d+)$/);
+        if (frac) {
+          const den = parseFloat(frac[2]);
+          return den ? parseFloat(frac[1]) / den : NaN;
+        }
+        const num = parseFloat(clean);
+        return Number.isFinite(num) ? num : NaN;
+      }
+
+      function gcd(a, b) {
+        return b ? gcd(b, a % b) : a;
+      }
+
+      function toFraction(value, maxDenominator = 16) {
+        const sign = value < 0 ? '-' : '';
+        const abs = Math.abs(value);
+        let whole = Math.floor(abs);
+        let num = Math.round((abs - whole) * maxDenominator);
+        if (num === maxDenominator) {
+          whole += 1;
+          num = 0;
+        }
+        if (num === 0) return `${sign}${whole}"`;
+        const d = gcd(num, maxDenominator);
+        return `${sign}${whole > 0 ? whole + ' ' : ''}${num / d}/${maxDenominator / d}"`;
+      }
+
+      let latestSpecSummary = '';
+      let cutList = [];
+
+      function calculateCutSize() {
+        const unitMode = document.getElementById('unit-mode').value;
+        const itemLabel = document.getElementById('item-label').value;
+        const width = parseMeasure(document.getElementById('opening-width').value);
+        const height = parseMeasure(document.getElementById('opening-height').value);
+        const leftGap = parseMeasure(document.getElementById('left-gap').value);
+        const rightGap = parseMeasure(document.getElementById('right-gap').value);
+        const doorCount = parseInt(document.getElementById('door-count').value, 10);
+
+        if (![width, height, leftGap, rightGap].every(Number.isFinite) || width <= 0 || height <= 0 || leftGap < 0 || rightGap < 0) {
+          document.getElementById('cut-size-result').textContent = 'Please enter valid positive numbers (e.g. 36, 35 1/4, or 915).';
+          latestSpecSummary = '';
+          return;
+        }
+
+        const totalGap = leftGap + rightGap;
+        const cutWidth = doorCount === 1 ? width - totalGap : (width - totalGap) / 2;
+        const cutHeight = height;
+
+        if (cutWidth <= 0) {
+          document.getElementById('cut-size-result').textContent = 'Clearances exceed the measured opening width.';
+          latestSpecSummary = '';
+          return;
+        }
+
+        const mmWidth = unitMode === 'inches' ? cutWidth * 25.4 : cutWidth;
+        const mmHeight = unitMode === 'inches' ? cutHeight * 25.4 : cutHeight;
+        const inWidth = unitMode === 'inches' ? cutWidth : cutWidth / 25.4;
+        const inHeight = unitMode === 'inches' ? cutHeight : cutHeight / 25.4;
+        const totalGapMm = unitMode === 'inches' ? totalGap * 25.4 : totalGap;
+
+        document.getElementById('cut-size-result').innerHTML = `
+          <strong>Finished Width per Panel:</strong> ${mmWidth.toFixed(1)} mm (${toFraction(inWidth)})<br>
+          <strong>Finished Height:</strong> ${mmHeight.toFixed(1)} mm (${toFraction(inHeight)})<br>
+          <strong>Total Clearance Deducted:</strong> ${totalGapMm.toFixed(1)} mm
+        `;
+        latestSpecSummary = `Panel Cut (${doorCount}x): ${mmWidth.toFixed(1)} mm (${toFraction(inWidth)}) x ${mmHeight.toFixed(1)} mm (${toFraction(inHeight)}) | Clearance deducted: ${totalGapMm.toFixed(1)} mm`;
+      }
+
+      function addRowToCutList() {
+        const itemLabel = (document.getElementById('item-label').value || 'Cabinet Panel').trim();
+        const unitMode = document.getElementById('unit-mode').value;
+        const width = parseMeasure(document.getElementById('opening-width').value);
+        const height = parseMeasure(document.getElementById('opening-height').value);
+        const leftGap = parseMeasure(document.getElementById('left-gap').value);
+        const rightGap = parseMeasure(document.getElementById('right-gap').value);
+        const doorCount = parseInt(document.getElementById('door-count').value, 10);
+        const statusEl = document.getElementById('cut-size-result');
+
+        if (![width, height, leftGap, rightGap].every(Number.isFinite) || width <= 0 || height <= 0 || leftGap < 0 || rightGap < 0) {
+          statusEl.textContent = 'Please enter valid positive numbers (e.g. 36, 35 1/4, or 915).';
+          return;
+        }
+
+        const totalGap = leftGap + rightGap;
+        const cutWidth = doorCount === 1 ? width - totalGap : (width - totalGap) / 2;
+        const cutHeight = height;
+
+        if (cutWidth <= 0) {
+          statusEl.textContent = 'Clearances exceed the measured opening width.';
+          return;
+        }
+
+        const mmWidth = unitMode === 'inches' ? cutWidth * 25.4 : cutWidth;
+        const mmHeight = unitMode === 'inches' ? cutHeight * 25.4 : cutHeight;
+        const inWidth = unitMode === 'inches' ? cutWidth : cutWidth / 25.4;
+        const inHeight = unitMode === 'inches' ? cutHeight : cutHeight / 25.4;
+        const totalGapMm = unitMode === 'inches' ? totalGap * 25.4 : totalGap;
+
+        const entry = {
+          id: Date.now() + '-' + Math.random().toString(16).slice(2),
+          itemLabel: `${itemLabel} (${doorCount}x)`,
+          inWidth,
+          mmWidth,
+          inHeight,
+          mmHeight,
+          totalGapMm
+        };
+        cutList.push(entry);
+        renderCutList();
+      }
+
+      function renderCutList() {
+        const tbody = document.getElementById('cut-list-body');
+        tbody.textContent = '';
+        for (const entry of cutList) {
+          const row = document.createElement('tr');
+          const cells = [
+            entry.itemLabel,
+            toFraction(entry.inWidth),
+            `${entry.mmWidth.toFixed(1)} mm`,
+            toFraction(entry.inHeight),
+            `${entry.mmHeight.toFixed(1)} mm`,
+            `${entry.totalGapMm.toFixed(1)} mm`
+          ];
+          for (const val of cells) {
+            const td = document.createElement('td');
+            td.textContent = val;
+            row.appendChild(td);
+          }
+          const actionTd = document.createElement('td');
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = 'Remove';
+          btn.addEventListener('click', () => {
+            cutList = cutList.filter((item) => item.id !== entry.id);
+            renderCutList();
+          });
+          actionTd.appendChild(btn);
+          row.appendChild(actionTd);
+          tbody.appendChild(row);
+        }
+      }
+
+      function copySpecLine() {
+        if (!latestSpecSummary) {
+          calculateCutSize();
+          if (!latestSpecSummary) return;
+        }
+        const statusEl = document.getElementById('cut-size-result');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(latestSpecSummary).then(() => {
+            statusEl.innerHTML += '<br><em>Spec line copied locally to clipboard.</em>';
+          }).catch(() => {
+            statusEl.innerHTML += `<br><em>Copy manually: ${latestSpecSummary}</em>`;
+          });
+        } else {
+          statusEl.innerHTML += `<br><em>Copy manually: ${latestSpecSummary}</em>`;
+        }
+      }
+
+      function downloadCSV() {
+        if (cutList.length === 0) {
+          addRowToCutList();
+          if (cutList.length === 0) return;
+        }
+        const csvLines = [
+          'Item,Width (1/16"),Width (mm),Height (1/16"),Height (mm),Total Clearance (mm)'
+        ];
+        for (const item of cutList) {
+          const safeLabel = '"' + String(item.itemLabel).replace(/"/g, '""') + '"';
+          csvLines.push(
+            `${safeLabel},"${toFraction(item.inWidth).replace(/"/g, '""')}",${item.mmWidth.toFixed(1)},"${toFraction(item.inHeight).replace(/"/g, '""')}",${item.mmHeight.toFixed(1)},${item.totalGapMm.toFixed(1)}`
+          );
+        }
+        const blob = new Blob([csvLines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'calipershot-us-cut-list.csv';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+      }
+
+      document.getElementById('calculate-btn').addEventListener('click', calculateCutSize);
+      document.getElementById('add-row-btn').addEventListener('click', addRowToCutList);
+      document.getElementById('copy-spec-btn').addEventListener('click', copySpecLine);
+      document.getElementById('download-csv-btn').addEventListener('click', downloadCSV);
+      document.getElementById('clear-list-btn').addEventListener('click', () => {
+        cutList = [];
+        renderCutList();
+      });
+      calculateCutSize();
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I measure US cabinetry and contractor job photos offline using CaliperShot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use your iPhone or iPad to photograph the cabinetry or contractor job site, then mark dimensions directly on the image using CaliperShot. This eliminates the need for sketching measurements on cardboard or paper."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should I deduct scribe and reveal clearances in photos before cutting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deducting these clearances from the photo helps avoid workshop miscuts and supports precise panel sizing. Please note that these tools assist in precision but should not replace careful verification with physical tape or laser measurements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does CaliperShot's offline workflow work for US projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CaliperShot's 4x Corner Loupe and offline PDF Cut-Spec export work seamlessly on iPhone and iPad, allowing you to capture, measure, and export specifications without internet access. Please note that all measurements must be manually entered using a tape or laser measure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the pricing model for CaliperShot in the US?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CaliperShot offers a 30-Day Full-Feature Free Trial (no card or account needed) and an optional flat $6.99 USD one-time Pro License with zero recurring subscriptions and zero developer cloud servers."
+          }
+        }
+      ]
+    }
+    </script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="/">
+            <span class="brand-wordmark">
+              <span>unclouding</span>
+              <strong>essentials</strong>
+            </span>
+          </a>
+          <p class="footer-tagline">Useful software. More ownership. Less cloud.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/#products">All Software</a>
+          <a href="/CaliperShot/">Full Specs</a>
+          <a href="/CaliperShot/support.html">Support</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms &amp; EULA</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Unclouding Essentials&trade; is an app collection by RVS Logic Labs. &copy; 2027 RVS Logic Labs for its original material.</span>
+        <a href="mailto:uncloudingessentials@gmail.com">uncloudingessentials@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
